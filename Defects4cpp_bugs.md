@@ -1,4 +1,3 @@
-# Defects4cpp_Bugs
 |Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
 |--|--|--|--|--|--|--|
 |coreutils|1|1|1|1|1|2|
