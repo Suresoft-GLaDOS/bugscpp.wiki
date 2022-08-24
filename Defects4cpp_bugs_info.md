@@ -1,10 +1,7 @@
 
 <details><summary><strong>coreutils_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|coreutils|1|1|1|1|1|2|
-<p><strong>At src/split.c</strong></p>
+<br><p><strong>At src/split.c</strong></p>
 
 ```patch
 @@ -982,7 +982,7 @@ bytes_chunk_extract (uintmax_t k, uintmax_t n, char *buf, size_t bufsize,
@@ -21,10 +18,7 @@
 </div></details>
 <details><summary><strong>coreutils_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|coreutils|2|1|1|1|1|2|
-<p><strong>At src/pr.c</strong></p>
+<br><p><strong>At src/pr.c</strong></p>
 
 ```patch
 @@ -1233,7 +1233,7 @@ init_parameters (int number_of_files)
@@ -41,10 +35,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|1|1|0|1|1|1|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -3445,7 +3445,6 @@ private:
@@ -60,10 +51,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|2|1|1|6|1|7|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2477,12 +2477,7 @@ inline size_t Holder::parse_core(const char *s, size_t n, SemanticValues &sv,
@@ -84,10 +72,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|3|1|1|1|1|2|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -3937,7 +3937,7 @@ public:
@@ -105,10 +90,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|4|1|1|1|1|2|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2498,7 +2498,7 @@ inline void LinkReferences::visit(Reference& ope) {
@@ -125,10 +107,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|5|1|0|3|1|3|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2374,9 +2374,6 @@ inline void DetectLeftRecursion::visit(Reference& ope) {
@@ -147,10 +126,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|6|1|0|3|1|3|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2029,9 +2029,6 @@ inline void AssignIDToDefinition::visit(Holder& ope) {
@@ -168,10 +144,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|7|1|0|1|1|1|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -245,7 +245,6 @@ struct SemanticValues : protected std::vector<any>
@@ -186,10 +159,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|8|1|1|1|1|2|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -1588,7 +1588,7 @@ private:
@@ -205,10 +175,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|9|1|0|8|2|8|
-<p><strong>At peglib.h</strong></p>
+<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -1227,10 +1227,6 @@ inline size_t Holder::parse(const char* s, size_t n, SemanticValues& sv, Context
@@ -235,10 +202,7 @@
 </div></details>
 <details><summary><strong>cpp_peglib_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cpp_peglib|10|1|0|1|1|1|
-<p><strong>At test/test2.cc</strong></p>
+<br><p><strong>At test/test2.cc</strong></p>
 
 ```patch
 @@ -331,7 +331,6 @@ TEST_CASE("Packrat parser test with precedence expression parser", "[packrat]")
@@ -254,10 +218,7 @@
 </div></details>
 <details><summary><strong>cppcheck_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|1|1|6|14|1|20|
-<p><strong>At lib/checkleakautovar.cpp</strong></p>
+<br><p><strong>At lib/checkleakautovar.cpp</strong></p>
 
 ```patch
 @@ -930,21 +930,13 @@ void CheckLeakAutoVar::ret(const Token *tok, const VarInfo &varInfo)
@@ -294,10 +255,7 @@
 </div></details>
 <details><summary><strong>cppcheck_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|2|1|0|2|1|2|
-<p><strong>At lib/checkother.cpp</strong></p>
+<br><p><strong>At lib/checkother.cpp</strong></p>
 
 ```patch
 @@ -443,8 +443,6 @@ void CheckOther::checkRedundantAssignment()
@@ -315,10 +273,7 @@
 </div></details>
 <details><summary><strong>cppcheck_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|3|2|2|40|3|42|
-<p><strong>At lib/forwardanalyzer.cpp</strong></p>
+<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
 
 ```patch
 @@ -211,8 +211,6 @@ struct ForwardTraversal {
@@ -395,10 +350,7 @@
 </div></details>
 <details><summary><strong>cppcheck_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|4|1|1|1|1|2|
-<p><strong>At lib/checkfunctions.cpp</strong></p>
+<br><p><strong>At lib/checkfunctions.cpp</strong></p>
 
 ```patch
 @@ -338,7 +338,7 @@ static const Token *checkMissingReturnScope(const Token *tok, const Library &lib
@@ -416,10 +368,7 @@
 </div></details>
 <details><summary><strong>cppcheck_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|5|1|0|5|1|5|
-<p><strong>At lib/astutils.cpp</strong></p>
+<br><p><strong>At lib/astutils.cpp</strong></p>
 
 ```patch
 @@ -254,11 +254,6 @@ bool isTemporary(bool cpp, const Token* tok, const Library* library, bool unknow
@@ -439,10 +388,7 @@
 </div></details>
 <details><summary><strong>cppcheck_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|6|1|1|4|1|5|
-<p><strong>At lib/checkuninitvar.cpp</strong></p>
+<br><p><strong>At lib/checkuninitvar.cpp</strong></p>
 
 ```patch
 @@ -753,10 +753,7 @@ bool CheckUninitVar::checkScopeForVariable(const Token *tok, const Variable& var
@@ -461,10 +407,7 @@
 </div></details>
 <details><summary><strong>cppcheck_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|7|1|0|4|1|4|
-<p><strong>At lib/tokenize.cpp</strong></p>
+<br><p><strong>At lib/tokenize.cpp</strong></p>
 
 ```patch
 @@ -5037,10 +5037,6 @@ void Tokenizer::removeMacrosInGlobalScope()
@@ -482,10 +425,7 @@
 </div></details>
 <details><summary><strong>cppcheck_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|8|1|1|1|1|2|
-<p><strong>At lib/astutils.cpp</strong></p>
+<br><p><strong>At lib/astutils.cpp</strong></p>
 
 ```patch
 @@ -1578,7 +1578,7 @@ bool isLikelyStreamRead(bool cpp, const Token *op)
@@ -503,10 +443,7 @@
 </div></details>
 <details><summary><strong>cppcheck_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|9|1|1|1|1|2|
-<p><strong>At lib/valueflow.cpp</strong></p>
+<br><p><strong>At lib/valueflow.cpp</strong></p>
 
 ```patch
 @@ -3063,7 +3063,7 @@ std::vector<LifetimeToken> getLifetimeTokens(const Token* tok, ValueFlow::Value:
@@ -524,10 +461,7 @@
 </div></details>
 <details><summary><strong>cppcheck_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|10|1|1|1|1|2|
-<p><strong>At lib/symboldatabase.cpp</strong></p>
+<br><p><strong>At lib/symboldatabase.cpp</strong></p>
 
 ```patch
 @@ -1955,7 +1955,7 @@ const Token * Variable::declEndToken() const
@@ -545,10 +479,7 @@
 </div></details>
 <details><summary><strong>cppcheck_11</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|11|1|1|1|1|2|
-<p><strong>At lib/valueflow.cpp</strong></p>
+<br><p><strong>At lib/valueflow.cpp</strong></p>
 
 ```patch
 @@ -5858,7 +5858,7 @@ static bool isContainerSizeChangedByFunction(const Token *tok, int depth = 20)
@@ -566,10 +497,7 @@
 </div></details>
 <details><summary><strong>cppcheck_12</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|12|1|3|26|2|29|
-<p><strong>At lib/checkstl.cpp</strong></p>
+<br><p><strong>At lib/checkstl.cpp</strong></p>
 
 ```patch
 @@ -59,11 +59,6 @@ static const struct CWE CWE825(825U);   // Expired Pointer Dereference
@@ -620,10 +548,7 @@
 </div></details>
 <details><summary><strong>cppcheck_13</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|13|1|4|6|4|10|
-<p><strong>At lib/reverseanalyzer.cpp</strong></p>
+<br><p><strong>At lib/reverseanalyzer.cpp</strong></p>
 
 ```patch
 @@ -78,6 +78,8 @@ struct ReverseTraversal {
@@ -670,10 +595,7 @@
 </div></details>
 <details><summary><strong>cppcheck_14</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|14|1|4|34|2|38|
-<p><strong>At lib/checkother.cpp</strong></p>
+<br><p><strong>At lib/checkother.cpp</strong></p>
 
 ```patch
 @@ -1987,15 +1987,7 @@ void CheckOther::checkDuplicateExpression()
@@ -742,10 +664,7 @@
 </div></details>
 <details><summary><strong>cppcheck_15</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|15|1|1|5|1|6|
-<p><strong>At lib/checkunusedvar.cpp</strong></p>
+<br><p><strong>At lib/checkunusedvar.cpp</strong></p>
 
 ```patch
 @@ -1180,11 +1180,7 @@ void CheckUnusedVar::checkFunctionVariableUsage()
@@ -766,10 +685,7 @@
 </div></details>
 <details><summary><strong>cppcheck_16</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|16|1|2|7|3|9|
-<p><strong>At lib/forwardanalyzer.cpp</strong></p>
+<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
 
 ```patch
 @@ -47,7 +47,7 @@ struct ForwardTraversal {
@@ -810,10 +726,7 @@
 </div></details>
 <details><summary><strong>cppcheck_17</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|17|1|8|18|2|26|
-<p><strong>At lib/valueflow.cpp</strong></p>
+<br><p><strong>At lib/valueflow.cpp</strong></p>
 
 ```patch
 @@ -4321,19 +4321,9 @@ static void valueFlowInferCondition(TokenList* tokenlist,
@@ -873,10 +786,7 @@
 </div></details>
 <details><summary><strong>cppcheck_18</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|18|1|9|31|5|40|
-<p><strong>At lib/forwardanalyzer.cpp</strong></p>
+<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
 
 ```patch
 @@ -65,19 +65,12 @@ struct ForwardTraversal {
@@ -960,10 +870,7 @@
 </div></details>
 <details><summary><strong>cppcheck_19</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|19|1|2|11|1|13|
-<p><strong>At lib/checkautovariables.cpp</strong></p>
+<br><p><strong>At lib/checkautovariables.cpp</strong></p>
 
 ```patch
 @@ -445,17 +445,8 @@ static bool isDeadTemporary(bool cpp, const Token* tok, const Token* expr, const
@@ -991,10 +898,7 @@
 </div></details>
 <details><summary><strong>cppcheck_20</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|20|1|18|1|2|19|
-<p><strong>At lib/tokenize.cpp</strong></p>
+<br><p><strong>At lib/tokenize.cpp</strong></p>
 
 ```patch
 @@ -3243,7 +3243,7 @@ void Tokenizer::simplifyLabelsCaseDefault()
@@ -1036,10 +940,7 @@
 </div></details>
 <details><summary><strong>cppcheck_21</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|21|1|0|3|1|3|
-<p><strong>At lib/clangimport.cpp</strong></p>
+<br><p><strong>At lib/clangimport.cpp</strong></p>
 
 ```patch
 @@ -497,9 +497,6 @@ const ::Type * clangimport::AstNode::addTypeTokens(TokenList *tokenList, const s
@@ -1057,10 +958,7 @@
 </div></details>
 <details><summary><strong>cppcheck_22</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|22|1|0|3|1|3|
-<p><strong>At lib/checkuninitvar.cpp</strong></p>
+<br><p><strong>At lib/checkuninitvar.cpp</strong></p>
 
 ```patch
 @@ -1163,9 +1163,6 @@ const Token* CheckUninitVar::isVariableUsage(const Token *vartok, bool pointer,
@@ -1078,10 +976,7 @@
 </div></details>
 <details><summary><strong>cppcheck_23</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|23|1|3|26|2|29|
-<p><strong>At lib/checkleakautovar.cpp</strong></p>
+<br><p><strong>At lib/checkleakautovar.cpp</strong></p>
 
 ```patch
 @@ -743,31 +743,8 @@ const Token * CheckLeakAutoVar::checkTokenInsideExpression(const Token * const t
@@ -1132,10 +1027,7 @@
 </div></details>
 <details><summary><strong>cppcheck_24</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|24|1|1|1|1|2|
-<p><strong>At lib/forwardanalyzer.cpp</strong></p>
+<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
 
 ```patch
 @@ -299,7 +299,7 @@ struct ForwardTraversal {
@@ -1153,10 +1045,7 @@
 </div></details>
 <details><summary><strong>cppcheck_25</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|25|1|1|1|1|2|
-<p><strong>At lib/valueflow.cpp</strong></p>
+<br><p><strong>At lib/valueflow.cpp</strong></p>
 
 ```patch
 @@ -3068,7 +3068,7 @@ static bool isLifetimeBorrowed(const ValueType *vt, const ValueType *vtParent)
@@ -1174,10 +1063,7 @@
 </div></details>
 <details><summary><strong>cppcheck_26</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|26|1|3|3|2|6|
-<p><strong>At lib/tokenlist.cpp</strong></p>
+<br><p><strong>At lib/tokenlist.cpp</strong></p>
 
 ```patch
 @@ -728,7 +728,7 @@ static void compileBinOp(Token *&tok, AST_state& state, void (*f)(Token *&tok, A
@@ -1206,10 +1092,7 @@
 </div></details>
 <details><summary><strong>cppcheck_27</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|27|1|4|6|2|10|
-<p><strong>At lib/valueflow.cpp</strong></p>
+<br><p><strong>At lib/valueflow.cpp</strong></p>
 
 ```patch
 @@ -766,10 +766,12 @@ static void setTokenValue(Token* tok, const ValueFlow::Value &value, const Setti
@@ -1245,10 +1128,7 @@
 </div></details>
 <details><summary><strong>cppcheck_28</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|28|1|0|2|1|2|
-<p><strong>At lib/checkautovariables.cpp</strong></p>
+<br><p><strong>At lib/checkautovariables.cpp</strong></p>
 
 ```patch
 @@ -593,8 +593,6 @@ void CheckAutoVariables::checkVarLifetimeScope(const Token * start, const Token
@@ -1266,10 +1146,7 @@
 </div></details>
 <details><summary><strong>cppcheck_29</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|29|1|0|2|1|2|
-<p><strong>At lib/tokenize.cpp</strong></p>
+<br><p><strong>At lib/tokenize.cpp</strong></p>
 
 ```patch
 @@ -10890,8 +10890,6 @@ void Tokenizer::simplifyOperatorName()
@@ -1286,10 +1163,7 @@
 </div></details>
 <details><summary><strong>cppcheck_30</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|cppcheck|30|1|1|1|1|2|
-<p><strong>At lib/astutils.cpp</strong></p>
+<br><p><strong>At lib/astutils.cpp</strong></p>
 
 ```patch
 @@ -1353,7 +1353,7 @@ bool isVariableChanged(const Token *tok, int indirect, const Settings *settings,
@@ -1305,10 +1179,7 @@
 </div></details>
 <details><summary><strong>dlt_daemon_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|dlt_daemon|1|1|1|1|1|2|
-<p><strong>At src/shared/dlt_common.c</strong></p>
+<br><p><strong>At src/shared/dlt_common.c</strong></p>
 
 ```patch
 @@ -404,7 +404,7 @@ DltReturnValue dlt_filter_load(DltFilter *filter, const char *filename, int verb
@@ -1324,10 +1195,7 @@
 </div></details>
 <details><summary><strong>example_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|example|1|1|1|1|1|2|
-<p><strong>At example.c</strong></p>
+<br><p><strong>At example.c</strong></p>
 
 ```patch
 @@ -1,7 +1,7 @@
@@ -1345,10 +1213,7 @@
 </div></details>
 <details><summary><strong>exiv2_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|1|1|2|1|1|3|
-<p><strong>At src/jpgimage.cpp</strong></p>
+<br><p><strong>At src/jpgimage.cpp</strong></p>
 
 ```patch
 @@ -637,8 +637,9 @@ namespace Exiv2 {
@@ -1368,10 +1233,7 @@
 </div></details>
 <details><summary><strong>exiv2_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|2|1|4|6|1|10|
-<p><strong>At src/crwimage_int.cpp</strong></p>
+<br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -1254,12 +1254,10 @@ namespace Exiv2 {
@@ -1397,10 +1259,7 @@
 </div></details>
 <details><summary><strong>exiv2_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|3|1|2|4|1|6|
-<p><strong>At src/jp2image.cpp</strong></p>
+<br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -656,14 +656,12 @@ static void boxes_check(size_t b,size_t m)
@@ -1423,10 +1282,7 @@
 </div></details>
 <details><summary><strong>exiv2_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|4|1|2|6|1|8|
-<p><strong>At src/nikonmn_int.cpp</strong></p>
+<br><p><strong>At src/nikonmn_int.cpp</strong></p>
 
 ```patch
 @@ -370,12 +370,8 @@ namespace Exiv2 {
@@ -1450,10 +1306,7 @@
 </div></details>
 <details><summary><strong>exiv2_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|5|1|0|1|1|1|
-<p><strong>At src/jp2image.cpp</strong></p>
+<br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -908,7 +908,6 @@ static void boxes_check(size_t b,size_t m)
@@ -1469,10 +1322,7 @@
 </div></details>
 <details><summary><strong>exiv2_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|6|1|0|2|2|2|
-<p><strong>At src/pngimage.cpp</strong></p>
+<br><p><strong>At src/pngimage.cpp</strong></p>
 
 ```patch
 @@ -33,7 +33,6 @@
@@ -1495,10 +1345,7 @@
 </div></details>
 <details><summary><strong>exiv2_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|7|1|2|6|2|8|
-<p><strong>At src/crwimage_int.cpp</strong></p>
+<br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -579,7 +579,7 @@ namespace Exiv2 {
@@ -1529,10 +1376,7 @@
 </div></details>
 <details><summary><strong>exiv2_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|8|1|5|3|1|8|
-<p><strong>At src/pngimage.cpp</strong></p>
+<br><p><strong>At src/pngimage.cpp</strong></p>
 
 ```patch
 @@ -469,9 +469,11 @@ namespace Exiv2
@@ -1555,10 +1399,7 @@
 </div></details>
 <details><summary><strong>exiv2_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|9|1|2|2|2|4|
-<p><strong>At src/crwimage_int.cpp</strong></p>
+<br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -281,7 +281,7 @@ namespace Exiv2 {
@@ -1584,10 +1425,7 @@
 </div></details>
 <details><summary><strong>exiv2_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|10|1|0|1|1|1|
-<p><strong>At src/psdimage.cpp</strong></p>
+<br><p><strong>At src/psdimage.cpp</strong></p>
 
 ```patch
 @@ -199,7 +199,6 @@ namespace Exiv2 {
@@ -1603,10 +1441,7 @@
 </div></details>
 <details><summary><strong>exiv2_11</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|11|1|2|5|5|7|
-<p><strong>At src/iptc.cpp</strong></p>
+<br><p><strong>At src/iptc.cpp</strong></p>
 
 ```patch
 @@ -439,7 +439,6 @@ namespace Exiv2 {
@@ -1655,10 +1490,7 @@
 </div></details>
 <details><summary><strong>exiv2_12</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|12|1|3|10|2|13|
-<p><strong>At src/pngchunk_int.cpp</strong></p>
+<br><p><strong>At src/pngchunk_int.cpp</strong></p>
 
 ```patch
 @@ -653,17 +653,9 @@ namespace Exiv2 {
@@ -1693,10 +1525,7 @@
 </div></details>
 <details><summary><strong>exiv2_13</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|13|1|1|1|1|2|
-<p><strong>At src/jp2image.cpp</strong></p>
+<br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -501,7 +501,7 @@ namespace Exiv2
@@ -1712,10 +1541,7 @@
 </div></details>
 <details><summary><strong>exiv2_14</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|14|1|4|2|1|6|
-<p><strong>At src/tiffimage_int.cpp</strong></p>
+<br><p><strong>At src/tiffimage_int.cpp</strong></p>
 
 ```patch
 @@ -1695,8 +1695,10 @@ namespace Exiv2 {
@@ -1737,10 +1563,7 @@
 </div></details>
 <details><summary><strong>exiv2_15</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|15|1|1|1|1|2|
-<p><strong>At src/easyaccess.cpp</strong></p>
+<br><p><strong>At src/easyaccess.cpp</strong></p>
 
 ```patch
 @@ -175,7 +175,7 @@ namespace Exiv2 {
@@ -1758,10 +1581,7 @@
 </div></details>
 <details><summary><strong>exiv2_16</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|16|1|1|16|1|17|
-<p><strong>At src/exif.cpp</strong></p>
+<br><p><strong>At src/exif.cpp</strong></p>
 
 ```patch
 @@ -229,22 +229,7 @@ namespace Exiv2 {
@@ -1793,10 +1613,7 @@
 </div></details>
 <details><summary><strong>exiv2_17</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|17|1|4|10|3|14|
-<p><strong>At src/value.cpp</strong></p>
+<br><p><strong>At src/value.cpp</strong></p>
 
 ```patch
 @@ -913,10 +913,7 @@ namespace Exiv2 {
@@ -1840,10 +1657,7 @@
 </div></details>
 <details><summary><strong>exiv2_18</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|18|1|1|6|1|7|
-<p><strong>At src/tiffcomposite_int.cpp</strong></p>
+<br><p><strong>At src/tiffcomposite_int.cpp</strong></p>
 
 ```patch
 @@ -1236,12 +1236,7 @@ namespace Exiv2 {
@@ -1866,10 +1680,7 @@
 </div></details>
 <details><summary><strong>exiv2_19</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|19|1|0|1|1|1|
-<p><strong>At src/tiffvisitor_int.cpp</strong></p>
+<br><p><strong>At src/tiffvisitor_int.cpp</strong></p>
 
 ```patch
 @@ -1599,7 +1599,6 @@ namespace Exiv2 {
@@ -1885,10 +1696,7 @@
 </div></details>
 <details><summary><strong>exiv2_20</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|exiv2|20|1|1|1|1|2|
-<p><strong>At src/exiv2.cpp</strong></p>
+<br><p><strong>At src/exiv2.cpp</strong></p>
 
 ```patch
 @@ -720,7 +720,7 @@ int Params::evalPrintFlags(const std::string& optArg)
@@ -1906,10 +1714,7 @@
 </div></details>
 <details><summary><strong>jerryscript_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|1|1|24|30|3|54|
-<p><strong>At jerry-core/parser/js/js-scanner.c</strong></p>
+<br><p><strong>At jerry-core/parser/js/js-scanner.c</strong></p>
 
 ```patch
 @@ -3159,6 +3159,11 @@ scan_completed:
@@ -1999,10 +1804,7 @@
 </div></details>
 <details><summary><strong>jerryscript_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|2|1|0|1|1|1|
-<p><strong>At jerry-core/vm/vm.c</strong></p>
+<br><p><strong>At jerry-core/vm/vm.c</strong></p>
 
 ```patch
 @@ -4144,7 +4144,6 @@ vm_loop (vm_frame_ctx_t *frame_ctx_p) /**< frame context */
@@ -2017,10 +1819,7 @@
 </div></details>
 <details><summary><strong>jerryscript_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|3|1|1|1|1|2|
-<p><strong>At jerry-core/ecma/operations/ecma-regexp-object.c</strong></p>
+<br><p><strong>At jerry-core/ecma/operations/ecma-regexp-object.c</strong></p>
 
 ```patch
 @@ -3494,7 +3494,7 @@ ecma_regexp_match_helper (ecma_value_t this_arg, /**< this argument */
@@ -2037,10 +1836,7 @@
 </div></details>
 <details><summary><strong>jerryscript_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|4|1|0|7|1|7|
-<p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
+<br><p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
 
 ```patch
 @@ -872,13 +872,6 @@ ecma_builtin_array_prototype_object_slice (ecma_value_t arg1, /**< start */
@@ -2061,10 +1857,7 @@
 </div></details>
 <details><summary><strong>jerryscript_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|5|1|5|8|1|13|
-<p><strong>At jerry-core/parser/js/js-lexer.c</strong></p>
+<br><p><strong>At jerry-core/parser/js/js-lexer.c</strong></p>
 
 ```patch
 @@ -3273,17 +3273,14 @@ lexer_expect_object_literal_id (parser_context_t *context_p, /**< context */
@@ -2095,10 +1888,7 @@
 </div></details>
 <details><summary><strong>jerryscript_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|6|1|0|2|1|2|
-<p><strong>At jerry-core/ecma/operations/ecma-atomics-object.c</strong></p>
+<br><p><strong>At jerry-core/ecma/operations/ecma-atomics-object.c</strong></p>
 
 ```patch
 @@ -192,8 +192,6 @@ ecma_atomic_read_modify_write (ecma_value_t typedarray, /**< typedArray argument
@@ -2115,10 +1905,7 @@
 </div></details>
 <details><summary><strong>jerryscript_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|7|1|7|4|1|11|
-<p><strong>At jerry-core/vm/opcodes.c</strong></p>
+<br><p><strong>At jerry-core/vm/opcodes.c</strong></p>
 
 ```patch
 @@ -1959,11 +1959,14 @@ opfunc_form_super_reference (ecma_value_t **vm_stack_top_p, /**< current vm stac
@@ -2145,10 +1932,7 @@
 </div></details>
 <details><summary><strong>jerryscript_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|8|1|17|32|1|49|
-<p><strong>At jerry-core/vm/opcodes.c</strong></p>
+<br><p><strong>At jerry-core/vm/opcodes.c</strong></p>
 
 ```patch
 @@ -1403,58 +1403,43 @@ opfunc_private_set (ecma_value_t base, /**< this object */
@@ -2224,10 +2008,7 @@
 </div></details>
 <details><summary><strong>jerryscript_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|9|1|0|2|1|2|
-<p><strong>At jerry-core/ecma/operations/ecma-function-object.c</strong></p>
+<br><p><strong>At jerry-core/ecma/operations/ecma-function-object.c</strong></p>
 
 ```patch
 @@ -1769,8 +1769,6 @@ ecma_op_function_construct (ecma_object_t *func_obj_p, /**< Function object */
@@ -2244,10 +2025,7 @@
 </div></details>
 <details><summary><strong>jerryscript_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|10|1|0|4|2|4|
-<p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
+<br><p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
 
 ```patch
 @@ -27,8 +27,6 @@
@@ -2272,10 +2050,7 @@
 </div></details>
 <details><summary><strong>jerryscript_11</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|jerryscript|11|1|3|6|1|9|
-<p><strong>At jerry-core/ecma/operations/ecma-container-object.c</strong></p>
+<br><p><strong>At jerry-core/ecma/operations/ecma-container-object.c</strong></p>
 
 ```patch
 @@ -64,14 +64,11 @@ ecma_op_internal_buffer_append (ecma_collection_t *container_p, /**< internal co
@@ -2300,10 +2075,7 @@
 </div></details>
 <details><summary><strong>libchewing_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|1|1|2|1|1|3|
-<p><strong>At src/chewingio.c</strong></p>
+<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -694,7 +694,8 @@ CHEWING_API void chewing_set_ChiEngMode(ChewingContext *ctx, int mode)
@@ -2321,10 +2093,7 @@
 </div></details>
 <details><summary><strong>libchewing_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|2|1|2|1|1|3|
-<p><strong>At src/chewingio.c</strong></p>
+<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -694,7 +694,8 @@ CHEWING_API void chewing_set_ChiEngMode(ChewingContext *ctx, int mode)
@@ -2342,10 +2111,7 @@
 </div></details>
 <details><summary><strong>libchewing_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|3|1|3|3|2|6|
-<p><strong>At src/chewingutil.c</strong></p>
+<br><p><strong>At src/chewingutil.c</strong></p>
 
 ```patch
 @@ -591,8 +591,8 @@ void AutoLearnPhrase( ChewingData *pgdata )
@@ -2374,10 +2140,7 @@
 </div></details>
 <details><summary><strong>libchewing_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|4|1|4|2|1|6|
-<p><strong>At src/chewingio.c</strong></p>
+<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -1089,8 +1089,10 @@ CHEWING_API int chewing_handle_Up( ChewingContext *ctx )
@@ -2397,10 +2160,7 @@
 </div></details>
 <details><summary><strong>libchewing_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|5|1|0|3|1|3|
-<p><strong>At src/chewingio.c</strong></p>
+<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -1727,9 +1727,6 @@ CHEWING_API int chewing_handle_ShiftSpace(ChewingContext *ctx)
@@ -2419,10 +2179,7 @@
 </div></details>
 <details><summary><strong>libchewing_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|6|1|1|1|1|2|
-<p><strong>At src/chewingutil.c</strong></p>
+<br><p><strong>At src/chewingutil.c</strong></p>
 
 ```patch
 @@ -542,7 +542,7 @@ int ReleaseChiSymbolBuf( ChewingData *pgdata, ChewingOutput *pgo )
@@ -2438,10 +2195,7 @@
 </div></details>
 <details><summary><strong>libchewing_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|7|1|1|1|1|2|
-<p><strong>At src/chewingutil.c</strong></p>
+<br><p><strong>At src/chewingutil.c</strong></p>
 
 ```patch
 @@ -729,7 +729,7 @@ int CallPhrasing(ChewingData *pgdata, int all_phrasing)
@@ -2458,10 +2212,7 @@
 </div></details>
 <details><summary><strong>libchewing_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libchewing|8|1|1|1|1|2|
-<p><strong>At src/chewingio.c</strong></p>
+<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -1383,7 +1383,7 @@ CHEWING_API int chewing_handle_Numlock( ChewingContext *ctx, int key )
@@ -2479,10 +2230,7 @@
 </div></details>
 <details><summary><strong>libssh_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libssh|1|1|4|4|2|8|
-<p><strong>At src/pki.c</strong></p>
+<br><p><strong>At src/pki.c</strong></p>
 
 ```patch
 @@ -724,7 +724,7 @@ int ssh_pki_import_privkey_base64(const char *b64_key,
@@ -2511,10 +2259,7 @@
 </div></details>
 <details><summary><strong>libtiff_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff|1|1|1|1|1|2|
-<p><strong>At tools/tiffcrop.c</strong></p>
+<br><p><strong>At tools/tiffcrop.c</strong></p>
 
 ```patch
 @@ -989,7 +989,7 @@ static int  readSeparateTilesIntoBuffer (TIFF* in, uint8 *obuf,
@@ -2532,10 +2277,7 @@
 </div></details>
 <details><summary><strong>libtiff_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff|2|1|1|1|1|2|
-<p><strong>At tools/gif2tiff.c</strong></p>
+<br><p><strong>At tools/gif2tiff.c</strong></p>
 
 ```patch
 @@ -370,7 +370,7 @@ readextension(void)
@@ -2552,10 +2294,7 @@
 </div></details>
 <details><summary><strong>libtiff_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff|3|1|0|2|1|2|
-<p><strong>At tools/rgb2ycbcr.c</strong></p>
+<br><p><strong>At tools/rgb2ycbcr.c</strong></p>
 
 ```patch
 @@ -116,8 +116,6 @@ main(int argc, char* argv[])
@@ -2573,10 +2312,7 @@
 </div></details>
 <details><summary><strong>libtiff_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff|4|1|0|7|1|7|
-<p><strong>At libtiff/tif_jpeg.c</strong></p>
+<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```patch
 @@ -1626,13 +1626,6 @@ JPEGSetupEncode(TIFF* tif)
@@ -2599,10 +2335,7 @@
 </div></details>
 <details><summary><strong>libtiff_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff|5|1|0|9|1|9|
-<p><strong>At libtiff/tif_strip.c</strong></p>
+<br><p><strong>At libtiff/tif_strip.c</strong></p>
 
 ```patch
 @@ -63,15 +63,6 @@ TIFFNumberOfStrips(TIFF* tif)
@@ -2626,10 +2359,7 @@
 </div></details>
 <details><summary><strong>libtiff_sanitizer_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff_sanitizer|1|1|0|5|1|5|
-<p><strong>At tools/tiff2ps.c</strong></p>
+<br><p><strong>At tools/tiff2ps.c</strong></p>
 
 ```patch
 @@ -2466,11 +2466,6 @@ PSDataColorContig(FILE* fd, TIFF* tif, uint32 w, uint32 h, int nc)
@@ -2649,10 +2379,7 @@
 </div></details>
 <details><summary><strong>libtiff_sanitizer_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff_sanitizer|2|1|1|1|1|2|
-<p><strong>At tools/tiff2pdf.c</strong></p>
+<br><p><strong>At tools/tiff2pdf.c</strong></p>
 
 ```patch
 @@ -2923,7 +2923,7 @@ tsize_t t2p_readwrite_pdf_image_tile(T2P* t2p, TIFF* input, TIFF* output, ttile_
@@ -2670,10 +2397,7 @@
 </div></details>
 <details><summary><strong>libtiff_sanitizer_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff_sanitizer|3|1|0|7|1|7|
-<p><strong>At libtiff/tif_jpeg.c</strong></p>
+<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```patch
 @@ -1632,13 +1632,6 @@ JPEGSetupEncode(TIFF* tif)
@@ -2695,10 +2419,7 @@
 </div></details>
 <details><summary><strong>libtiff_sanitizer_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libtiff_sanitizer|4|1|0|8|3|8|
-<p><strong>At libtiff/tif_ojpeg.c</strong></p>
+<br><p><strong>At libtiff/tif_ojpeg.c</strong></p>
 
 ```patch
 @@ -244,7 +244,6 @@ typedef enum {
@@ -2736,10 +2457,7 @@
 </div></details>
 <details><summary><strong>libucl_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libucl|1|1|6|5|2|11|
-<p><strong>At src/ucl_emitter.c</strong></p>
+<br><p><strong>At src/ucl_emitter.c</strong></p>
 
 ```patch
 @@ -509,9 +509,9 @@ ucl_emit_msgpack_elt (struct ucl_emitter_context *ctx,
@@ -2780,10 +2498,7 @@
 </div></details>
 <details><summary><strong>libucl_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libucl|2|1|0|1|1|1|
-<p><strong>At src/ucl_parser.c</strong></p>
+<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1831,7 +1831,6 @@ ucl_parse_macro_arguments (struct ucl_parser *parser,
@@ -2800,10 +2515,7 @@
 </div></details>
 <details><summary><strong>libucl_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libucl|3|1|0|1|1|1|
-<p><strong>At src/ucl_parser.c</strong></p>
+<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1016,7 +1016,6 @@ ucl_parse_key (struct ucl_parser *parser, struct ucl_chunk *chunk, bool *next_ke
@@ -2820,10 +2532,7 @@
 </div></details>
 <details><summary><strong>libucl_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libucl|4|1|0|4|1|4|
-<p><strong>At src/ucl_parser.c</strong></p>
+<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1662,10 +1662,6 @@ ucl_state_machine (struct ucl_parser *parser)
@@ -2843,10 +2552,7 @@
 </div></details>
 <details><summary><strong>libucl_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libucl|5|1|0|1|1|1|
-<p><strong>At src/ucl_parser.c</strong></p>
+<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1016,7 +1016,6 @@ ucl_parse_key (struct ucl_parser *parser, struct ucl_chunk *chunk, bool *next_ke
@@ -2863,10 +2569,7 @@
 </div></details>
 <details><summary><strong>libucl_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libucl|6|1|0|4|1|4|
-<p><strong>At src/ucl_parser.c</strong></p>
+<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1662,10 +1662,6 @@ ucl_state_machine (struct ucl_parser *parser)
@@ -2886,10 +2589,7 @@
 </div></details>
 <details><summary><strong>libxml2_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|1|1|2|6|2|8|
-<p><strong>At parser.c</strong></p>
+<br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -9825,7 +9825,6 @@ static void
@@ -2918,10 +2618,7 @@
 </div></details>
 <details><summary><strong>libxml2_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|2|1|0|8|2|8|
-<p><strong>At HTMLparser.c</strong></p>
+<br><p><strong>At HTMLparser.c</strong></p>
 
 ```patch
 @@ -2471,10 +2471,6 @@ htmlParseName(htmlParserCtxtPtr ctxt) {
@@ -2951,10 +2648,7 @@
 </div></details>
 <details><summary><strong>libxml2_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|3|1|0|1|1|1|
-<p><strong>At parser.c</strong></p>
+<br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -6708,7 +6708,6 @@ xmlParseElementDecl(xmlParserCtxtPtr ctxt) {
@@ -2971,10 +2665,7 @@
 </div></details>
 <details><summary><strong>libxml2_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|4|1|1|3|1|4|
-<p><strong>At parser.c</strong></p>
+<br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -6933,9 +6933,7 @@ xmlParseReference(xmlParserCtxtPtr ctxt) {
@@ -2993,10 +2684,7 @@
 </div></details>
 <details><summary><strong>libxml2_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|5|1|15|3|3|18|
-<p><strong>At parser.c</strong></p>
+<br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -3353,7 +3353,11 @@ xmlParseNameComplex(xmlParserCtxtPtr ctxt) {
@@ -3044,10 +2732,7 @@
 </div></details>
 <details><summary><strong>libxml2_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|6|1|0|1|1|1|
-<p><strong>At parser.c</strong></p>
+<br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -2252,7 +2252,6 @@ xmlPushInput(xmlParserCtxtPtr ctxt, xmlParserInputPtr input) {
@@ -3064,10 +2749,7 @@
 </div></details>
 <details><summary><strong>libxml2_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|libxml2|7|1|0|1|1|1|
-<p><strong>At parser.c</strong></p>
+<br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -8468,7 +8468,6 @@ xmlParseInternalSubset(xmlParserCtxtPtr ctxt) {
@@ -3084,10 +2766,7 @@
 </div></details>
 <details><summary><strong>md4c_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|1|1|1|2|1|3|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -5641,8 +5641,7 @@ redo:
@@ -3105,10 +2784,7 @@
 </div></details>
 <details><summary><strong>md4c_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|2|1|0|4|1|4|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -3961,10 +3961,6 @@ md_process_inlines(MD_CTX* ctx, const MD_LINE* lines, int n_lines)
@@ -3126,10 +2802,7 @@
 </div></details>
 <details><summary><strong>md4c_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|3|1|1|1|1|2|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -3490,7 +3490,7 @@ static int
@@ -3146,10 +2819,7 @@
 </div></details>
 <details><summary><strong>md4c_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|4|1|5|2|2|7|
-<p><strong>At src/md4c.c</strong></p>
+<br><p><strong>At src/md4c.c</strong></p>
 
 ```patch
 @@ -1589,6 +1589,8 @@ md_link_label_cmp(const CHAR* a_label, SZ a_size, const CHAR* b_label, SZ b_size
@@ -3186,10 +2856,7 @@
 </div></details>
 <details><summary><strong>md4c_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|5|1|0|1|1|1|
-<p><strong>At src/md4c.c</strong></p>
+<br><p><strong>At src/md4c.c</strong></p>
 
 ```patch
 @@ -3527,7 +3527,6 @@ md_resolve_links(MD_CTX* ctx, const MD_LINE* lines, int n_lines)
@@ -3205,10 +2872,7 @@
 </div></details>
 <details><summary><strong>md4c_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|6|1|1|1|1|2|
-<p><strong>At src/md4c.c</strong></p>
+<br><p><strong>At src/md4c.c</strong></p>
 
 ```patch
 @@ -4579,7 +4579,7 @@ md_process_verbatim_block_contents(MD_CTX* ctx, MD_TEXTTYPE text_type, const MD_
@@ -3225,10 +2889,7 @@
 </div></details>
 <details><summary><strong>md4c_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|7|1|1|1|1|2|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -3725,7 +3725,7 @@ md_analyze_emph(MD_CTX* ctx, int mark_index)
@@ -3245,10 +2906,7 @@
 </div></details>
 <details><summary><strong>md4c_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|8|1|1|1|1|2|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -5486,7 +5486,7 @@ md_is_container_mark(MD_CTX* ctx, unsigned indent, OFF beg, OFF* p_end, MD_CONTA
@@ -3266,10 +2924,7 @@
 </div></details>
 <details><summary><strong>md4c_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|9|1|1|1|1|2|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -5700,7 +5700,7 @@ md_analyze_line(MD_CTX* ctx, OFF beg, OFF* p_end,
@@ -3287,10 +2942,7 @@
 </div></details>
 <details><summary><strong>md4c_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|md4c|10|1|0|1|1|1|
-<p><strong>At md4c/md4c.c</strong></p>
+<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -4739,7 +4739,6 @@ md_consume_link_reference_definitions(MD_CTX* ctx)
@@ -3307,10 +2959,7 @@
 </div></details>
 <details><summary><strong>ndpi_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|ndpi|1|1|1|1|1|2|
-<p><strong>At src/lib/protocols/tls.c</strong></p>
+<br><p><strong>At src/lib/protocols/tls.c</strong></p>
 
 ```patch
 @@ -243,7 +243,7 @@ static void processCertificateElements(struct ndpi_detection_module_struct *ndpi
@@ -3327,10 +2976,7 @@
 </div></details>
 <details><summary><strong>ndpi_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|ndpi|2|1|0|1|1|1|
-<p><strong>At src/lib/ndpi_main.c</strong></p>
+<br><p><strong>At src/lib/ndpi_main.c</strong></p>
 
 ```patch
 @@ -4687,7 +4687,6 @@ ndpi_protocol ndpi_detection_process_packet(struct ndpi_detection_module_struct
@@ -3346,10 +2992,7 @@
 </div></details>
 <details><summary><strong>ndpi_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|ndpi|3|1|1|2|1|3|
-<p><strong>At src/lib/protocols/syslog.c</strong></p>
+<br><p><strong>At src/lib/protocols/syslog.c</strong></p>
 
 ```patch
 @@ -73,8 +73,7 @@ void ndpi_search_syslog(struct ndpi_detection_module_struct
@@ -3368,10 +3011,7 @@
 </div></details>
 <details><summary><strong>ndpi_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|ndpi|4|1|0|5|1|5|
-<p><strong>At src/lib/protocols/http.c</strong></p>
+<br><p><strong>At src/lib/protocols/http.c</strong></p>
 
 ```patch
 @@ -414,11 +414,6 @@ static void ndpi_http_parse_subprotocol(struct ndpi_detection_module_struct *ndp
@@ -3390,10 +3030,7 @@
 </div></details>
 <details><summary><strong>openssl_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|1|1|7|11|3|18|
-<p><strong>At crypto/pem/pem_lib.c</strong></p>
+<br><p><strong>At crypto/pem/pem_lib.c</strong></p>
 
 ```patch
 @@ -806,7 +806,7 @@ static int get_header_and_data(BIO *bp, BIO **header, BIO **data, char *name,
@@ -3440,10 +3077,7 @@
 </div></details>
 <details><summary><strong>openssl_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|2|1|1|2|1|3|
-<p><strong>At crypto/bio/b_print.c</strong></p>
+<br><p><strong>At crypto/bio/b_print.c</strong></p>
 
 ```patch
 @@ -640,8 +640,7 @@ fmtfp(char **sbuffer,
@@ -3462,10 +3096,7 @@
 </div></details>
 <details><summary><strong>openssl_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|3|1|0|1|1|1|
-<p><strong>At crypto/evp/ctrl_params_translate.c</strong></p>
+<br><p><strong>At crypto/evp/ctrl_params_translate.c</strong></p>
 
 ```patch
 @@ -1564,7 +1564,6 @@ static int get_payload_public_key(enum state state,
@@ -3482,10 +3113,7 @@
 </div></details>
 <details><summary><strong>openssl_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|4|1|3|4|3|7|
-<p><strong>At crypto/bn/bn_div.c</strong></p>
+<br><p><strong>At crypto/bn/bn_div.c</strong></p>
 
 ```patch
 @@ -268,7 +268,7 @@ int bn_div_fixed_top(BIGNUM *dv, BIGNUM *rm, const BIGNUM *num,
@@ -3520,10 +3148,7 @@
 </div></details>
 <details><summary><strong>openssl_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|5|1|8|10|1|18|
-<p><strong>At crypto/x509/v3_purp.c</strong></p>
+<br><p><strong>At crypto/x509/v3_purp.c</strong></p>
 
 ```patch
 @@ -362,20 +362,18 @@ static int setup_crldp(X509 *x)
@@ -3558,10 +3183,7 @@
 </div></details>
 <details><summary><strong>openssl_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|6|1|2|0|2|2|
-<p><strong>At crypto/dh/dh_group_params.c</strong></p>
+<br><p><strong>At crypto/dh/dh_group_params.c</strong></p>
 
 ```patch
 @@ -34,6 +34,7 @@ static DH *dh_param_init(OSSL_LIB_CTX *libctx, const DH_NAMED_GROUP *group)
@@ -3585,10 +3207,7 @@
 </div></details>
 <details><summary><strong>openssl_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|7|1|16|5|1|21|
-<p><strong>At crypto/rsa/rsa_sp800_56b_check.c</strong></p>
+<br><p><strong>At crypto/rsa/rsa_sp800_56b_check.c</strong></p>
 
 ```patch
 @@ -222,17 +222,28 @@ int ossl_rsa_check_private_exponent(const RSA *rsa, int nbits, BN_CTX *ctx)
@@ -3629,10 +3248,7 @@
 </div></details>
 <details><summary><strong>openssl_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|8|1|0|3|1|3|
-<p><strong>At crypto/evp/ctrl_params_translate.c</strong></p>
+<br><p><strong>At crypto/evp/ctrl_params_translate.c</strong></p>
 
 ```patch
 @@ -2097,9 +2097,6 @@ static const struct translation_st evp_pkey_ctx_translations[] = {
@@ -3650,10 +3266,7 @@
 </div></details>
 <details><summary><strong>openssl_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|9|1|0|5|1|5|
-<p><strong>At crypto/ffc/ffc_params_validate.c</strong></p>
+<br><p><strong>At crypto/ffc/ffc_params_validate.c</strong></p>
 
 ```patch
 @@ -99,11 +99,6 @@ int ffc_params_simple_validate(OPENSSL_CTX *libctx, FFC_PARAMS *params, int type
@@ -3673,10 +3286,7 @@
 </div></details>
 <details><summary><strong>openssl_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|10|3|4|13|5|17|
-<p><strong>At crypto/ffc/ffc_params_validate.c</strong></p>
+<br><p><strong>At crypto/ffc/ffc_params_validate.c</strong></p>
 
 ```patch
 @@ -152,12 +152,8 @@ int ossl_ffc_params_full_validate(OSSL_LIB_CTX *libctx, const FFC_PARAMS *params
@@ -3743,10 +3353,7 @@
 </div></details>
 <details><summary><strong>openssl_11</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|11|2|15|17|4|32|
-<p><strong>At crypto/x509/x509_cmp.c</strong></p>
+<br><p><strong>At crypto/x509/x509_cmp.c</strong></p>
 
 ```patch
 @@ -142,8 +142,6 @@ int X509_cmp(const X509 *a, const X509 *b)
@@ -3817,10 +3424,7 @@
 </div></details>
 <details><summary><strong>openssl_12</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|12|1|0|5|1|5|
-<p><strong>At crypto/rand/rand_lib.c</strong></p>
+<br><p><strong>At crypto/rand/rand_lib.c</strong></p>
 
 ```patch
 @@ -469,11 +469,6 @@ static EVP_RAND_CTX *rand_new_drbg(OPENSSL_CTX *libctx, EVP_RAND_CTX *parent,
@@ -3840,10 +3444,7 @@
 </div></details>
 <details><summary><strong>openssl_13</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|13|4|0|8|4|8|
-<p><strong>At crypto/rsa/rsa_pmeth.c</strong></p>
+<br><p><strong>At crypto/rsa/rsa_pmeth.c</strong></p>
 
 ```patch
 @@ -382,8 +382,6 @@ static int check_padding_md(const EVP_MD *md, int padding)
@@ -3903,10 +3504,7 @@
 </div></details>
 <details><summary><strong>openssl_14</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|14|2|17|1|2|18|
-<p><strong>At crypto/evp/p_lib.c</strong></p>
+<br><p><strong>At crypto/evp/p_lib.c</strong></p>
 
 ```patch
 @@ -709,7 +709,7 @@ int EVP_PKEY_assign(EVP_PKEY *pkey, int type, void *key)
@@ -3953,10 +3551,7 @@
 </div></details>
 <details><summary><strong>openssl_15</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|15|1|3|3|1|6|
-<p><strong>At crypto/x509/x509_vfy.c</strong></p>
+<br><p><strong>At crypto/x509/x509_vfy.c</strong></p>
 
 ```patch
 @@ -328,12 +328,12 @@ static X509 *find_issuer(X509_STORE_CTX *ctx, STACK_OF(X509) *sk, X509 *x)
@@ -3980,10 +3575,7 @@
 </div></details>
 <details><summary><strong>openssl_16</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|16|1|1|1|1|2|
-<p><strong>At ssl/ssl_cert.c</strong></p>
+<br><p><strong>At ssl/ssl_cert.c</strong></p>
 
 ```patch
 @@ -878,7 +878,7 @@ int ssl_build_cert_chain(SSL *s, SSL_CTX *ctx, int flags)
@@ -4000,10 +3592,7 @@
 </div></details>
 <details><summary><strong>openssl_17</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|17|1|0|3|2|3|
-<p><strong>At crypto/err/err_local.h</strong></p>
+<br><p><strong>At crypto/err/err_local.h</strong></p>
 
 ```patch
 @@ -27,7 +27,6 @@ static ossl_inline void err_clear_data(ERR_STATE *es, size_t i, int deall)
@@ -4029,10 +3618,7 @@
 </div></details>
 <details><summary><strong>openssl_18</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|18|1|6|13|5|19|
-<p><strong>At crypto/params_from_text.c</strong></p>
+<br><p><strong>At crypto/params_from_text.c</strong></p>
 
 ```patch
 @@ -28,7 +28,6 @@ static int prepare_from_text(const OSSL_PARAM *paramdefs, const char *key,
@@ -4098,10 +3684,7 @@
 </div></details>
 <details><summary><strong>openssl_19</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|19|1|0|4|1|4|
-<p><strong>At crypto/store/store_lib.c</strong></p>
+<br><p><strong>At crypto/store/store_lib.c</strong></p>
 
 ```patch
 @@ -272,10 +272,6 @@ int OSSL_STORE_find(OSSL_STORE_CTX *ctx, const OSSL_STORE_SEARCH *search)
@@ -4120,10 +3703,7 @@
 </div></details>
 <details><summary><strong>openssl_20</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|20|1|8|27|5|35|
-<p><strong>At crypto/evp/m_sigver.c</strong></p>
+<br><p><strong>At crypto/evp/m_sigver.c</strong></p>
 
 ```patch
 @@ -400,7 +400,7 @@ int EVP_DigestSignFinal(EVP_MD_CTX *ctx, unsigned char *sigret,
@@ -4196,10 +3776,7 @@
 </div></details>
 <details><summary><strong>openssl_21</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|21|1|0|4|4|4|
-<p><strong>At crypto/evp/pmeth_lib.c</strong></p>
+<br><p><strong>At crypto/evp/pmeth_lib.c</strong></p>
 
 ```patch
 @@ -500,7 +500,6 @@ EVP_PKEY_CTX *EVP_PKEY_CTX_dup(const EVP_PKEY_CTX *pctx)
@@ -4240,10 +3817,7 @@
 </div></details>
 <details><summary><strong>openssl_22</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|22|1|1|7|2|8|
-<p><strong>At ssl/statem/extensions_clnt.c</strong></p>
+<br><p><strong>At ssl/statem/extensions_clnt.c</strong></p>
 
 ```patch
 @@ -234,7 +234,7 @@ EXT_RETURN tls_construct_ctos_supported_groups(SSL *s, WPACKET *pkt,
@@ -4272,10 +3846,7 @@
 </div></details>
 <details><summary><strong>openssl_23</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|23|3|4|11|4|15|
-<p><strong>At crypto/rsa/rsa_local.h</strong></p>
+<br><p><strong>At crypto/rsa/rsa_local.h</strong></p>
 
 ```patch
 @@ -14,6 +14,7 @@
@@ -4333,10 +3904,7 @@
 </div></details>
 <details><summary><strong>openssl_24</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|24|1|1|1|1|2|
-<p><strong>At crypto/pem/pem_pk8.c</strong></p>
+<br><p><strong>At crypto/pem/pem_pk8.c</strong></p>
 
 ```patch
 @@ -99,7 +99,7 @@ static int do_pk8pkey(BIO *bp, const EVP_PKEY *x, int isder, int nid,
@@ -4354,10 +3922,7 @@
 </div></details>
 <details><summary><strong>openssl_25</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|25|1|0|2|1|2|
-<p><strong>At crypto/pkcs12/p12_sbag.c</strong></p>
+<br><p><strong>At crypto/pkcs12/p12_sbag.c</strong></p>
 
 ```patch
 @@ -212,11 +212,9 @@ PKCS12_SAFEBAG *PKCS12_SAFEBAG_create_pkcs8_encrypt_ex(int pbe_nid,
@@ -4376,10 +3941,7 @@
 </div></details>
 <details><summary><strong>openssl_26</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|26|1|0|1|1|1|
-<p><strong>At crypto/x509/x509_vpm.c</strong></p>
+<br><p><strong>At crypto/x509/x509_vpm.c</strong></p>
 
 ```patch
 @@ -199,7 +199,6 @@ int X509_VERIFY_PARAM_inherit(X509_VERIFY_PARAM *dest,
@@ -4394,10 +3956,7 @@
 </div></details>
 <details><summary><strong>openssl_27</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|27|1|4|4|3|8|
-<p><strong>At ssl/ssl_stat.c</strong></p>
+<br><p><strong>At ssl/ssl_stat.c</strong></p>
 
 ```patch
 @@ -137,9 +137,9 @@ const char *SSL_state_string(const SSL *s)
@@ -4435,10 +3994,7 @@
 </div></details>
 <details><summary><strong>openssl_28</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|openssl|28|3|2|36|5|38|
-<p><strong>At crypto/asn1/a_dup.c</strong></p>
+<br><p><strong>At crypto/asn1/a_dup.c</strong></p>
 
 ```patch
 @@ -9,7 +9,7 @@
@@ -4527,10 +4083,7 @@
 </div></details>
 <details><summary><strong>proj_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|1|1|0|3|1|3|
-<p><strong>At src/projections/omerc.cpp</strong></p>
+<br><p><strong>At src/projections/omerc.cpp</strong></p>
 
 ```patch
 @@ -191,9 +191,6 @@ PJ *PROJECTION(omerc) {
@@ -4549,10 +4102,7 @@
 </div></details>
 <details><summary><strong>proj_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|2|1|0|4|1|4|
-<p><strong>At src/projections/airy.cpp</strong></p>
+<br><p><strong>At src/projections/airy.cpp</strong></p>
 
 ```patch
 @@ -79,10 +79,6 @@ static PJ_XY s_forward (PJ_LP lp, PJ *P) {           /* Spheroidal, forward */
@@ -4572,10 +4122,7 @@
 </div></details>
 <details><summary><strong>proj_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|3|1|0|4|1|4|
-<p><strong>At src/projections/isea.cpp</strong></p>
+<br><p><strong>At src/projections/isea.cpp</strong></p>
 
 ```patch
 @@ -898,10 +898,6 @@ static int isea_hex(struct isea_dgg *g, int tri,
@@ -4592,10 +4139,7 @@
 </div></details>
 <details><summary><strong>proj_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|4|1|0|3|2|3|
-<p><strong>At src/iso19111/io.cpp</strong></p>
+<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
 @@ -6899,7 +6899,6 @@ PROJStringParser::Private::buildGeographicCRS(int iStep, int iUnitConvert,
@@ -4618,10 +4162,7 @@
 </div></details>
 <details><summary><strong>proj_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|5|1|0|3|1|3|
-<p><strong>At src/iso19111/c_api.cpp</strong></p>
+<br><p><strong>At src/iso19111/c_api.cpp</strong></p>
 
 ```patch
 @@ -7664,9 +7664,6 @@ int proj_get_suggested_operation(PJ_CONTEXT *ctx, PJ_OBJ_LIST *operations,
@@ -4639,10 +4180,7 @@
 </div></details>
 <details><summary><strong>proj_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|6|1|0|9|1|9|
-<p><strong>At src/iso19111/crs.cpp</strong></p>
+<br><p><strong>At src/iso19111/crs.cpp</strong></p>
 
 ```patch
 @@ -3728,15 +3728,6 @@ ProjectedCRS::identify(const io::AuthorityFactoryPtr &authorityFactory) const {
@@ -4667,10 +4205,7 @@
 </div></details>
 <details><summary><strong>proj_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|7|1|1|1|1|2|
-<p><strong>At src/iso19111/metadata.cpp</strong></p>
+<br><p><strong>At src/iso19111/metadata.cpp</strong></p>
 
 ```patch
 @@ -1124,7 +1124,7 @@ void Identifier::_exportToJSON(JSONFormatter *formatter) const {
@@ -4687,10 +4222,7 @@
 </div></details>
 <details><summary><strong>proj_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|8|2|1|3|2|4|
-<p><strong>At src/projections/aea.cpp</strong></p>
+<br><p><strong>At src/projections/aea.cpp</strong></p>
 
 ```patch
 @@ -155,8 +155,6 @@ static PJ *setup(PJ *P) {
@@ -4721,10 +4253,7 @@
 </div></details>
 <details><summary><strong>proj_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|9|1|1|5|1|6|
-<p><strong>At src/projections/urm5.cpp</strong></p>
+<br><p><strong>At src/projections/urm5.cpp</strong></p>
 
 ```patch
 @@ -45,11 +45,7 @@ PJ *PROJECTION(urm5) {
@@ -4745,10 +4274,7 @@
 </div></details>
 <details><summary><strong>proj_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|10|1|1|1|1|2|
-<p><strong>At src/projections/aeqd.cpp</strong></p>
+<br><p><strong>At src/projections/aeqd.cpp</strong></p>
 
 ```patch
 @@ -151,7 +151,7 @@ oblcon:
@@ -4766,10 +4292,7 @@
 </div></details>
 <details><summary><strong>proj_11</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|11|1|0|4|1|4|
-<p><strong>At src/projections/lcc.cpp</strong></p>
+<br><p><strong>At src/projections/lcc.cpp</strong></p>
 
 ```patch
 @@ -108,10 +108,6 @@ PJ *PROJECTION(lcc) {
@@ -4789,10 +4312,7 @@
 </div></details>
 <details><summary><strong>proj_12</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|12|1|1|6|1|7|
-<p><strong>At src/projections/sterea.cpp</strong></p>
+<br><p><strong>At src/projections/sterea.cpp</strong></p>
 
 ```patch
 @@ -53,12 +53,7 @@ static PJ_XY e_forward (PJ_LP lp, PJ *P) {          /* Ellipsoidal, forward */
@@ -4815,10 +4335,7 @@
 </div></details>
 <details><summary><strong>proj_13</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|13|1|0|4|1|4|
-<p><strong>At src/ell_set.cpp</strong></p>
+<br><p><strong>At src/ell_set.cpp</strong></p>
 
 ```patch
 @@ -399,10 +399,6 @@ static int ellps_spherification (PJ *P) {
@@ -4837,10 +4354,7 @@
 </div></details>
 <details><summary><strong>proj_14</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|14|1|2|2|2|4|
-<p><strong>At src/iso19111/factory.cpp</strong></p>
+<br><p><strong>At src/iso19111/factory.cpp</strong></p>
 
 ```patch
 @@ -5642,7 +5642,7 @@ AuthorityFactory::createObjectsFromNameEx(
@@ -4867,10 +4381,7 @@
 </div></details>
 <details><summary><strong>proj_15</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|15|1|0|6|1|6|
-<p><strong>At src/iso19111/io.cpp</strong></p>
+<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
 @@ -6132,12 +6132,6 @@ static BaseObjectNNPtr createFromUserInput(const std::string &text,
@@ -4892,10 +4403,7 @@
 </div></details>
 <details><summary><strong>proj_16</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|16|1|0|3|1|3|
-<p><strong>At src/projections/lcc.cpp</strong></p>
+<br><p><strong>At src/projections/lcc.cpp</strong></p>
 
 ```patch
 @@ -125,9 +125,6 @@ PJ *PROJECTION(lcc) {
@@ -4914,10 +4422,7 @@
 </div></details>
 <details><summary><strong>proj_17</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|17|1|0|2|1|2|
-<p><strong>At src/projections/omerc.cpp</strong></p>
+<br><p><strong>At src/projections/omerc.cpp</strong></p>
 
 ```patch
 @@ -154,8 +154,6 @@ PJ *PROJECTION(omerc) {
@@ -4935,10 +4440,7 @@
 </div></details>
 <details><summary><strong>proj_18</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|18|1|0|4|1|4|
-<p><strong>At src/projections/tmerc.cpp</strong></p>
+<br><p><strong>At src/projections/tmerc.cpp</strong></p>
 
 ```patch
 @@ -188,10 +188,6 @@ static PJ_LP approx_s_inv (PJ_XY xy, PJ *P) {
@@ -4957,10 +4459,7 @@
 </div></details>
 <details><summary><strong>proj_19</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|19|1|1|2|2|3|
-<p><strong>At src/4D_api.cpp</strong></p>
+<br><p><strong>At src/4D_api.cpp</strong></p>
 
 ```patch
 @@ -362,7 +362,6 @@ size_t proj_trans_generic (
@@ -4984,10 +4483,7 @@
 </div></details>
 <details><summary><strong>proj_20</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|20|1|1|4|1|5|
-<p><strong>At src/grids.cpp</strong></p>
+<br><p><strong>At src/grids.cpp</strong></p>
 
 ```patch
 @@ -1899,10 +1899,7 @@ std::unique_ptr<NTv2GridSet> NTv2GridSet::open(PJ_CONTEXT *ctx,
@@ -5007,10 +4503,7 @@
 </div></details>
 <details><summary><strong>proj_21</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|21|1|0|3|1|3|
-<p><strong>At src/projections/laea.cpp</strong></p>
+<br><p><strong>At src/projections/laea.cpp</strong></p>
 
 ```patch
 @@ -248,9 +248,6 @@ PJ *PROJECTION(laea) {
@@ -5028,10 +4521,7 @@
 </div></details>
 <details><summary><strong>proj_22</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|22|1|0|4|1|4|
-<p><strong>At src/projections/aea.cpp</strong></p>
+<br><p><strong>At src/projections/aea.cpp</strong></p>
 
 ```patch
 @@ -180,10 +180,6 @@ static PJ *setup(PJ *P) {
@@ -5050,10 +4540,7 @@
 </div></details>
 <details><summary><strong>proj_23</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|23|1|0|4|1|4|
-<p><strong>At src/iso19111/c_api.cpp</strong></p>
+<br><p><strong>At src/iso19111/c_api.cpp</strong></p>
 
 ```patch
 @@ -348,10 +348,6 @@ const char *proj_context_get_database_metadata(PJ_CONTEXT *ctx,
@@ -5073,10 +4560,7 @@
 </div></details>
 <details><summary><strong>proj_24</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|24|1|0|4|1|4|
-<p><strong>At src/projections/labrd.cpp</strong></p>
+<br><p><strong>At src/projections/labrd.cpp</strong></p>
 
 ```patch
 @@ -108,10 +108,6 @@ PJ *PROJECTION(labrd) {
@@ -5095,10 +4579,7 @@
 </div></details>
 <details><summary><strong>proj_25</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|25|1|0|6|1|6|
-<p><strong>At src/iso19111/operation/coordinateoperationfactory.cpp</strong></p>
+<br><p><strong>At src/iso19111/operation/coordinateoperationfactory.cpp</strong></p>
 
 ```patch
 @@ -5346,12 +5346,6 @@ CoordinateOperationFactory::createOperations(
@@ -5119,10 +4600,7 @@
 </div></details>
 <details><summary><strong>proj_26</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|26|1|2|2|1|4|
-<p><strong>At src/iso19111/operation/transformation.cpp</strong></p>
+<br><p><strong>At src/iso19111/operation/transformation.cpp</strong></p>
 
 ```patch
 @@ -2806,14 +2806,14 @@ void Transformation::_exportToPROJString(
@@ -5146,10 +4624,7 @@
 </div></details>
 <details><summary><strong>proj_27</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|27|1|0|6|1|6|
-<p><strong>At src/iso19111/io.cpp</strong></p>
+<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
 @@ -3839,12 +3839,6 @@ WKTParser::Private::buildProjectedCRS(const WKTNodeNNPtr &node) {
@@ -5169,10 +4644,7 @@
 </div></details>
 <details><summary><strong>proj_28</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|proj|28|1|1|4|1|5|
-<p><strong>At src/projections/stere.cpp</strong></p>
+<br><p><strong>At src/projections/stere.cpp</strong></p>
 
 ```patch
 @@ -86,10 +86,7 @@ static PJ_XY stere_e_forward (PJ_LP lp, PJ *P) {          /* Ellipsoidal, forwar
@@ -5193,10 +4665,7 @@
 </div></details>
 <details><summary><strong>wget2_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wget2|1|1|7|6|5|13|
-<p><strong>At src/wget.c</strong></p>
+<br><p><strong>At src/wget.c</strong></p>
 
 ```patch
 @@ -2042,8 +2042,9 @@ static void process_response(wget_http_response *resp)
@@ -5249,10 +4718,7 @@
 </div></details>
 <details><summary><strong>wget2_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wget2|2|1|3|5|3|8|
-<p><strong>At src/wget.c</strong></p>
+<br><p><strong>At src/wget.c</strong></p>
 
 ```patch
 @@ -3304,8 +3304,7 @@ static int WGET_GCC_NONNULL((1)) prepare_file(wget_http_response *resp, const ch
@@ -5293,10 +4759,7 @@
 </div></details>
 <details><summary><strong>wget2_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wget2|3|1|2|3|2|5|
-<p><strong>At libwget/decompressor.c</strong></p>
+<br><p><strong>At libwget/decompressor.c</strong></p>
 
 ```patch
 @@ -530,7 +530,7 @@ wget_decompressor *wget_decompress_open(
@@ -5322,10 +4785,7 @@
 </div></details>
 <details><summary><strong>wireshark_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wireshark|1|1|2|21|1|23|
-<p><strong>At epan/ftypes/ftype-integer.c</strong></p>
+<br><p><strong>At epan/ftypes/ftype-integer.c</strong></p>
 
 ```patch
 @@ -420,32 +420,13 @@ char_repr_len(fvalue_t *fv _U_, ftrepr_t rtype _U_, int field_display _U_)
@@ -5368,10 +4828,7 @@
 </div></details>
 <details><summary><strong>wireshark_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wireshark|2|1|4|7|1|11|
-<p><strong>At epan/wslua/wslua_tvb.c</strong></p>
+<br><p><strong>At epan/wslua/wslua_tvb.c</strong></p>
 
 ```patch
 @@ -1399,13 +1399,10 @@ WSLUA_METAMETHOD TvbRange__tostring(lua_State* L) {
@@ -5396,10 +4853,7 @@
 </div></details>
 <details><summary><strong>wireshark_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wireshark|3|1|1|1|1|2|
-<p><strong>At epan/dissectors/packet-ip.c</strong></p>
+<br><p><strong>At epan/dissectors/packet-ip.c</strong></p>
 
 ```patch
 @@ -2604,7 +2604,7 @@ proto_register_ip(void)
@@ -5415,10 +4869,7 @@
 </div></details>
 <details><summary><strong>wireshark_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wireshark|4|1|9|10|3|19|
-<p><strong>At epan/crypt/dot11decrypt.c</strong></p>
+<br><p><strong>At epan/crypt/dot11decrypt.c</strong></p>
 
 ```patch
 @@ -328,8 +328,8 @@ Dot11DecryptCopyKey(PDOT11DECRYPT_SEC_ASSOCIATION sa, PDOT11DECRYPT_KEY_ITEM key
@@ -5465,10 +4916,7 @@
 </div></details>
 <details><summary><strong>wireshark_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wireshark|5|1|0|2|1|2|
-<p><strong>At epan/print.c</strong></p>
+<br><p><strong>At epan/print.c</strong></p>
 
 ```patch
 @@ -1367,10 +1367,8 @@ ek_write_attr(GSList *attr_instances, write_json_data *pdata)
@@ -5487,10 +4935,7 @@
 </div></details>
 <details><summary><strong>wireshark_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|wireshark|6|1|3|10|1|13|
-<p><strong>At epan/wslua/wslua_byte_array.c</strong></p>
+<br><p><strong>At epan/wslua/wslua_byte_array.c</strong></p>
 
 ```patch
 @@ -259,20 +259,13 @@ WSLUA_METHOD ByteArray_base64_decode(lua_State* L) {
@@ -5521,10 +4966,7 @@
 </div></details>
 <details><summary><strong>xbps_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|xbps|1|1|0|8|1|8|
-<p><strong>At lib/transaction_files.c</strong></p>
+<br><p><strong>At lib/transaction_files.c</strong></p>
 
 ```patch
 @@ -445,14 +445,6 @@ collect_file(struct xbps_handle *xhp, const char *file, size_t size,
@@ -5548,10 +4990,7 @@
 </div></details>
 <details><summary><strong>xbps_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|xbps|2|1|3|2|3|5|
-<p><strong>At lib/repo.c</strong></p>
+<br><p><strong>At lib/repo.c</strong></p>
 
 ```patch
 @@ -156,6 +156,7 @@ repo_open_local(struct xbps_repo *repo, const char *repofile)
@@ -5585,10 +5024,7 @@
 </div></details>
 <details><summary><strong>xbps_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|xbps|3|1|3|2|1|5|
-<p><strong>At lib/transaction_check_revdeps.c</strong></p>
+<br><p><strong>At lib/transaction_check_revdeps.c</strong></p>
 
 ```patch
 @@ -174,8 +174,9 @@ xbps_transaction_check_revdeps(struct xbps_handle *xhp, xbps_array_t pkgs)
@@ -5608,10 +5044,7 @@
 </div></details>
 <details><summary><strong>xbps_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|xbps|4|1|1|1|2|2|
-<p><strong>At lib/package_orphans.c</strong></p>
+<br><p><strong>At lib/package_orphans.c</strong></p>
 
 ```patch
 @@ -156,6 +156,7 @@ xbps_find_pkg_orphans(struct xbps_handle *xhp, xbps_array_t orphans_user)
@@ -5634,10 +5067,7 @@
 </div></details>
 <details><summary><strong>xbps_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|xbps|5|1|0|4|1|4|
-<p><strong>At lib/transaction_revdeps.c</strong></p>
+<br><p><strong>At lib/transaction_revdeps.c</strong></p>
 
 ```patch
 @@ -238,10 +238,6 @@ xbps_transaction_revdeps(struct xbps_handle *xhp, xbps_array_t pkgs)
@@ -5657,10 +5087,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|1|1|0|1|1|1|
-<p><strong>At src/singledocparser.cpp</strong></p>
+<br><p><strong>At src/singledocparser.cpp</strong></p>
 
 ```patch
 @@ -48,7 +48,6 @@ void SingleDocParser::HandleDocument(EventHandler& eventHandler) {
@@ -5675,10 +5102,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|2|1|0|2|1|2|
-<p><strong>At src/emitter.cpp</strong></p>
+<br><p><strong>At src/emitter.cpp</strong></p>
 
 ```patch
 @@ -585,8 +585,6 @@ void Emitter::BlockMapPrepareLongKeyValue(EmitterNodeType::value child) {
@@ -5696,10 +5120,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|3|1|3|6|1|9|
-<p><strong>At src/singledocparser.cpp</strong></p>
+<br><p><strong>At src/singledocparser.cpp</strong></p>
 
 ```patch
 @@ -90,17 +90,14 @@ void SingleDocParser::HandleNode(EventHandler& eventHandler) {
@@ -5726,10 +5147,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|4|1|0|4|2|4|
-<p><strong>At include/yaml-cpp/node/impl.h</strong></p>
+<br><p><strong>At include/yaml-cpp/node/impl.h</strong></p>
 
 ```patch
 @@ -110,8 +110,6 @@ struct as_if<std::string, S> {
@@ -5754,10 +5172,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|5|1|1|1|1|2|
-<p><strong>At src/emitter.cpp</strong></p>
+<br><p><strong>At src/emitter.cpp</strong></p>
 
 ```patch
 @@ -708,7 +708,7 @@ Emitter& Emitter::Write(const std::string& str) {
@@ -5773,10 +5188,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_6</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|6|1|1|1|1|2|
-<p><strong>At src/scanscalar.cpp</strong></p>
+<br><p><strong>At src/scanscalar.cpp</strong></p>
 
 ```patch
 @@ -204,7 +204,7 @@ std::string ScanScalar(Stream& INPUT, ScanScalarParams& params) {
@@ -5793,10 +5205,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_7</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|7|1|1|5|1|6|
-<p><strong>At src/emitter.cpp</strong></p>
+<br><p><strong>At src/emitter.cpp</strong></p>
 
 ```patch
 @@ -249,12 +249,8 @@ void Emitter::EmitEndMap() {
@@ -5818,10 +5227,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_8</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|8|1|2|2|1|4|
-<p><strong>At src/emitterutils.cpp</strong></p>
+<br><p><strong>At src/emitterutils.cpp</strong></p>
 
 ```patch
 @@ -366,13 +366,13 @@ bool WriteDoubleQuotedString(ostream_wrapper& out, const std::string& str,
@@ -5846,10 +5252,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_9</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|9|1|1|1|1|2|
-<p><strong>At src/exp.h</strong></p>
+<br><p><strong>At src/exp.h</strong></p>
 
 ```patch
 @@ -37,7 +37,7 @@ inline const RegEx& Blank() {
@@ -5867,10 +5270,7 @@
 </div></details>
 <details><summary><strong>yaml_cpp_10</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yaml_cpp|10|1|0|5|1|5|
-<p><strong>At src/singledocparser.cpp</strong></p>
+<br><p><strong>At src/singledocparser.cpp</strong></p>
 
 ```patch
 @@ -79,11 +79,6 @@ void SingleDocParser::HandleNode(EventHandler& eventHandler) {
@@ -5888,10 +5288,7 @@
 </div></details>
 <details><summary><strong>yara_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yara|1|1|1|1|1|2|
-<p><strong>At libyara/parser.c</strong></p>
+<br><p><strong>At libyara/parser.c</strong></p>
 
 ```patch
 @@ -730,7 +730,7 @@ int yr_parser_reduce_rule_declaration_phase_1(
@@ -5909,10 +5306,7 @@
 </div></details>
 <details><summary><strong>yara_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yara|2|1|1|3|1|4|
-<p><strong>At libyara/scan.c</strong></p>
+<br><p><strong>At libyara/scan.c</strong></p>
 
 ```patch
 @@ -196,9 +196,7 @@ static int _yr_scan_wicompare(
@@ -5931,10 +5325,7 @@
 </div></details>
 <details><summary><strong>yara_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yara|3|1|0|1|1|1|
-<p><strong>At libyara/atoms.c</strong></p>
+<br><p><strong>At libyara/atoms.c</strong></p>
 
 ```patch
 @@ -1072,7 +1072,6 @@ static int _yr_atoms_extract_from_re(
@@ -5949,10 +5340,7 @@
 </div></details>
 <details><summary><strong>yara_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yara|4|2|4|5|2|9|
-<p><strong>At libyara/include/yara/globals.h</strong></p>
+<br><p><strong>At libyara/include/yara/globals.h</strong></p>
 
 ```patch
 @@ -30,14 +30,13 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
@@ -5987,10 +5375,7 @@
 </div></details>
 <details><summary><strong>yara_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|yara|5|2|20|4|3|24|
-<p><strong>At libyara/parser.c</strong></p>
+<br><p><strong>At libyara/parser.c</strong></p>
 
 ```patch
 @@ -853,6 +853,10 @@ int yr_parser_reduce_rule_declaration_phase_1(
@@ -6046,10 +5431,7 @@
 </div></details>
 <details><summary><strong>zsh_1</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|zsh|1|1|1|1|1|2|
-<p><strong>At Src/exec.c</strong></p>
+<br><p><strong>At Src/exec.c</strong></p>
 
 ```patch
 @@ -4622,7 +4622,7 @@ getoutput(char *cmd, int qt)
@@ -6065,10 +5447,7 @@
 </div></details>
 <details><summary><strong>zsh_2</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|zsh|2|1|1|21|2|22|
-<p><strong>At Src/Zle/zle_keymap.c</strong></p>
+<br><p><strong>At Src/Zle/zle_keymap.c</strong></p>
 
 ```patch
 @@ -155,7 +155,7 @@ createkeymapnamtab(void)
@@ -6110,10 +5489,7 @@
 </div></details>
 <details><summary><strong>zsh_3</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|zsh|3|1|1|1|1|2|
-<p><strong>At Src/parse.c</strong></p>
+<br><p><strong>At Src/parse.c</strong></p>
 
 ```patch
 @@ -2509,7 +2509,7 @@ par_cond_2(void)
@@ -6131,10 +5507,7 @@
 </div></details>
 <details><summary><strong>zsh_4</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|zsh|4|1|5|7|1|12|
-<p><strong>At Src/subst.c</strong></p>
+<br><p><strong>At Src/subst.c</strong></p>
 
 ```patch
 @@ -3362,15 +3362,13 @@ colonsubscript:
@@ -6164,10 +5537,7 @@
 </div></details>
 <details><summary><strong>zsh_5</strong></summary><div markdown="1">
 
-|Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
-|--|--|--|--|--|--|--|
-|zsh|5|1|1|2|1|3|
-<p><strong>At Src/Modules/zutil.c</strong></p>
+<br><p><strong>At Src/Modules/zutil.c</strong></p>
 
 ```patch
 @@ -200,8 +200,7 @@ printstylenode(HashNode hn, int printflags)
