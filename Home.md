@@ -1,4 +1,4 @@
-If you want to see more details, check [defects4cpp_bugs_info](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Defects4cpp_bugs_info/).
+# Defects4cpp Bugs
 |Project|BugID|Files|LinesAdd|LinesDel|Methods|LinesMod|
 |--|--|--|--|--|--|--|
 |[coreutils](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#1)|1|1|1|1|1|2|
