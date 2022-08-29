@@ -12,7 +12,7 @@
 |cpp_peglib|[7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#7)|1|0|1|1|1|
 |cpp_peglib|[8](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#8)|1|1|1|1|2|
 |cpp_peglib|[9](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#9)|1|0|8|2|8|
-|cpp_peglib|[10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#10)|1|0|1|1|1|
+|cpp_peglib|[10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#10)|1|9|14|3|23|
 |cppcheck|[1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cppcheck#1)|1|6|14|1|20|
 |cppcheck|[2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cppcheck#2)|1|0|2|1|2|
 |cppcheck|[3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cppcheck#3)|2|2|40|3|42|

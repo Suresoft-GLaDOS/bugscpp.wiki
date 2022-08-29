@@ -148,16 +148,52 @@ Link : https://github.com/yhirose/cpp-peglib/commit/5b9daaf0906f2ac45cb0639f11e7
 
 ```
 # #10
-Link : https://github.com/yhirose/cpp-peglib/commit/ff9e5d6ea30ca7286f02477b482772e32e551b64
-<p><strong>At test/test2.cc</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/b92da07beddd286cc16ef3620793e297a5f17a6c
+<p><strong>At peglib.h</strong></p>
 
 ```patch
-@@ -331,7 +331,6 @@ TEST_CASE("Packrat parser test with precedence expression parser", "[packrat]")
-     Atom        <- _? Number _?
-     Number      <- [0-9]+
-     Operator    <- '+' / '-' / '*' / '/'
-+    _           <- ' '+
-   )");
-   bool ret = parser;
+@@ -827,7 +827,7 @@ public:
+   std::vector<Definition *> rule_stack;
+   std::vector<std::vector<std::shared_ptr<Ope>>> args_stack;
++  size_t in_token_boundary_count = 0;
+-  bool in_token = false;
+   std::shared_ptr<Ope> whitespaceOpe;
+   bool in_whitespace = false;
+@@ -2392,7 +2392,7 @@ inline size_t parse_literal(const char *s, size_t n, SemanticValues &sv,
+   }
+   // Skip whiltespace
++  if (!c.in_token_boundary_count) {
+-  if (!c.in_token) {
+     if (c.whitespaceOpe) {
+       auto len = c.whitespaceOpe->parse(s + i, n - i, sv, c, dt);
+       if (fail(len)) { return static_cast<size_t>(-1); }
+@@ -2457,22 +2457,17 @@ inline size_t LiteralString::parse_core(const char *s, size_t n,
+ inline size_t TokenBoundary::parse_core(const char *s, size_t n,
+                                         SemanticValues &sv, Context &c,
+                                         any &dt) const {
++  size_t len;
++  {
++    c.in_token_boundary_count++;
++    auto se = make_scope_exit([&]() { c.in_token_boundary_count--; });
++    len = ope_->parse(s, n, sv, c, dt);
++  }
+-  c.in_token = true;
+-  auto se = make_scope_exit([&]() { c.in_token = false; });
+-  auto len = ope_->parse(s, n, sv, c, dt);
+   if (success(len)) {
+     sv.tokens.emplace_back(std::make_pair(s, len));
++    if (!c.in_token_boundary_count) {
++      if (c.whitespaceOpe) {
++        auto l = c.whitespaceOpe->parse(s + len, n - len, sv, c, dt);
++        if (fail(l)) { return static_cast<size_t>(-1); }
++        len += l;
++      }
+-    if (c.whitespaceOpe) {
+-      auto l = c.whitespaceOpe->parse(s + len, n - len, sv, c, dt);
+-      if (fail(l)) { return static_cast<size_t>(-1); }
+-      len += l;
+     }
+   }
+   return len;
 
 ```
