@@ -1,9 +1,4 @@
 # #1
-### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
 Link : https://github.com/zsh-users/zsh/commit/db46c9cd5844240fb6015666c8e2a12a0a3a6ead<br>Description: Fix leaving behind obsolete directories<br><p><strong>At Src/exec.c</strong></p>
 
 ```patch
@@ -16,12 +11,12 @@ Link : https://github.com/zsh-users/zsh/commit/db46c9cd5844240fb6015666c8e2a12a0
      nocomments = onc;
 
 ```
-# #2
 ### Tags
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #2
 Link : https://github.com/zsh-users/zsh/commit/2a7945a900c8a1b1866ad31ee5e95db5b0ddb50a<br>Description: Fix segfault by 'bindkey -d' with reordered keymapnamtab<br><p><strong>At Src/Zle/zle_keymap.c</strong></p>
 
 ```patch
@@ -60,12 +55,12 @@ Link : https://github.com/zsh-users/zsh/commit/2a7945a900c8a1b1866ad31ee5e95db5b
   * Reference a keymap from a keymapname.
 
 ```
-# #3
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #3
 Link : https://github.com/zsh-users/zsh/commit/daa208e90763d304dc1d554a834d0066e0b9937c<br>Description: Fix "[ ! -o ]".<br><p><strong>At Src/parse.c</strong></p>
 
 ```patch
@@ -80,12 +75,12 @@ Link : https://github.com/zsh-users/zsh/commit/daa208e90763d304dc1d554a834d0066e
  	    condlex();
 
 ```
-# #4
 ### Tags
-<strong>[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #4
 Link : https://github.com/zsh-users/zsh/commit/9b3a2924101c4e17dbb9c0b8745dc4eb9cdca910<br>Description: Fix coredump in ${name:offset:length} with ill-formatted length<br><p><strong>At Src/subst.c</strong></p>
 
 ```patch
@@ -112,12 +107,12 @@ Link : https://github.com/zsh-users/zsh/commit/9b3a2924101c4e17dbb9c0b8745dc4eb9
  			if (errflag)
 
 ```
-# #5
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #5
 Link : https://github.com/zsh-users/zsh/commit/283d2f3c2761ac549a647638bb7d8fd8de3dabb4<br>Description: Fix quotiing of zstyle -L for zstyle -e<br><p><strong>At Src/Modules/zutil.c</strong></p>
 
 ```patch
@@ -133,3 +128,8 @@ Link : https://github.com/zsh-users/zsh/commit/283d2f3c2761ac549a647638bb7d8fd8d
  	    putchar(' ');
 
 ```
+### Tags
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>

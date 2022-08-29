@@ -1,11 +1,4 @@
 # #1
-### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
 Link : https://github.com/coreutils/coreutils/commit/4954f79ad2e38e4198af301bf52c3562af39d482<br>Description: Memory corruption during chunk extraction<br><p><strong>At src/split.c</strong></p>
 
 ```patch
@@ -19,14 +12,14 @@ Link : https://github.com/coreutils/coreutils/commit/4954f79ad2e38e4198af301bf52
        initial_read -= start;
 
 ```
-# #2
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #2
 Link : https://github.com/coreutils/coreutils/commit/d91aeef0527bf8ec0f83c3c3b69f3979c0b4c4a0<br>Description: Read from invalid memory with tabs in separator<br><p><strong>At src/pr.c</strong></p>
 
 ```patch
@@ -40,3 +33,10 @@ Link : https://github.com/coreutils/coreutils/commit/d91aeef0527bf8ec0f83c3c3b69
        truncate_lines = true;
 
 ```
+### Tags
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>

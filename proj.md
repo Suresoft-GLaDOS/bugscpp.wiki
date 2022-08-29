@@ -1,10 +1,4 @@
 # #1
-### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
 Link : https://github.com/OSGeo/PROJ/commit/00dffd7ace356d7cb39e2c515237d4351f5b5666<br>Description: Avoid division by zero when |lat_0|=90<br><p><strong>At src/projections/omerc.cpp</strong></p>
 
 ```patch
@@ -20,13 +14,13 @@ Link : https://github.com/OSGeo/PROJ/commit/00dffd7ace356d7cb39e2c515237d4351f5b
      } else {
 
 ```
-# #2
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #2
 Link : https://github.com/OSGeo/PROJ/commit/1b0c6fbc8b90522983b18772303ff517dec21cd5<br>Description: Avoid division by zero<br><p><strong>At src/projections/airy.cpp</strong></p>
 
 ```patch
@@ -43,12 +37,13 @@ Link : https://github.com/OSGeo/PROJ/commit/1b0c6fbc8b90522983b18772303ff517dec2
              Krho = 0.5 - Q->Cb;
 
 ```
-# #3
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #3
 Link : https://github.com/OSGeo/PROJ/commit/4c8a5cb8c7f69dd227f03f32eb99b53ea0586aba<br>Description: Avoid invalid integer shift<br><p><strong>At src/projections/isea.cpp</strong></p>
 
 ```patch
@@ -62,12 +57,12 @@ Link : https://github.com/OSGeo/PROJ/commit/4c8a5cb8c7f69dd227f03f32eb99b53ea058
      hex->y = v.y;
 
 ```
-# #4
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #4
 Link : https://github.com/OSGeo/PROJ/commit/004e26293e258a9144e6e1d33049eb1753b82b89<br>Description: Fix identification of GeodeticCRS expressed by PROJ string for EPSG authority<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
@@ -87,12 +82,12 @@ Link : https://github.com/OSGeo/PROJ/commit/004e26293e258a9144e6e1d33049eb1753b8
      if (!hasParamValue(step, "geoidgrids") &&
 
 ```
-# #5
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #5
 Link : https://github.com/OSGeo/PROJ/commit/5aa3d9fce2e29f7a20d68708d06c55685efe3d5a<br>Description: Fix when there are only operations without area of use<br><p><strong>At src/iso19111/c_api.cpp</strong></p>
 
 ```patch
@@ -107,12 +102,12 @@ Link : https://github.com/OSGeo/PROJ/commit/5aa3d9fce2e29f7a20d68708d06c55685efe
      if (idx >= 0) {
 
 ```
-# #6
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #6
 Link : https://github.com/OSGeo/PROJ/commit/6cc83a2c80dec40f15d58dc335449aabddca4743<br>Description: Fix wrong identification of some ESRI WKT linked to units<br><p><strong>At src/iso19111/crs.cpp</strong></p>
 
 ```patch
@@ -134,12 +129,12 @@ Link : https://github.com/OSGeo/PROJ/commit/6cc83a2c80dec40f15d58dc335449aabddca
                                     util::IComparable::Criterion::
 
 ```
-# #7
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #7
 Link : https://github.com/OSGeo/PROJ/commit/6ef286ec69e7f6e3b1fba55e14aed209fbf705c0<br>Description: Fix for GDAL test failure<br><p><strong>At src/iso19111/metadata.cpp</strong></p>
 
 ```patch
@@ -153,13 +148,12 @@ Link : https://github.com/OSGeo/PROJ/commit/6ef286ec69e7f6e3b1fba55e14aed209fbf7
  //! @endcond
 
 ```
-# #8
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #8
 Link : https://github.com/OSGeo/PROJ/commit/7dd1a2ee6bfb33807594f115c59548f8cf1d3475<br>Description: Validate |lat_1| and |lat_2| <= 90<br><p><strong>At src/projections/aea.cpp</strong></p>
 
 ```patch
@@ -187,13 +181,13 @@ Link : https://github.com/OSGeo/PROJ/commit/7dd1a2ee6bfb33807594f115c59548f8cf1d
      "no distance between control points",                              /* -25 */
 
 ```
-# #9
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #9
 Link : https://github.com/OSGeo/PROJ/commit/8f22c17b2ef9c1e216a1da0206acea41587f67ce<br>Description: Avoid division by zero<br><p><strong>At src/projections/urm5.cpp</strong></p>
 
 ```patch
@@ -211,12 +205,13 @@ Link : https://github.com/OSGeo/PROJ/commit/8f22c17b2ef9c1e216a1da0206acea41587f
      P->es = 0.;
 
 ```
-# #10
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #10
 Link : https://github.com/OSGeo/PROJ/commit/9b561406e1ddcde02e868bef908e5cd5140745c7<br>Description: Azimuthal Equidistant spherical not as accurate as ellipsoidal<br><p><strong>At src/projections/aeqd.cpp</strong></p>
 
 ```patch
@@ -231,13 +226,12 @@ Link : https://github.com/OSGeo/PROJ/commit/9b561406e1ddcde02e868bef908e5cd51407
              xy.y /= sin(xy.y);
 
 ```
-# #11
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #11
 Link : https://github.com/OSGeo/PROJ/commit/17f2f7cf8bcaa5a4edc9e94d2bd6d8e633455c03<br>Description: Avoid division by zero<br><p><strong>At src/projections/lcc.cpp</strong></p>
 
 ```patch
@@ -254,13 +248,13 @@ Link : https://github.com/OSGeo/PROJ/commit/17f2f7cf8bcaa5a4edc9e94d2bd6d8e63345
          Q->c = (Q->rho0 = m1 * pow(ml1, -Q->n) / Q->n);
 
 ```
-# #12
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #12
 Link : https://github.com/OSGeo/PROJ/commit/20b1fac56fc23950790b2f46761b8308d455daa9<br>Description: Avoid division by zero<br><p><strong>At src/projections/sterea.cpp</strong></p>
 
 ```patch
@@ -280,12 +274,13 @@ Link : https://github.com/OSGeo/PROJ/commit/20b1fac56fc23950790b2f46761b8308d455
      return xy;
 
 ```
-# #13
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #13
 Link : https://github.com/OSGeo/PROJ/commit/44fc7dda9fc411f7c2f052c2271d563bc52f2518<br>Description: Detect invalid semi-major axis value<br><p><strong>At src/ell_set.cpp</strong></p>
 
 ```patch
@@ -301,12 +296,12 @@ Link : https://github.com/OSGeo/PROJ/commit/44fc7dda9fc411f7c2f052c2271d563bc52f
      P->rf = HUGE_VAL;
 
 ```
-# #14
 ### Tags
-<strong>[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #14
 Link : https://github.com/OSGeo/PROJ/commit/56bacd3dc9ecb650bbe509758f785e5c319aa004<br>Description: Fix to be able to identify EPSG:2154<br><p><strong>At src/iso19111/factory.cpp</strong></p>
 
 ```patch
@@ -330,12 +325,12 @@ Link : https://github.com/OSGeo/PROJ/commit/56bacd3dc9ecb650bbe509758f785e5c319a
          if (d->hasAuthorityRestriction()) {
 
 ```
-# #15
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #15
 Link : https://github.com/OSGeo/PROJ/commit/93d8fccd51a704c4accd535743a963ad0ca5a274<br>Description: Accept leading white space<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
@@ -354,13 +349,12 @@ Link : https://github.com/OSGeo/PROJ/commit/93d8fccd51a704c4accd535743a963ad0ca5
          try {
 
 ```
-# #16
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #16
 Link : https://github.com/OSGeo/PROJ/commit/97de772e16281fad460a1469c34cd37ff42bcefb<br>Description: Avoid division by zero<br><p><strong>At src/projections/lcc.cpp</strong></p>
 
 ```patch
@@ -376,13 +370,13 @@ Link : https://github.com/OSGeo/PROJ/commit/97de772e16281fad460a1469c34cd37ff42b
                 log(tan(M_FORTPI + .5 * Q->phi2) /
 
 ```
-# #17
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #17
 Link : https://github.com/OSGeo/PROJ/commit/318dab0d074a7bfd9d0724e674777aa10422d4e6<br>Description: Validate lat_1 and lat_2 to avoid divison by zero<br><p><strong>At src/projections/omerc.cpp</strong></p>
 
 ```patch
@@ -397,13 +391,13 @@ Link : https://github.com/OSGeo/PROJ/commit/318dab0d074a7bfd9d0724e674777aa10422
              fabs(con - M_HALFPI) <= TOL ||
 
 ```
-# #18
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #18
 Link : https://github.com/OSGeo/PROJ/commit/0529b07f81d3c027e101c6e1eddb4685e957934d<br>Description: Avoid division by zero<br><p><strong>At src/projections/tmerc.cpp</strong></p>
 
 ```patch
@@ -419,12 +413,13 @@ Link : https://github.com/OSGeo/PROJ/commit/0529b07f81d3c027e101c6e1eddb4685e957
      lp.phi = asin(sqrt((1. - h * h) / (1. + g * g)));
 
 ```
-# #19
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #19
 Link : https://github.com/OSGeo/PROJ/commit/9350d9ee2ebbc4a68e2682a999cd08d91ea2c8b1<br>Description: Properly set coordinate time to HUGE_VAL when no value is passed to the function<br><p><strong>At src/4D_api.cpp</strong></p>
 
 ```patch
@@ -445,12 +440,12 @@ Link : https://github.com/OSGeo/PROJ/commit/9350d9ee2ebbc4a68e2682a999cd08d91ea2
      if (0==nx+ny+nz+nt)
 
 ```
-# #20
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #20
 Link : https://github.com/OSGeo/PROJ/commit/86530f3146ec091c26652e60067088dc3e067fae<br>Description: Fix wrong byte-swapping for NTv2 grids<br><p><strong>At src/grids.cpp</strong></p>
 
 ```patch
@@ -467,13 +462,12 @@ Link : https://github.com/OSGeo/PROJ/commit/86530f3146ec091c26652e60067088dc3e06
          }
 
 ```
-# #21
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #21
 Link : https://github.com/OSGeo/PROJ/commit/61166380276a0e99b980dfdc6b43ea4656846c08<br>Description: Error out if |lat_0|>90<br><p><strong>At src/projections/laea.cpp</strong></p>
 
 ```patch
@@ -488,13 +482,13 @@ Link : https://github.com/OSGeo/PROJ/commit/61166380276a0e99b980dfdc6b43ea465684
      else if (fabs(t) < EPS10)
 
 ```
-# #22
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #22
 Link : https://github.com/OSGeo/PROJ/commit/ab19f0d7aec223b89537d07d5f5f3f2e1f5db822<br>Description: Avoid division by zero<br><p><strong>At src/projections/aea.cpp</strong></p>
 
 ```patch
@@ -510,12 +504,13 @@ Link : https://github.com/OSGeo/PROJ/commit/ab19f0d7aec223b89537d07d5f5f3f2e1f5d
              (1. + P->e)) / P->e;
 
 ```
-# #23
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #23
 Link : https://github.com/OSGeo/PROJ/commit/adeca911c16bc783963ee98d075a75b70d46b110<br>Description: Fix access violation in proj_context_get_database_metadata
 <br><p><strong>At src/iso19111/c_api.cpp</strong></p>
 
@@ -533,13 +528,12 @@ Link : https://github.com/OSGeo/PROJ/commit/adeca911c16bc783963ee98d075a75b70d46
          return ctx->cpp_context->lastDbMetadataItem_.c_str();
 
 ```
-# #24
 ### Tags
-<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #24
 Link : https://github.com/OSGeo/PROJ/commit/b30ed5cba50688cea9ac2af90855177f84efea5a<br>Description: Avoid floating point division by zero.<br><p><strong>At src/projections/labrd.cpp</strong></p>
 
 ```patch
@@ -555,12 +549,13 @@ Link : https://github.com/OSGeo/PROJ/commit/b30ed5cba50688cea9ac2af90855177f84ef
      t = 1. - P->es * sinp * sinp;
 
 ```
-# #25
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #25
 Link : https://github.com/OSGeo/PROJ/commit/be83b7dd836a94ce7cba999716f8bff1c2effac0<br>Description: Fix SourceTargetCRSExtentUse::NONE mode<br><p><strong>At src/iso19111/operation/coordinateoperationfactory.cpp</strong></p>
 
 ```patch
@@ -578,12 +573,12 @@ Link : https://github.com/OSGeo/PROJ/commit/be83b7dd836a94ce7cba999716f8bff1c2ef
      if (context->getSourceAndTargetCRSExtentUse() ==
 
 ```
-# #26
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #26
 Link : https://github.com/OSGeo/PROJ/commit/dedd2916926f1e7b0e9e774918faf6d1a7bcafbb<br>Description: Fix export of transformation to PROJ string in a particular situation<br><p><strong>At src/iso19111/operation/transformation.cpp</strong></p>
 
 ```patch
@@ -604,12 +599,12 @@ Link : https://github.com/OSGeo/PROJ/commit/dedd2916926f1e7b0e9e774918faf6d1a7bc
                  "Can apply Geographic 2D offsets only to GeographicCRS");
 
 ```
-# #27
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #27
 Link : https://github.com/OSGeo/PROJ/commit/f4827e0a3b5c5b07ccf82fc6cd3334079e75e02c<br>Description: Make sure that importing a Projected 3D CRS from WKT<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
@@ -626,12 +621,12 @@ Link : https://github.com/OSGeo/PROJ/commit/f4827e0a3b5c5b07ccf82fc6cd3334079e75
      return ProjectedCRS::create(props, baseGeodCRS, conversion,
 
 ```
-# #28
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #28
 Link : https://github.com/OSGeo/PROJ/commit/b38d0143a65fff72635b95a61ed6c4c41802889e<br>Description: Polar stereographic at pole: make it return (0,0)<br><p><strong>At src/projections/stere.cpp</strong></p>
 
 ```patch
@@ -649,3 +644,8 @@ Link : https://github.com/OSGeo/PROJ/commit/b38d0143a65fff72635b95a61ed6c4c41802
      }
 
 ```
+### Tags
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>

@@ -1,12 +1,5 @@
 # #1
-### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/81bf649540ff22a312d41757772dc0864d69773e<br>Description: Loop with Unreachable Exit Condition('Infinite Loop')<br>More Information of CVE: <strong>[CVE-2021-37622](https://nvd.nist.gov/vuln/detail/CVE-2021-37622)</strong><br><p><strong>At src/jpgimage.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/81bf649540ff22a312d41757772dc0864d69773e<br>Description: Loop with Unreachable Exit Condition('Infinite Loop')<br>CVE Info: <strong>[CVE-2021-37622](https://nvd.nist.gov/vuln/detail/CVE-2021-37622)</strong><br><p><strong>At src/jpgimage.cpp</strong></p>
 
 ```patch
 @@ -637,8 +637,9 @@ namespace Exiv2 {
@@ -22,15 +15,15 @@ Link : https://github.com/Exiv2/exiv2/commit/81bf649540ff22a312d41757772dc0864d6
                      out << Internal::stringFormat(" | %7d ", size);
 
 ```
-# #2
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/17f0d759662aa88343b6084e8c97d67ef363a030<br>Description: Reachable Assertion<br>More Information of CVE: <strong>[CVE-2021-32815](https://nvd.nist.gov/vuln/detail/CVE-2021-32815)</strong><br><p><strong>At src/crwimage_int.cpp</strong></p>
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #2
+Link : https://github.com/Exiv2/exiv2/commit/17f0d759662aa88343b6084e8c97d67ef363a030<br>Description: Reachable Assertion<br>CVE Info: <strong>[CVE-2021-32815](https://nvd.nist.gov/vuln/detail/CVE-2021-32815)</strong><br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -1254,12 +1254,10 @@ namespace Exiv2 {
@@ -52,15 +45,15 @@ Link : https://github.com/Exiv2/exiv2/commit/17f0d759662aa88343b6084e8c97d67ef36
          buf.size_ = len + len%2;
 
 ```
-# #3
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/86d0a1d5d9f6dc41013a6690408add974e59167c<br>Description: Out-of-bounds Read<br>More Information of CVE: <strong>[CVE-2021-37619](https://nvd.nist.gov/vuln/detail/CVE-2021-37619)</strong><br><p><strong>At src/jp2image.cpp</strong></p>
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #3
+Link : https://github.com/Exiv2/exiv2/commit/86d0a1d5d9f6dc41013a6690408add974e59167c<br>Description: Out-of-bounds Read<br>CVE Info: <strong>[CVE-2021-37619](https://nvd.nist.gov/vuln/detail/CVE-2021-37619)</strong><br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -656,14 +656,12 @@ static void boxes_check(size_t b,size_t m)
@@ -79,15 +72,15 @@ Link : https://github.com/Exiv2/exiv2/commit/86d0a1d5d9f6dc41013a6690408add974e5
              if ( count < length ) {
 
 ```
-# #4
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/476be794d0cdc2f63083221469019141d0a81389<br>Description: Out-of-bounds Read<br>More Information of CVE: <strong>[CVE-2020-18771](https://nvd.nist.gov/vuln/detail/CVE-2020-18771)</strong><br><p><strong>At src/nikonmn_int.cpp</strong></p>
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #4
+Link : https://github.com/Exiv2/exiv2/commit/476be794d0cdc2f63083221469019141d0a81389<br>Description: Out-of-bounds Read<br>CVE Info: <strong>[CVE-2020-18771](https://nvd.nist.gov/vuln/detail/CVE-2020-18771)</strong><br><p><strong>At src/nikonmn_int.cpp</strong></p>
 
 ```patch
 @@ -370,12 +370,8 @@ namespace Exiv2 {
@@ -107,15 +100,15 @@ Link : https://github.com/Exiv2/exiv2/commit/476be794d0cdc2f63083221469019141d0a
              os << "; ";
 
 ```
-# #5
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/e0c7d64d93bc36205e5f2b1502b59f7b23f90150<br>Description: Out-of-bounds Read<br>More Information of CVE: <strong>[CVE-2021-29473](https://nvd.nist.gov/vuln/detail/CVE-2021-29473)</strong><br><p><strong>At src/jp2image.cpp</strong></p>
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #5
+Link : https://github.com/Exiv2/exiv2/commit/e0c7d64d93bc36205e5f2b1502b59f7b23f90150<br>Description: Out-of-bounds Read<br>CVE Info: <strong>[CVE-2021-29473](https://nvd.nist.gov/vuln/detail/CVE-2021-29473)</strong><br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -908,7 +908,6 @@ static void boxes_check(size_t b,size_t m)
@@ -127,14 +120,15 @@ Link : https://github.com/Exiv2/exiv2/commit/e0c7d64d93bc36205e5f2b1502b59f7b23f
  #ifdef EXIV2_DEBUG_MESSAGES
 
 ```
-# #6
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/6fa2e31206127bd8bcac0269311f3775a8d6ea21<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: <strong>[CVE-2019-13109](https://nvd.nist.gov/vuln/detail/CVE-2019-13109)</strong><br><p><strong>At src/pngimage.cpp</strong></p>
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #6
+Link : https://github.com/Exiv2/exiv2/commit/6fa2e31206127bd8bcac0269311f3775a8d6ea21<br>Description: Integer Overflow or Wraparound<br>CVE Info: <strong>[CVE-2019-13109](https://nvd.nist.gov/vuln/detail/CVE-2019-13109)</strong><br><p><strong>At src/pngimage.cpp</strong></p>
 
 ```patch
 @@ -33,7 +33,6 @@
@@ -153,15 +147,14 @@ Link : https://github.com/Exiv2/exiv2/commit/6fa2e31206127bd8bcac0269311f3775a8d
  #ifdef DEBUG
 
 ```
-# #7
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/9e6a5200893226056c1bb424bb4e3e1caf625991<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: <strong>[CVE-2021-29458](https://nvd.nist.gov/vuln/detail/CVE-2021-29458)</strong><br><p><strong>At src/crwimage_int.cpp</strong></p>
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #7
+Link : https://github.com/Exiv2/exiv2/commit/9e6a5200893226056c1bb424bb4e3e1caf625991<br>Description: Integer Overflow or Wraparound<br>CVE Info: <strong>[CVE-2021-29458](https://nvd.nist.gov/vuln/detail/CVE-2021-29458)</strong><br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -579,7 +579,7 @@ namespace Exiv2 {
@@ -188,15 +181,15 @@ Link : https://github.com/Exiv2/exiv2/commit/9e6a5200893226056c1bb424bb4e3e1caf6
              if (cc) std::memcpy(buf.pData_ + 8, cc->pData() + 8, cc->size() - 8);
 
 ```
-# #8
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/5d1d6981229b5e44401bf5c503100553fc7d877a<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: <strong>[CVE-2019-13108](https://nvd.nist.gov/vuln/detail/CVE-2019-13108)</strong><br><p><strong>At src/pngimage.cpp</strong></p>
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #8
+Link : https://github.com/Exiv2/exiv2/commit/5d1d6981229b5e44401bf5c503100553fc7d877a<br>Description: Integer Overflow or Wraparound<br>CVE Info: <strong>[CVE-2019-13108](https://nvd.nist.gov/vuln/detail/CVE-2019-13108)</strong><br><p><strong>At src/pngimage.cpp</strong></p>
 
 ```patch
 @@ -469,9 +469,11 @@ namespace Exiv2
@@ -215,14 +208,15 @@ Link : https://github.com/Exiv2/exiv2/commit/5d1d6981229b5e44401bf5c503100553fc7
                      ++iccOffset; // +1 = 'compressed' flag
 
 ```
-# #9
 ### Tags
-<strong>[`Invalid-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-string)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/c0ecc2ae36f34462be98623deb85ba1747ae2175<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: <strong>[CVE-2019-13110](https://nvd.nist.gov/vuln/detail/CVE-2019-13110)</strong><br><p><strong>At src/crwimage_int.cpp</strong></p>
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #9
+Link : https://github.com/Exiv2/exiv2/commit/c0ecc2ae36f34462be98623deb85ba1747ae2175<br>Description: Integer Overflow or Wraparound<br>CVE Info: <strong>[CVE-2019-13110](https://nvd.nist.gov/vuln/detail/CVE-2019-13110)</strong><br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -281,7 +281,7 @@ namespace Exiv2 {
@@ -244,15 +238,14 @@ Link : https://github.com/Exiv2/exiv2/commit/c0ecc2ae36f34462be98623deb85ba1747a
          for (uint16_t i = 0; i < count; ++i) {
 
 ```
-# #10
 ### Tags
-<strong>[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)</strong>
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/b7c71f3ad0386cd7af3b73443c0615ada073f0d5<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>More Information of CVE: <strong>[CVE-2018-19108](https://nvd.nist.gov/vuln/detail/CVE-2018-19108)</strong><br><p><strong>At src/psdimage.cpp</strong></p>
+[`Invalid-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-string)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #10
+Link : https://github.com/Exiv2/exiv2/commit/b7c71f3ad0386cd7af3b73443c0615ada073f0d5<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>CVE Info: <strong>[CVE-2018-19108](https://nvd.nist.gov/vuln/detail/CVE-2018-19108)</strong><br><p><strong>At src/psdimage.cpp</strong></p>
 
 ```patch
 @@ -199,7 +199,6 @@ namespace Exiv2 {
@@ -264,13 +257,14 @@ Link : https://github.com/Exiv2/exiv2/commit/b7c71f3ad0386cd7af3b73443c0615ada07
          {
 
 ```
-# #11
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #11
 Link : https://github.com/Exiv2/exiv2/commit/9092b422e699f520e8c317c6529907dd7646964b<br>Description: Out-of-bounds Read<br><p><strong>At src/iptc.cpp</strong></p>
 
 ```patch
@@ -316,13 +310,13 @@ Link : https://github.com/Exiv2/exiv2/commit/9092b422e699f520e8c317c6529907dd764
              pRead += sizeData;
 
 ```
-# #12
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #12
 Link : https://github.com/Exiv2/exiv2/commit/b35c43e7c2409978a0c45f35c2ec8c7f625469df<br>Description: Out-of-bounds Read<br><p><strong>At src/pngchunk_int.cpp</strong></p>
 
 ```patch
@@ -354,14 +348,14 @@ Link : https://github.com/Exiv2/exiv2/commit/b35c43e7c2409978a0c45f35c2ec8c7f625
          if (length == 0)
 
 ```
-# #13
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/e93c3728252cd4b673ad5462c6d750380d35b299<br>Description: Allocation of Resources Without Limits or Throttling<br>More Information of CVE: <strong>[CVE-2020-18899](https://nvd.nist.gov/vuln/detail/CVE-2020-18899)</strong><br><p><strong>At src/jp2image.cpp</strong></p>
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #13
+Link : https://github.com/Exiv2/exiv2/commit/e93c3728252cd4b673ad5462c6d750380d35b299<br>Description: Allocation of Resources Without Limits or Throttling<br>CVE Info: <strong>[CVE-2020-18899](https://nvd.nist.gov/vuln/detail/CVE-2020-18899)</strong><br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -501,7 +501,7 @@ namespace Exiv2
@@ -373,15 +367,14 @@ Link : https://github.com/Exiv2/exiv2/commit/e93c3728252cd4b673ad5462c6d750380d3
                              }
 
 ```
-# #14
 ### Tags
-<strong>[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)</strong>
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/312a2d2788bfd21b5078319a1ad36086f697da36<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>More Information of CVE: <strong>[CVE-2018-20099](https://nvd.nist.gov/vuln/detail/CVE-2018-20099)</strong><br><p><strong>At src/tiffimage_int.cpp</strong></p>
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #14
+Link : https://github.com/Exiv2/exiv2/commit/312a2d2788bfd21b5078319a1ad36086f697da36<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>CVE Info: <strong>[CVE-2018-20099](https://nvd.nist.gov/vuln/detail/CVE-2018-20099)</strong><br><p><strong>At src/tiffimage_int.cpp</strong></p>
 
 ```patch
 @@ -1695,8 +1695,10 @@ namespace Exiv2 {
@@ -399,14 +392,15 @@ Link : https://github.com/Exiv2/exiv2/commit/312a2d2788bfd21b5078319a1ad36086f69
          }
 
 ```
-# #15
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/Exiv2/exiv2/commit/6e42c1b55e0fc4f360cc56010b0ffe19aa6062d9<br>Description: NULL Pointer Dereference<br>More Information of CVE: <strong>[CVE-2018-19607](https://nvd.nist.gov/vuln/detail/CVE-2018-19607)</strong><br><p><strong>At src/easyaccess.cpp</strong></p>
+[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #15
+Link : https://github.com/Exiv2/exiv2/commit/6e42c1b55e0fc4f360cc56010b0ffe19aa6062d9<br>Description: NULL Pointer Dereference<br>CVE Info: <strong>[CVE-2018-19607](https://nvd.nist.gov/vuln/detail/CVE-2018-19607)</strong><br><p><strong>At src/easyaccess.cpp</strong></p>
 
 ```patch
 @@ -175,7 +175,7 @@ namespace Exiv2 {
@@ -420,12 +414,13 @@ Link : https://github.com/Exiv2/exiv2/commit/6e42c1b55e0fc4f360cc56010b0ffe19aa6
          }
 
 ```
-# #16
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #16
 Link : https://github.com/Exiv2/exiv2/commit/1d64f482ffd0e5836f4aec19f35028efb729cf12<br>Description: assertion '__n < this->size()' failed<br><p><strong>At src/exif.cpp</strong></p>
 
 ```patch
@@ -454,12 +449,12 @@ Link : https://github.com/Exiv2/exiv2/commit/1d64f482ffd0e5836f4aec19f35028efb72
      }
 
 ```
-# #17
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #17
 Link : https://github.com/Exiv2/exiv2/commit/a4c5bdac19e64686e94c770a0c84e6c61723eb3c<br>Description: stricter date parsing<br><p><strong>At src/value.cpp</strong></p>
 
 ```patch
@@ -500,12 +495,12 @@ Link : https://github.com/Exiv2/exiv2/commit/a4c5bdac19e64686e94c770a0c84e6c6172
          return wrote;
 
 ```
-# #18
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #18
 Link : https://github.com/Exiv2/exiv2/commit/cb32b809c80163c2392543dfb830dffe44e47f91<br>Description: Replace assertion with error message in TiffDirectory<br><p><strong>At src/tiffcomposite_int.cpp</strong></p>
 
 ```patch
@@ -525,12 +520,12 @@ Link : https://github.com/Exiv2/exiv2/commit/cb32b809c80163c2392543dfb830dffe44e
                  ioWrapper.write(buf, 4 - len);
 
 ```
-# #19
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #19
 Link : https://github.com/Exiv2/exiv2/commit/cb16324bcf7254faddeabb922f4b887eac8a83ab<br>Description: Large allocation<br><p><strong>At src/tiffvisitor_int.cpp</strong></p>
 
 ```patch
@@ -543,12 +538,12 @@ Link : https://github.com/Exiv2/exiv2/commit/cb16324bcf7254faddeabb922f4b887eac8
              //       Sadly: we don't know the exact location of the image in the source (it's near offset)
 
 ```
-# #20
 ### Tags
-<strong>[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #20
 Link : https://github.com/Exiv2/exiv2/commit/b52b6db39f048187ec5afcce61847eb5d050c332<br>Description: -PV option doesn't print the key<br><p><strong>At src/exiv2.cpp</strong></p>
 
 ```patch
@@ -563,3 +558,8 @@ Link : https://github.com/Exiv2/exiv2/commit/b52b6db39f048187ec5afcce61847eb5d05
                      std::cerr << progname() << ": " << _("Unrecognized print item") << " `" << i << "'\n";
 
 ```
+### Tags
+[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>

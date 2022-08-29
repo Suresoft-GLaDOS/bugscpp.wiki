@@ -1,10 +1,4 @@
 # #1
-### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
 Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652d32fe6bddea6e<br>Description: Copy->Value - don't zero pad hex values<br><p><strong>At epan/ftypes/ftype-integer.c</strong></p>
 
 ```patch
@@ -44,12 +38,13 @@ Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652
  	else
 
 ```
-# #2
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #2
 Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba451735497b46361873282<br>Description: Fix crash on TvbRange:__tostring for a zero-length TVB<br><p><strong>At epan/wslua/wslua_tvb.c</strong></p>
 
 ```patch
@@ -71,12 +66,12 @@ Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba45173549
  }
 
 ```
-# #3
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #3
 Link : https://gitlab.com/wireshark/wireshark/commit/89beba7ea6c4e53c53349d2dc730db6ff4644979<br>Description: Fix display of Fragment Offset field<br><p><strong>At epan/dissectors/packet-ip.c</strong></p>
 
 ```patch
@@ -89,12 +84,12 @@ Link : https://gitlab.com/wireshark/wireshark/commit/89beba7ea6c4e53c53349d2dc73
        { "Time to live", "ip.ttl", FT_UINT8, BASE_DEC,
 
 ```
-# #4
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #4
 Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae5160e967e73cfa5<br>Description: Fix decryption of MFP enabled connections<br><p><strong>At epan/crypt/dot11decrypt.c</strong></p>
 
 ```patch
@@ -138,12 +133,12 @@ Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae51
                  /* derive the PTK from the BSSID, STA MAC, PMK, SNonce, ANonce */
 
 ```
-# #5
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #5
 Link : https://gitlab.com/wireshark/wireshark/commit/00fd41b61985286b728c6631d83a0cc82d037cb3<br>Description: Fix ek output with -j option<br><p><strong>At epan/print.c</strong></p>
 
 ```patch
@@ -159,12 +154,12 @@ Link : https://gitlab.com/wireshark/wireshark/commit/00fd41b61985286b728c6631d83
              }
 
 ```
-# #6
 ### Tags
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #6
 Link : https://gitlab.com/wireshark/wireshark/commit/c03011b906dfaad7ff25d7b6f284ee07f9aeffc1<br>Description: Handle unpadded data<br><p><strong>At epan/wslua/wslua_byte_array.c</strong></p>
 
 ```patch
@@ -192,3 +187,8 @@ Link : https://gitlab.com/wireshark/wireshark/commit/c03011b906dfaad7ff25d7b6f28
          g_byte_array_append(ba2, data, (int)len);
 
 ```
+### Tags
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>

@@ -1,6 +1,4 @@
 # #1
-### Tags
----
 Link : https://github.com/HansolChoe/Defects4cpp-test-repo/commit/f9e08c8ff4b355d75c036eebcc0664daeef1bb7d<br>Description: Test case 3<br><p><strong>At example.c</strong></p>
 
 ```patch
@@ -15,3 +13,5 @@ Link : https://github.com/HansolChoe/Defects4cpp-test-repo/commit/f9e08c8ff4b355
      return y;
 
 ```
+### Tags
+<br>

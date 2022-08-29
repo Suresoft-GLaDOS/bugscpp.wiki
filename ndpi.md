@@ -1,11 +1,5 @@
 # #1
-### Tags
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf6ce<br>Description: Out-of-bounds Write<br>More Information of CVE: <strong>[CVE-2020-15474](https://nvd.nist.gov/vuln/detail/CVE-2020-15474)</strong><br><p><strong>At src/lib/protocols/tls.c</strong></p>
+Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf6ce<br>Description: Out-of-bounds Write<br>CVE Info: <strong>[CVE-2020-15474](https://nvd.nist.gov/vuln/detail/CVE-2020-15474)</strong><br><p><strong>At src/lib/protocols/tls.c</strong></p>
 
 ```patch
 @@ -243,7 +243,7 @@ static void processCertificateElements(struct ndpi_detection_module_struct *ndpi
@@ -18,12 +12,13 @@ Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf
  #ifdef DEBUG_TLS
 
 ```
-# #2
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #2
 Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0ab3<br>Description: avoid producing alerts for known protocol on unknown port when using TLS<br><p><strong>At src/lib/ndpi_main.c</strong></p>
 
 ```patch
@@ -36,12 +31,12 @@ Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0
        u_int8_t found = 0, i;
 
 ```
-# #3
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #3
 Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bbbb5<br>Description: RSH vs Syslog may still happen for midstream traffic<br><p><strong>At src/lib/protocols/syslog.c</strong></p>
 
 ```patch
@@ -57,12 +52,12 @@ Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bb
              }
 
 ```
-# #4
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #4
 Link : https://github.com/ntop/nDPI/commit/704920414ac12467d048bddf44e7ecf76936e90c<br>Description: Improved Xiaomi HTTP detection.<br><p><strong>At src/lib/protocols/http.c</strong></p>
 
 ```patch
@@ -78,3 +73,8 @@ Link : https://github.com/ntop/nDPI/commit/704920414ac12467d048bddf44e7ecf76936e
  }
 
 ```
+### Tags
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>

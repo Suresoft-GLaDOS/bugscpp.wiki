@@ -1,9 +1,4 @@
 # #1
-### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
 Link : https://github.com/VirusTotal/yara/commit/cb787cc0c7edd91d245175af439a9190da97228b<br>Description: Defining variables with the same name as private rules leads to undesired behaviour<br><p><strong>At libyara/parser.c</strong></p>
 
 ```patch
@@ -18,12 +13,12 @@ Link : https://github.com/VirusTotal/yara/commit/cb787cc0c7edd91d245175af439a919
      // appropriate error.
 
 ```
-# #2
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #2
 Link : https://github.com/VirusTotal/yara/commit/5fcbd4a02c139559ff724ab184ac4d337a0f2380<br>Description: Whitespace bug in combination with 'wide' & 'nocase' keyword<br><p><strong>At libyara/scan.c</strong></p>
 
 ```patch
@@ -39,12 +34,12 @@ Link : https://github.com/VirusTotal/yara/commit/5fcbd4a02c139559ff724ab184ac4d3
      s2++;
 
 ```
-# #3
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #3
 Link : https://github.com/VirusTotal/yara/commit/46a54d2e404622be79db922f8e80176e356ab13d<br>Description: Hex pattern issue<br><p><strong>At libyara/atoms.c</strong></p>
 
 ```patch
@@ -56,12 +51,12 @@ Link : https://github.com/VirusTotal/yara/commit/46a54d2e404622be79db922f8e80176
              }
 
 ```
-# #4
 ### Tags
-<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #4
 Link : https://github.com/VirusTotal/yara/commit/6f3e22d2249fbf4a0a3d842a32564c5ab1325b79<br>Description: Bug in regexp character classes when used with nocase modifier.<br><p><strong>At libyara/include/yara/globals.h</strong></p>
 
 ```patch
@@ -93,12 +88,12 @@ Link : https://github.com/VirusTotal/yara/commit/6f3e22d2249fbf4a0a3d842a32564c5
  #if defined(HAVE_LIBCRYPTO) && OPENSSL_VERSION_NUMBER < 0x10100000L
 
 ```
-# #5
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #5
 Link : https://github.com/VirusTotal/yara/commit/bb42569d900985cf37efd1aa275dcea14491edc6<br>Description: Assertion failed with invalid syntax<br><p><strong>At libyara/parser.c</strong></p>
 
 ```patch
@@ -151,3 +146,8 @@ Link : https://github.com/VirusTotal/yara/commit/bb42569d900985cf37efd1aa275dcea
      chdir(top_srcdir);
 
 ```
+### Tags
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>

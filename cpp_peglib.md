@@ -1,13 +1,5 @@
 # #1
-### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
-<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
----
-Link : https://github.com/yhirose/cpp-peglib/commit/0061f393de54cf0326621c079dc2988336d1ebb3<br>Description: NULL Pointer Dereference<br>More Information of CVE: <strong>[CVE-2020-23914](https://nvd.nist.gov/vuln/detail/CVE-2020-23914)</strong><br><p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/0061f393de54cf0326621c079dc2988336d1ebb3<br>Description: NULL Pointer Dereference<br>CVE Info: <strong>[CVE-2020-23914](https://nvd.nist.gov/vuln/detail/CVE-2020-23914)</strong><br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -3445,7 +3445,6 @@ private:
@@ -19,14 +11,15 @@ Link : https://github.com/yhirose/cpp-peglib/commit/0061f393de54cf0326621c079dc2
      }
 
 ```
-# #2
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<br>
+# #2
 Link : https://github.com/yhirose/cpp-peglib/commit/072cdb6d235c09d858e91c976c006cefa9ef10ea<br>Description: Macro that passes args to another macro causes crash<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -44,13 +37,14 @@ Link : https://github.com/yhirose/cpp-peglib/commit/072cdb6d235c09d858e91c976c00
    any val;
 
 ```
-# #3
 ### Tags
-<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #3
 Link : https://github.com/yhirose/cpp-peglib/commit/8e890ced7fdf762e7a73380d887daccec1b75ec2<br>Description: Fix support to custom AST node types<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -65,12 +59,13 @@ Link : https://github.com/yhirose/cpp-peglib/commit/8e890ced7fdf762e7a73380d887d
    }
 
 ```
-# #4
 ### Tags
-<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #4
 Link : https://github.com/yhirose/cpp-peglib/commit/be470f93320b6ec98668a65452a5ac4a6b9e8468<br>Description: Macro parameters are hidden by rule identifiers<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -84,12 +79,12 @@ Link : https://github.com/yhirose/cpp-peglib/commit/be470f93320b6ec98668a65452a5
      }
 
 ```
-# #5
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #5
 Link : https://github.com/yhirose/cpp-peglib/commit/2d276c8cd9a64800587172b40b8cb74e273a4f88<br>Description: Fix left recursion not detected<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -105,14 +100,12 @@ Link : https://github.com/yhirose/cpp-peglib/commit/2d276c8cd9a64800587172b40b8c
      done_ = true;
 
 ```
-# #6
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
-<strong>[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #6
 Link : https://github.com/yhirose/cpp-peglib/commit/5445b5c2bb8310c3a65a9b61a84a0463660047a4<br>Description: Packrat parsing problem with macro<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -127,12 +120,14 @@ Link : https://github.com/yhirose/cpp-peglib/commit/5445b5c2bb8310c3a65a9b61a84a
  }
 
 ```
-# #7
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
+[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #7
 Link : https://github.com/yhirose/cpp-peglib/commit/e72b63045585aececc0c3e81885b9b35d1dd99d3<br>Description: Added line_info method on SemanticValues<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -144,12 +139,12 @@ Link : https://github.com/yhirose/cpp-peglib/commit/e72b63045585aececc0c3e81885b
      // Choice number (0 based index)
 
 ```
-# #8
 ### Tags
-<strong>[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)</strong>
-<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #8
 Link : https://github.com/yhirose/cpp-peglib/commit/a3cfd1b8ada850722176f58cb52cb0e23e81568a<br>Description: Handled UTF-8 codes from 0x80 as valid identifier codes<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -162,12 +157,12 @@ Link : https://github.com/yhirose/cpp-peglib/commit/a3cfd1b8ada850722176f58cb52c
          g["Literal"]    <= cho(seq(cls("'"), anc(zom(seq(npd(cls("'")), g["Char"]))), cls("'"), g["Spacing"]),
 
 ```
-# #9
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
----
+[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
+[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
+# #9
 Link : https://github.com/yhirose/cpp-peglib/commit/5b9daaf0906f2ac45cb0639f11e71805034dc4fb<br>Description: Restored before/after handlers.<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -191,12 +186,12 @@ Link : https://github.com/yhirose/cpp-peglib/commit/5b9daaf0906f2ac45cb0639f11e7
      });
 
 ```
-# #10
 ### Tags
-<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
-<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
-<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
----
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<br>
+# #10
 Link : https://github.com/yhirose/cpp-peglib/commit/b92da07beddd286cc16ef3620793e297a5f17a6c<br>Description: Interaction between %whitespace and token boundary operators<br><p><strong>At peglib.h</strong></p>
 
 ```patch
@@ -245,3 +240,8 @@ Link : https://github.com/yhirose/cpp-peglib/commit/b92da07beddd286cc16ef3620793
    return len;
 
 ```
+### Tags
+[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
+[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
+[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<br>
