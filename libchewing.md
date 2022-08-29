@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/chewing/libchewing/commit/05bb0becd749510493273884a8262fe038fe5624
-<p><strong>At src/chewingio.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/05bb0becd749510493273884a8262fe038fe5624<br>Description: Clean Bopomofo properly when switching Chi-Eng Mode<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -694,7 +694,8 @@ CHEWING_API void chewing_set_ChiEngMode(ChewingContext *ctx, int mode)
@@ -15,8 +14,7 @@ Link : https://github.com/chewing/libchewing/commit/05bb0becd749510493273884a826
 
 ```
 # #2
-Link : https://github.com/chewing/libchewing/commit/6bd0906e262160a594388794606f563bb1e94e8f
-<p><strong>At src/chewingio.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/6bd0906e262160a594388794606f563bb1e94e8f<br>Description: Clean Bopomofo properly when switching Chi-Eng Mode<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -694,7 +694,8 @@ CHEWING_API void chewing_set_ChiEngMode(ChewingContext *ctx, int mode)
@@ -31,8 +29,7 @@ Link : https://github.com/chewing/libchewing/commit/6bd0906e262160a594388794606f
 
 ```
 # #3
-Link : https://github.com/chewing/libchewing/commit/7bd9a439cbca5f176c178a460814a804de3fd55e
-<p><strong>At src/chewingutil.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/7bd9a439cbca5f176c178a460814a804de3fd55e<br>Description: Fix AutoLearnPhrase cannot fill correct wordSeq<br><p><strong>At src/chewingutil.c</strong></p>
 
 ```patch
 @@ -591,8 +591,8 @@ void AutoLearnPhrase( ChewingData *pgdata )
@@ -58,8 +55,7 @@ Link : https://github.com/chewing/libchewing/commit/7bd9a439cbca5f176c178a460814
 
 ```
 # #4
-Link : https://github.com/chewing/libchewing/commit/9dfe795a997caa38f85ab41a7f6c2ce68f9e5a8d
-<p><strong>At src/chewingio.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/9dfe795a997caa38f85ab41a7f6c2ce68f9e5a8d<br>Description: Let up key close candidate list of symbols<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -1089,8 +1089,10 @@ CHEWING_API int chewing_handle_Up( ChewingContext *ctx )
@@ -76,25 +72,19 @@ Link : https://github.com/chewing/libchewing/commit/9dfe795a997caa38f85ab41a7f6c
 
 ```
 # #5
-Link : https://github.com/chewing/libchewing/commit/13bc5e379857238483662c9480e41b6056a183b3
-<p><strong>At src/chewingio.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/13bc5e379857238483662c9480e41b6056a183b3<br>Description: Toggle shape mode with shift-space<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
-@@ -1727,9 +1727,6 @@ CHEWING_API int chewing_handle_ShiftSpace(ChewingContext *ctx)
-     if (!pgdata->bSelect) {
+@@ -1728,7 +1728,6 @@ CHEWING_API int chewing_handle_ShiftSpace(ChewingContext *ctx)
          CheckAndResetRange(pgdata);
      }
-+
 +    chewing_set_ShapeMode(ctx, 1 - chewing_get_ShapeMode(ctx));
-+
      CallPhrasing(pgdata, 0);
      MakeOutputWithRtn(pgo, pgdata, keystrokeRtn);
-     return 0;
 
 ```
 # #6
-Link : https://github.com/chewing/libchewing/commit/634b4f5b03a803be176a336377638b31ebcf876e
-<p><strong>At src/chewingutil.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/634b4f5b03a803be176a336377638b31ebcf876e<br>Description: Fix numlock key cannot output number<br><p><strong>At src/chewingutil.c</strong></p>
 
 ```patch
 @@ -542,7 +542,7 @@ int ReleaseChiSymbolBuf( ChewingData *pgdata, ChewingOutput *pgo )
@@ -107,8 +97,7 @@ Link : https://github.com/chewing/libchewing/commit/634b4f5b03a803be176a33637763
 
 ```
 # #7
-Link : https://github.com/chewing/libchewing/commit/e02be85210c22650c298ceddb8b3d629846d4a88
-<p><strong>At src/chewingutil.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/e02be85210c22650c298ceddb8b3d629846d4a88<br>Description: Fix jk_selection<br><p><strong>At src/chewingutil.c</strong></p>
 
 ```patch
 @@ -729,7 +729,7 @@ int CallPhrasing(ChewingData *pgdata, int all_phrasing)
@@ -122,8 +111,7 @@ Link : https://github.com/chewing/libchewing/commit/e02be85210c22650c298ceddb8b3
 
 ```
 # #8
-Link : https://github.com/chewing/libchewing/commit/eb65402015d71808c474a3c76d6f5f2aa4f7a379
-<p><strong>At src/chewingio.c</strong></p>
+Link : https://github.com/chewing/libchewing/commit/eb65402015d71808c474a3c76d6f5f2aa4f7a379<br>Description: Fix cannot handle numlock 9 correctly<br><p><strong>At src/chewingio.c</strong></p>
 
 ```patch
 @@ -1383,7 +1383,7 @@ CHEWING_API int chewing_handle_Numlock( ChewingContext *ctx, int key )

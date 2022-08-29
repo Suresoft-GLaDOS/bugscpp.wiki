@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/mity/md4c/commit/e6e2ea4c5a5b972779d9222c4f66b5a693444ce2
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/e6e2ea4c5a5b972779d9222c4f66b5a693444ce2<br>Description: NULL Pointer Dereference<br>More Information of CVE: [CVE-2018-12102](https://nvd.nist.gov/vuln/detail/CVE-2018-12102)<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -5641,8 +5641,7 @@ redo:
@@ -15,8 +14,7 @@ Link : https://github.com/mity/md4c/commit/e6e2ea4c5a5b972779d9222c4f66b5a693444
 
 ```
 # #2
-Link : https://github.com/mity/md4c/commit/4ef024fbb7e739a5861619726b45c7f6d157b25e
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/4ef024fbb7e739a5861619726b45c7f6d157b25e<br>Description: Out-of-bounds Read<br>More Information of CVE: [CVE-2018-11546](https://nvd.nist.gov/vuln/detail/CVE-2018-11546)<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -3961,10 +3961,6 @@ md_process_inlines(MD_CTX* ctx, const MD_LINE* lines, int n_lines)
@@ -31,8 +29,7 @@ Link : https://github.com/mity/md4c/commit/4ef024fbb7e739a5861619726b45c7f6d157b
 
 ```
 # #3
-Link : https://github.com/mity/md4c/commit/bf022cb6569457598fb37b266a4129d1aa01211b
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/bf022cb6569457598fb37b266a4129d1aa01211b<br>Description: Out-of-bounds Write<br>More Information of CVE: [CVE-2018-11536](https://nvd.nist.gov/vuln/detail/CVE-2018-11536)<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -3490,7 +3490,7 @@ static int
@@ -46,8 +43,7 @@ Link : https://github.com/mity/md4c/commit/bf022cb6569457598fb37b266a4129d1aa012
 
 ```
 # #4
-Link : https://github.com/mity/md4c/commit/da5821ae0ddb0e0cb853455dd018a7592a35151b
-<p><strong>At src/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/da5821ae0ddb0e0cb853455dd018a7592a35151b<br>Description: Fix the loop end condition (md_link_label_cmp)<br><p><strong>At src/md4c.c</strong></p>
 
 ```patch
 @@ -1589,6 +1589,8 @@ md_link_label_cmp(const CHAR* a_label, SZ a_size, const CHAR* b_label, SZ b_size
@@ -81,8 +77,7 @@ Link : https://github.com/mity/md4c/commit/da5821ae0ddb0e0cb853455dd018a7592a351
 
 ```
 # #5
-Link : https://github.com/mity/md4c/commit/002f76c9750cc13315d4b23e3228cb09e548320a
-<p><strong>At src/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/002f76c9750cc13315d4b23e3228cb09e548320a<br>Description: Skip [...] used as a reference link/image label (md_resolve_links)<br><p><strong>At src/md4c.c</strong></p>
 
 ```patch
 @@ -3527,7 +3527,6 @@ md_resolve_links(MD_CTX* ctx, const MD_LINE* lines, int n_lines)
@@ -95,8 +90,7 @@ Link : https://github.com/mity/md4c/commit/002f76c9750cc13315d4b23e3228cb09e5483
 
 ```
 # #6
-Link : https://github.com/mity/md4c/commit/c595c2ed0076616856634332c35a7a3c851b287c
-<p><strong>At src/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/c595c2ed0076616856634332c35a7a3c851b287c<br>Description: Fix off by 1 error (md_process_verbatim_block_contents)<br><p><strong>At src/md4c.c</strong></p>
 
 ```patch
 @@ -4579,7 +4579,7 @@ md_process_verbatim_block_contents(MD_CTX* ctx, MD_TEXTTYPE text_type, const MD_
@@ -110,8 +104,7 @@ Link : https://github.com/mity/md4c/commit/c595c2ed0076616856634332c35a7a3c851b2
 
 ```
 # #7
-Link : https://github.com/mity/md4c/commit/5d7c35973e5d06b46ca21b5b6e292c56dba7ca23
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/5d7c35973e5d06b46ca21b5b6e292c56dba7ca23<br>Description: Detect correctly opener chain when resolving the range (md_analyze_emph)<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -3725,7 +3725,7 @@ md_analyze_emph(MD_CTX* ctx, int mark_index)
@@ -125,8 +118,7 @@ Link : https://github.com/mity/md4c/commit/5d7c35973e5d06b46ca21b5b6e292c56dba7c
 
 ```
 # #8
-Link : https://github.com/mity/md4c/commit/0354e1ab5a453e9913dcd5f87c2cfe9a2510dfda
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/0354e1ab5a453e9913dcd5f87c2cfe9a2510dfda<br>Description: Ordered list mark requires at least one digit (md_is_container_mark)<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -5486,7 +5486,7 @@ md_is_container_mark(MD_CTX* ctx, unsigned indent, OFF beg, OFF* p_end, MD_CONTA
@@ -141,8 +133,7 @@ Link : https://github.com/mity/md4c/commit/0354e1ab5a453e9913dcd5f87c2cfe9a2510d
 
 ```
 # #9
-Link : https://github.com/mity/md4c/commit/ce8b5d9440f3c4087fab63fe80b5f5a316bdbb0c
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/ce8b5d9440f3c4087fab63fe80b5f5a316bdbb0c<br>Description: Blockquote with blank line can interrupt a paragraph (md_analyze_line)<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -5700,7 +5700,7 @@ md_analyze_line(MD_CTX* ctx, OFF beg, OFF* p_end,
@@ -157,8 +148,7 @@ Link : https://github.com/mity/md4c/commit/ce8b5d9440f3c4087fab63fe80b5f5a316bdb
 
 ```
 # #10
-Link : https://github.com/mity/md4c/commit/952791318f60437ac4724b43021113e049b171f7
-<p><strong>At md4c/md4c.c</strong></p>
+Link : https://github.com/mity/md4c/commit/952791318f60437ac4724b43021113e049b171f7<br>Description: Reset ctx->current_block properly when undoing complete block from ctx->block_bytesp[]<br><p><strong>At md4c/md4c.c</strong></p>
 
 ```patch
 @@ -4739,7 +4739,6 @@ md_consume_link_reference_definitions(MD_CTX* ctx)

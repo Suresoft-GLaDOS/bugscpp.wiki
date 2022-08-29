@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b3156527589f0
-<p><strong>At tools/tiffcrop.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b3156527589f0<br>Description: Avoid access outside of stack allocated array<br>More Information of CVE: [CVE-2016-5321](https://nvd.nist.gov/vuln/detail/CVE-2016-5321)<br><p><strong>At tools/tiffcrop.c</strong></p>
 
 ```patch
 @@ -989,7 +989,7 @@ static int  readSeparateTilesIntoBuffer (TIFF* in, uint8 *obuf,
@@ -15,8 +14,7 @@ Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b315652
 
 ```
 # #2
-Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d24381c
-<p><strong>At tools/gif2tiff.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d24381c<br>Description: Fix failure to update libtiff version in AC_INIT.<br><p><strong>At tools/gif2tiff.c</strong></p>
 
 ```patch
 @@ -370,7 +370,7 @@ readextension(void)
@@ -30,8 +28,7 @@ Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d
 
 ```
 # #3
-Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a66bc7b
-<p><strong>At tools/rgb2ycbcr.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a66bc7b<br>Description: Validate values of -v and -h parameters to avoid potential divide by zero.<br>More Information of CVE: [CVE-2016-3623](https://nvd.nist.gov/vuln/detail/CVE-2016-3623)<br><p><strong>At tools/rgb2ycbcr.c</strong></p>
 
 ```patch
 @@ -116,8 +116,6 @@ main(int argc, char* argv[])
@@ -46,8 +43,8 @@ Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a
 
 ```
 # #4
-Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b348ff122
-<p><strong>At libtiff/tif_jpeg.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b348ff122<br>Description: Avoid integer division by zero in
+JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```patch
 @@ -1626,13 +1626,6 @@ JPEGSetupEncode(TIFF* tif)
@@ -67,8 +64,7 @@ Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b34
 
 ```
 # #5
-Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a9183f58e7
-<p><strong>At libtiff/tif_strip.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a9183f58e7<br>Description: Heap-buffer-overflow in cpStrips<br>More Information of CVE: [CVE-2016-9273](https://nvd.nist.gov/vuln/detail/CVE-2016-9273)<br><p><strong>At libtiff/tif_strip.c</strong></p>
 
 ```patch
 @@ -63,15 +63,6 @@ TIFFNumberOfStrips(TIFF* tif)

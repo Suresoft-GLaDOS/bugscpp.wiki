@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/yhirose/cpp-peglib/commit/0061f393de54cf0326621c079dc2988336d1ebb3
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/0061f393de54cf0326621c079dc2988336d1ebb3<br>Description: NULL Pointer Dereference<br>More Information of CVE: [CVE-2020-23914](https://nvd.nist.gov/vuln/detail/CVE-2020-23914)<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -3445,7 +3445,6 @@ private:
@@ -13,8 +12,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/0061f393de54cf0326621c079dc2
 
 ```
 # #2
-Link : https://github.com/yhirose/cpp-peglib/commit/072cdb6d235c09d858e91c976c006cefa9ef10ea
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/072cdb6d235c09d858e91c976c006cefa9ef10ea<br>Description: Macro that passes args to another macro causes crash<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2477,12 +2477,7 @@ inline size_t Holder::parse_core(const char *s, size_t n, SemanticValues &sv,
@@ -32,8 +30,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/072cdb6d235c09d858e91c976c00
 
 ```
 # #3
-Link : https://github.com/yhirose/cpp-peglib/commit/8e890ced7fdf762e7a73380d887daccec1b75ec2
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/8e890ced7fdf762e7a73380d887daccec1b75ec2<br>Description: Fix support to custom AST node types<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -3937,7 +3937,7 @@ public:
@@ -48,8 +45,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/8e890ced7fdf762e7a73380d887d
 
 ```
 # #4
-Link : https://github.com/yhirose/cpp-peglib/commit/be470f93320b6ec98668a65452a5ac4a6b9e8468
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/be470f93320b6ec98668a65452a5ac4a6b9e8468<br>Description: Macro parameters are hidden by rule identifiers<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2498,7 +2498,7 @@ inline void LinkReferences::visit(Reference& ope) {
@@ -63,8 +59,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/be470f93320b6ec98668a65452a5
 
 ```
 # #5
-Link : https://github.com/yhirose/cpp-peglib/commit/2d276c8cd9a64800587172b40b8cb74e273a4f88
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/2d276c8cd9a64800587172b40b8cb74e273a4f88<br>Description: Fix left recursion not detected<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2374,9 +2374,6 @@ inline void DetectLeftRecursion::visit(Reference& ope) {
@@ -80,8 +75,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/2d276c8cd9a64800587172b40b8c
 
 ```
 # #6
-Link : https://github.com/yhirose/cpp-peglib/commit/5445b5c2bb8310c3a65a9b61a84a0463660047a4
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/5445b5c2bb8310c3a65a9b61a84a0463660047a4<br>Description: Packrat parsing problem with macro<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -2029,9 +2029,6 @@ inline void AssignIDToDefinition::visit(Holder& ope) {
@@ -96,8 +90,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/5445b5c2bb8310c3a65a9b61a84a
 
 ```
 # #7
-Link : https://github.com/yhirose/cpp-peglib/commit/e72b63045585aececc0c3e81885b9b35d1dd99d3
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/e72b63045585aececc0c3e81885b9b35d1dd99d3<br>Description: Added line_info method on SemanticValues<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -245,7 +245,6 @@ struct SemanticValues : protected std::vector<any>
@@ -109,8 +102,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/e72b63045585aececc0c3e81885b
 
 ```
 # #8
-Link : https://github.com/yhirose/cpp-peglib/commit/a3cfd1b8ada850722176f58cb52cb0e23e81568a
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/a3cfd1b8ada850722176f58cb52cb0e23e81568a<br>Description: Handled UTF-8 codes from 0x80 as valid identifier codes<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -1588,7 +1588,7 @@ private:
@@ -123,8 +115,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/a3cfd1b8ada850722176f58cb52c
 
 ```
 # #9
-Link : https://github.com/yhirose/cpp-peglib/commit/5b9daaf0906f2ac45cb0639f11e71805034dc4fb
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/5b9daaf0906f2ac45cb0639f11e71805034dc4fb<br>Description: Restored before/after handlers.<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -1227,10 +1227,6 @@ inline size_t Holder::parse(const char* s, size_t n, SemanticValues& sv, Context
@@ -148,8 +139,7 @@ Link : https://github.com/yhirose/cpp-peglib/commit/5b9daaf0906f2ac45cb0639f11e7
 
 ```
 # #10
-Link : https://github.com/yhirose/cpp-peglib/commit/b92da07beddd286cc16ef3620793e297a5f17a6c
-<p><strong>At peglib.h</strong></p>
+Link : https://github.com/yhirose/cpp-peglib/commit/b92da07beddd286cc16ef3620793e297a5f17a6c<br>Description: Interaction between %whitespace and token boundary operators<br><p><strong>At peglib.h</strong></p>
 
 ```patch
 @@ -827,7 +827,7 @@ public:

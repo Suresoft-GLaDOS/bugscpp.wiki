@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf6ce
-<p><strong>At src/lib/protocols/tls.c</strong></p>
+Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf6ce<br>Description: Out-of-bounds Write<br>More Information of CVE: [CVE-2020-15474](https://nvd.nist.gov/vuln/detail/CVE-2020-15474)<br><p><strong>At src/lib/protocols/tls.c</strong></p>
 
 ```patch
 @@ -243,7 +243,7 @@ static void processCertificateElements(struct ndpi_detection_module_struct *ndpi
@@ -14,8 +13,7 @@ Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf
 
 ```
 # #2
-Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0ab3
-<p><strong>At src/lib/ndpi_main.c</strong></p>
+Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0ab3<br>Description: avoid producing alerts for known protocol on unknown port when using TLS<br><p><strong>At src/lib/ndpi_main.c</strong></p>
 
 ```patch
 @@ -4687,7 +4687,6 @@ ndpi_protocol ndpi_detection_process_packet(struct ndpi_detection_module_struct
@@ -28,8 +26,7 @@ Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0
 
 ```
 # #3
-Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bbbb5
-<p><strong>At src/lib/protocols/syslog.c</strong></p>
+Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bbbb5<br>Description: RSH vs Syslog may still happen for midstream traffic<br><p><strong>At src/lib/protocols/syslog.c</strong></p>
 
 ```patch
 @@ -73,8 +73,7 @@ void ndpi_search_syslog(struct ndpi_detection_module_struct
@@ -45,8 +42,7 @@ Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bb
 
 ```
 # #4
-Link : https://github.com/ntop/nDPI/commit/704920414ac12467d048bddf44e7ecf76936e90c
-<p><strong>At src/lib/protocols/http.c</strong></p>
+Link : https://github.com/ntop/nDPI/commit/704920414ac12467d048bddf44e7ecf76936e90c<br>Description: Improved Xiaomi HTTP detection.<br><p><strong>At src/lib/protocols/http.c</strong></p>
 
 ```patch
 @@ -414,11 +414,6 @@ static void ndpi_http_parse_subprotocol(struct ndpi_detection_module_struct *ndp

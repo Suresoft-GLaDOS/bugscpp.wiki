@@ -1,6 +1,5 @@
 # #1
-Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652d32fe6bddea6e
-<p><strong>At epan/ftypes/ftype-integer.c</strong></p>
+Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652d32fe6bddea6e<br>Description: Copy->Value - don't zero pad hex values<br><p><strong>At epan/ftypes/ftype-integer.c</strong></p>
 
 ```patch
 @@ -420,32 +420,13 @@ char_repr_len(fvalue_t *fv _U_, ftrepr_t rtype _U_, int field_display _U_)
@@ -40,8 +39,7 @@ Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652
 
 ```
 # #2
-Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba451735497b46361873282
-<p><strong>At epan/wslua/wslua_tvb.c</strong></p>
+Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba451735497b46361873282<br>Description: Fix crash on TvbRange:__tostring for a zero-length TVB<br><p><strong>At epan/wslua/wslua_tvb.c</strong></p>
 
 ```patch
 @@ -1399,13 +1399,10 @@ WSLUA_METAMETHOD TvbRange__tostring(lua_State* L) {
@@ -63,8 +61,7 @@ Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba45173549
 
 ```
 # #3
-Link : https://gitlab.com/wireshark/wireshark/commit/89beba7ea6c4e53c53349d2dc730db6ff4644979
-<p><strong>At epan/dissectors/packet-ip.c</strong></p>
+Link : https://gitlab.com/wireshark/wireshark/commit/89beba7ea6c4e53c53349d2dc730db6ff4644979<br>Description: Fix display of Fragment Offset field<br><p><strong>At epan/dissectors/packet-ip.c</strong></p>
 
 ```patch
 @@ -2604,7 +2604,7 @@ proto_register_ip(void)
@@ -77,8 +74,7 @@ Link : https://gitlab.com/wireshark/wireshark/commit/89beba7ea6c4e53c53349d2dc73
 
 ```
 # #4
-Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae5160e967e73cfa5
-<p><strong>At epan/crypt/dot11decrypt.c</strong></p>
+Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae5160e967e73cfa5<br>Description: Fix decryption of MFP enabled connections<br><p><strong>At epan/crypt/dot11decrypt.c</strong></p>
 
 ```patch
 @@ -328,8 +328,8 @@ Dot11DecryptCopyKey(PDOT11DECRYPT_SEC_ASSOCIATION sa, PDOT11DECRYPT_KEY_ITEM key
@@ -122,8 +118,7 @@ Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae51
 
 ```
 # #5
-Link : https://gitlab.com/wireshark/wireshark/commit/00fd41b61985286b728c6631d83a0cc82d037cb3
-<p><strong>At epan/print.c</strong></p>
+Link : https://gitlab.com/wireshark/wireshark/commit/00fd41b61985286b728c6631d83a0cc82d037cb3<br>Description: Fix ek output with -j option<br><p><strong>At epan/print.c</strong></p>
 
 ```patch
 @@ -1367,10 +1367,8 @@ ek_write_attr(GSList *attr_instances, write_json_data *pdata)
@@ -139,8 +134,7 @@ Link : https://gitlab.com/wireshark/wireshark/commit/00fd41b61985286b728c6631d83
 
 ```
 # #6
-Link : https://gitlab.com/wireshark/wireshark/commit/c03011b906dfaad7ff25d7b6f284ee07f9aeffc1
-<p><strong>At epan/wslua/wslua_byte_array.c</strong></p>
+Link : https://gitlab.com/wireshark/wireshark/commit/c03011b906dfaad7ff25d7b6f284ee07f9aeffc1<br>Description: Handle unpadded data<br><p><strong>At epan/wslua/wslua_byte_array.c</strong></p>
 
 ```patch
 @@ -259,20 +259,13 @@ WSLUA_METHOD ByteArray_base64_decode(lua_State* L) {

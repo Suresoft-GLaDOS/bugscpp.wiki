@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/Exiv2/exiv2/commit/81bf649540ff22a312d41757772dc0864d69773e
-<p><strong>At src/jpgimage.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/81bf649540ff22a312d41757772dc0864d69773e<br>Description: Loop with Unreachable Exit Condition('Infinite Loop')<br>More Information of CVE: [CVE-2021-37622](https://nvd.nist.gov/vuln/detail/CVE-2021-37622)<br><p><strong>At src/jpgimage.cpp</strong></p>
 
 ```patch
 @@ -637,8 +637,9 @@ namespace Exiv2 {
@@ -17,8 +16,7 @@ Link : https://github.com/Exiv2/exiv2/commit/81bf649540ff22a312d41757772dc0864d6
 
 ```
 # #2
-Link : https://github.com/Exiv2/exiv2/commit/17f0d759662aa88343b6084e8c97d67ef363a030
-<p><strong>At src/crwimage_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/17f0d759662aa88343b6084e8c97d67ef363a030<br>Description: Reachable Assertion<br>More Information of CVE: [CVE-2021-32815](https://nvd.nist.gov/vuln/detail/CVE-2021-32815)<br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -1254,12 +1254,10 @@ namespace Exiv2 {
@@ -41,8 +39,7 @@ Link : https://github.com/Exiv2/exiv2/commit/17f0d759662aa88343b6084e8c97d67ef36
 
 ```
 # #3
-Link : https://github.com/Exiv2/exiv2/commit/86d0a1d5d9f6dc41013a6690408add974e59167c
-<p><strong>At src/jp2image.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/86d0a1d5d9f6dc41013a6690408add974e59167c<br>Description: Out-of-bounds Read<br>More Information of CVE: [CVE-2021-37619](https://nvd.nist.gov/vuln/detail/CVE-2021-37619)<br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -656,14 +656,12 @@ static void boxes_check(size_t b,size_t m)
@@ -62,8 +59,7 @@ Link : https://github.com/Exiv2/exiv2/commit/86d0a1d5d9f6dc41013a6690408add974e5
 
 ```
 # #4
-Link : https://github.com/Exiv2/exiv2/commit/476be794d0cdc2f63083221469019141d0a81389
-<p><strong>At src/nikonmn_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/476be794d0cdc2f63083221469019141d0a81389<br>Description: Out-of-bounds Read<br>More Information of CVE: [CVE-2020-18771](https://nvd.nist.gov/vuln/detail/CVE-2020-18771)<br><p><strong>At src/nikonmn_int.cpp</strong></p>
 
 ```patch
 @@ -370,12 +370,8 @@ namespace Exiv2 {
@@ -84,8 +80,7 @@ Link : https://github.com/Exiv2/exiv2/commit/476be794d0cdc2f63083221469019141d0a
 
 ```
 # #5
-Link : https://github.com/Exiv2/exiv2/commit/e0c7d64d93bc36205e5f2b1502b59f7b23f90150
-<p><strong>At src/jp2image.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/e0c7d64d93bc36205e5f2b1502b59f7b23f90150<br>Description: Out-of-bounds Read<br>More Information of CVE: [CVE-2021-29473](https://nvd.nist.gov/vuln/detail/CVE-2021-29473)<br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -908,7 +908,6 @@ static void boxes_check(size_t b,size_t m)
@@ -98,8 +93,7 @@ Link : https://github.com/Exiv2/exiv2/commit/e0c7d64d93bc36205e5f2b1502b59f7b23f
 
 ```
 # #6
-Link : https://github.com/Exiv2/exiv2/commit/6fa2e31206127bd8bcac0269311f3775a8d6ea21
-<p><strong>At src/pngimage.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/6fa2e31206127bd8bcac0269311f3775a8d6ea21<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: [CVE-2019-13109](https://nvd.nist.gov/vuln/detail/CVE-2019-13109)<br><p><strong>At src/pngimage.cpp</strong></p>
 
 ```patch
 @@ -33,7 +33,6 @@
@@ -119,8 +113,7 @@ Link : https://github.com/Exiv2/exiv2/commit/6fa2e31206127bd8bcac0269311f3775a8d
 
 ```
 # #7
-Link : https://github.com/Exiv2/exiv2/commit/9e6a5200893226056c1bb424bb4e3e1caf625991
-<p><strong>At src/crwimage_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/9e6a5200893226056c1bb424bb4e3e1caf625991<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: [CVE-2021-29458](https://nvd.nist.gov/vuln/detail/CVE-2021-29458)<br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -579,7 +579,7 @@ namespace Exiv2 {
@@ -148,8 +141,7 @@ Link : https://github.com/Exiv2/exiv2/commit/9e6a5200893226056c1bb424bb4e3e1caf6
 
 ```
 # #8
-Link : https://github.com/Exiv2/exiv2/commit/5d1d6981229b5e44401bf5c503100553fc7d877a
-<p><strong>At src/pngimage.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/5d1d6981229b5e44401bf5c503100553fc7d877a<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: [CVE-2019-13108](https://nvd.nist.gov/vuln/detail/CVE-2019-13108)<br><p><strong>At src/pngimage.cpp</strong></p>
 
 ```patch
 @@ -469,9 +469,11 @@ namespace Exiv2
@@ -169,8 +161,7 @@ Link : https://github.com/Exiv2/exiv2/commit/5d1d6981229b5e44401bf5c503100553fc7
 
 ```
 # #9
-Link : https://github.com/Exiv2/exiv2/commit/c0ecc2ae36f34462be98623deb85ba1747ae2175
-<p><strong>At src/crwimage_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/c0ecc2ae36f34462be98623deb85ba1747ae2175<br>Description: Integer Overflow or Wraparound<br>More Information of CVE: [CVE-2019-13110](https://nvd.nist.gov/vuln/detail/CVE-2019-13110)<br><p><strong>At src/crwimage_int.cpp</strong></p>
 
 ```patch
 @@ -281,7 +281,7 @@ namespace Exiv2 {
@@ -193,8 +184,7 @@ Link : https://github.com/Exiv2/exiv2/commit/c0ecc2ae36f34462be98623deb85ba1747a
 
 ```
 # #10
-Link : https://github.com/Exiv2/exiv2/commit/b7c71f3ad0386cd7af3b73443c0615ada073f0d5
-<p><strong>At src/psdimage.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/b7c71f3ad0386cd7af3b73443c0615ada073f0d5<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>More Information of CVE: [CVE-2018-19108](https://nvd.nist.gov/vuln/detail/CVE-2018-19108)<br><p><strong>At src/psdimage.cpp</strong></p>
 
 ```patch
 @@ -199,7 +199,6 @@ namespace Exiv2 {
@@ -207,8 +197,7 @@ Link : https://github.com/Exiv2/exiv2/commit/b7c71f3ad0386cd7af3b73443c0615ada07
 
 ```
 # #11
-Link : https://github.com/Exiv2/exiv2/commit/9092b422e699f520e8c317c6529907dd7646964b
-<p><strong>At src/iptc.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/9092b422e699f520e8c317c6529907dd7646964b<br>Description: Out-of-bounds Read<br><p><strong>At src/iptc.cpp</strong></p>
 
 ```patch
 @@ -439,7 +439,6 @@ namespace Exiv2 {
@@ -254,8 +243,7 @@ Link : https://github.com/Exiv2/exiv2/commit/9092b422e699f520e8c317c6529907dd764
 
 ```
 # #12
-Link : https://github.com/Exiv2/exiv2/commit/b35c43e7c2409978a0c45f35c2ec8c7f625469df
-<p><strong>At src/pngchunk_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/b35c43e7c2409978a0c45f35c2ec8c7f625469df<br>Description: Out-of-bounds Read<br><p><strong>At src/pngchunk_int.cpp</strong></p>
 
 ```patch
 @@ -653,17 +653,9 @@ namespace Exiv2 {
@@ -287,8 +275,7 @@ Link : https://github.com/Exiv2/exiv2/commit/b35c43e7c2409978a0c45f35c2ec8c7f625
 
 ```
 # #13
-Link : https://github.com/Exiv2/exiv2/commit/e93c3728252cd4b673ad5462c6d750380d35b299
-<p><strong>At src/jp2image.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/e93c3728252cd4b673ad5462c6d750380d35b299<br>Description: Allocation of Resources Without Limits or Throttling<br>More Information of CVE: [CVE-2020-18899](https://nvd.nist.gov/vuln/detail/CVE-2020-18899)<br><p><strong>At src/jp2image.cpp</strong></p>
 
 ```patch
 @@ -501,7 +501,7 @@ namespace Exiv2
@@ -301,8 +288,7 @@ Link : https://github.com/Exiv2/exiv2/commit/e93c3728252cd4b673ad5462c6d750380d3
 
 ```
 # #14
-Link : https://github.com/Exiv2/exiv2/commit/312a2d2788bfd21b5078319a1ad36086f697da36
-<p><strong>At src/tiffimage_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/312a2d2788bfd21b5078319a1ad36086f697da36<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>More Information of CVE: [CVE-2018-20099](https://nvd.nist.gov/vuln/detail/CVE-2018-20099)<br><p><strong>At src/tiffimage_int.cpp</strong></p>
 
 ```patch
 @@ -1695,8 +1695,10 @@ namespace Exiv2 {
@@ -321,8 +307,7 @@ Link : https://github.com/Exiv2/exiv2/commit/312a2d2788bfd21b5078319a1ad36086f69
 
 ```
 # #15
-Link : https://github.com/Exiv2/exiv2/commit/6e42c1b55e0fc4f360cc56010b0ffe19aa6062d9
-<p><strong>At src/easyaccess.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/6e42c1b55e0fc4f360cc56010b0ffe19aa6062d9<br>Description: NULL Pointer Dereference<br>More Information of CVE: [CVE-2018-19607](https://nvd.nist.gov/vuln/detail/CVE-2018-19607)<br><p><strong>At src/easyaccess.cpp</strong></p>
 
 ```patch
 @@ -175,7 +175,7 @@ namespace Exiv2 {
@@ -337,8 +322,7 @@ Link : https://github.com/Exiv2/exiv2/commit/6e42c1b55e0fc4f360cc56010b0ffe19aa6
 
 ```
 # #16
-Link : https://github.com/Exiv2/exiv2/commit/1d64f482ffd0e5836f4aec19f35028efb729cf12
-<p><strong>At src/exif.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/1d64f482ffd0e5836f4aec19f35028efb729cf12<br>Description: assertion '__n < this->size()' failed<br><p><strong>At src/exif.cpp</strong></p>
 
 ```patch
 @@ -229,22 +229,7 @@ namespace Exiv2 {
@@ -367,8 +351,7 @@ Link : https://github.com/Exiv2/exiv2/commit/1d64f482ffd0e5836f4aec19f35028efb72
 
 ```
 # #17
-Link : https://github.com/Exiv2/exiv2/commit/a4c5bdac19e64686e94c770a0c84e6c61723eb3c
-<p><strong>At src/value.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/a4c5bdac19e64686e94c770a0c84e6c61723eb3c<br>Description: stricter date parsing<br><p><strong>At src/value.cpp</strong></p>
 
 ```patch
 @@ -913,10 +913,7 @@ namespace Exiv2 {
@@ -409,8 +392,7 @@ Link : https://github.com/Exiv2/exiv2/commit/a4c5bdac19e64686e94c770a0c84e6c6172
 
 ```
 # #18
-Link : https://github.com/Exiv2/exiv2/commit/cb32b809c80163c2392543dfb830dffe44e47f91
-<p><strong>At src/tiffcomposite_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/cb32b809c80163c2392543dfb830dffe44e47f91<br>Description: Replace assertion with error message in TiffDirectory<br><p><strong>At src/tiffcomposite_int.cpp</strong></p>
 
 ```patch
 @@ -1236,12 +1236,7 @@ namespace Exiv2 {
@@ -430,8 +412,7 @@ Link : https://github.com/Exiv2/exiv2/commit/cb32b809c80163c2392543dfb830dffe44e
 
 ```
 # #19
-Link : https://github.com/Exiv2/exiv2/commit/cb16324bcf7254faddeabb922f4b887eac8a83ab
-<p><strong>At src/tiffvisitor_int.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/cb16324bcf7254faddeabb922f4b887eac8a83ab<br>Description: Large allocation<br><p><strong>At src/tiffvisitor_int.cpp</strong></p>
 
 ```patch
 @@ -1599,7 +1599,6 @@ namespace Exiv2 {
@@ -444,8 +425,7 @@ Link : https://github.com/Exiv2/exiv2/commit/cb16324bcf7254faddeabb922f4b887eac8
 
 ```
 # #20
-Link : https://github.com/Exiv2/exiv2/commit/b52b6db39f048187ec5afcce61847eb5d050c332
-<p><strong>At src/exiv2.cpp</strong></p>
+Link : https://github.com/Exiv2/exiv2/commit/b52b6db39f048187ec5afcce61847eb5d050c332<br>Description: -PV option doesn't print the key<br><p><strong>At src/exiv2.cpp</strong></p>
 
 ```patch
 @@ -720,7 +720,7 @@ int Params::evalPrintFlags(const std::string& optArg)

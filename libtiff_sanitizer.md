@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/vadz/libtiff/commit/5ed9fea523316c2f5cec4d393e4d5d671c2dbc33
-<p><strong>At tools/tiff2ps.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/5ed9fea523316c2f5cec4d393e4d5d671c2dbc33<br>Description: Fix 2 heap-based buffer overflows (in PSDataBW and PSDataColorConfig).<br><p><strong>At tools/tiff2ps.c</strong></p>
 
 ```patch
 @@ -2466,11 +2466,6 @@ PSDataColorContig(FILE* fd, TIFF* tif, uint32 w, uint32 h, int nc)
@@ -17,8 +16,7 @@ Link : https://github.com/vadz/libtiff/commit/5ed9fea523316c2f5cec4d393e4d5d671c
 
 ```
 # #2
-Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b0969235c
-<p><strong>At tools/tiff2pdf.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b0969235c<br>Description: Avoid potential heap-based overflow in t2p_readwrite_pdf_image_tile().<br><p><strong>At tools/tiff2pdf.c</strong></p>
 
 ```patch
 @@ -2923,7 +2923,7 @@ tsize_t t2p_readwrite_pdf_image_tile(T2P* t2p, TIFF* input, TIFF* output, ttile_
@@ -33,8 +31,7 @@ Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b09
 
 ```
 # #3
-Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c27e5490
-<p><strong>At libtiff/tif_jpeg.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c27e5490<br>Description: Validate BitsPerSample in JPEGSetupEncode() to avoid undefined behaviour caused by invalid shift exponent.<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```patch
 @@ -1632,13 +1632,6 @@ JPEGSetupEncode(TIFF* tif)
@@ -53,8 +50,7 @@ Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c2
 
 ```
 # #4
-Link : https://github.com/vadz/libtiff/commit/43bc256d8ae44b92d2734a3c5bc73957a4d7c1ec
-<p><strong>At libtiff/tif_ojpeg.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/43bc256d8ae44b92d2734a3c5bc73957a4d7c1ec<br>Description: Divide-by-zero in OJPEGDecodeRaw (tif_ojpeg.c)<br><p><strong>At libtiff/tif_ojpeg.c</strong></p>
 
 ```patch
 @@ -244,7 +244,6 @@ typedef enum {

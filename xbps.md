@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/void-linux/xbps/commit/62962208fd40606467c616fc657c4ab1142fc997
-<p><strong>At lib/transaction_files.c</strong></p>
+Link : https://github.com/void-linux/xbps/commit/62962208fd40606467c616fc657c4ab1142fc997<br>Description: Fix leaving behind obsolete directories<br><p><strong>At lib/transaction_files.c</strong></p>
 
 ```patch
 @@ -445,14 +445,6 @@ collect_file(struct xbps_handle *xhp, const char *file, size_t size,
@@ -21,8 +20,7 @@ Link : https://github.com/void-linux/xbps/commit/62962208fd40606467c616fc657c4ab
 
 ```
 # #2
-Link : https://github.com/void-linux/xbps/commit/bd707acfee7385be846e9851e305e47cea1a32ac
-<p><strong>At lib/repo.c</strong></p>
+Link : https://github.com/void-linux/xbps/commit/bd707acfee7385be846e9851e305e47cea1a32ac<br>Description: Fix a double free with invalid repodata.<br><p><strong>At lib/repo.c</strong></p>
 
 ```patch
 @@ -156,6 +156,7 @@ repo_open_local(struct xbps_repo *repo, const char *repofile)
@@ -53,8 +51,7 @@ Link : https://github.com/void-linux/xbps/commit/bd707acfee7385be846e9851e305e47
 
 ```
 # #3
-Link : https://github.com/void-linux/xbps/commit/7b933a87a89bbf111b6b88cfd858fc0068cc2149
-<p><strong>At lib/transaction_check_revdeps.c</strong></p>
+Link : https://github.com/void-linux/xbps/commit/7b933a87a89bbf111b6b88cfd858fc0068cc2149<br>Description: Fix regression in revdeps check<br><p><strong>At lib/transaction_check_revdeps.c</strong></p>
 
 ```patch
 @@ -174,8 +174,9 @@ xbps_transaction_check_revdeps(struct xbps_handle *xhp, xbps_array_t pkgs)
@@ -71,8 +68,7 @@ Link : https://github.com/void-linux/xbps/commit/7b933a87a89bbf111b6b88cfd858fc0
 
 ```
 # #4
-Link : https://github.com/void-linux/xbps/commit/0005b3ecc08ef3f1979b49f665bb06ef02d10080
-<p><strong>At lib/package_orphans.c</strong></p>
+Link : https://github.com/void-linux/xbps/commit/0005b3ecc08ef3f1979b49f665bb06ef02d10080<br>Description: Fix for #234<br><p><strong>At lib/package_orphans.c</strong></p>
 
 ```patch
 @@ -156,6 +156,7 @@ xbps_find_pkg_orphans(struct xbps_handle *xhp, xbps_array_t orphans_user)
@@ -92,8 +88,7 @@ Link : https://github.com/void-linux/xbps/commit/0005b3ecc08ef3f1979b49f665bb06e
 
 ```
 # #5
-Link : https://github.com/void-linux/xbps/commit/8637269b38d9cd59fe946dc797a455e3c8009ea0
-<p><strong>At lib/transaction_revdeps.c</strong></p>
+Link : https://github.com/void-linux/xbps/commit/8637269b38d9cd59fe946dc797a455e3c8009ea0<br>Description: Fix provides/replaces<br><p><strong>At lib/transaction_revdeps.c</strong></p>
 
 ```patch
 @@ -238,10 +238,6 @@ xbps_transaction_revdeps(struct xbps_handle *xhp, xbps_array_t pkgs)

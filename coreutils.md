@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/coreutils/coreutils/commit/4954f79ad2e38e4198af301bf52c3562af39d482
-<p><strong>At src/split.c</strong></p>
+Link : https://github.com/coreutils/coreutils/commit/4954f79ad2e38e4198af301bf52c3562af39d482<br>Description: Memory corruption during chunk extraction<br><p><strong>At src/split.c</strong></p>
 
 ```patch
 @@ -982,7 +982,7 @@ bytes_chunk_extract (uintmax_t k, uintmax_t n, char *buf, size_t bufsize,
@@ -14,8 +13,7 @@ Link : https://github.com/coreutils/coreutils/commit/4954f79ad2e38e4198af301bf52
 
 ```
 # #2
-Link : https://github.com/coreutils/coreutils/commit/d91aeef0527bf8ec0f83c3c3b69f3979c0b4c4a0
-<p><strong>At src/pr.c</strong></p>
+Link : https://github.com/coreutils/coreutils/commit/d91aeef0527bf8ec0f83c3c3b69f3979c0b4c4a0<br>Description: Read from invalid memory with tabs in separator<br><p><strong>At src/pr.c</strong></p>
 
 ```patch
 @@ -1233,7 +1233,7 @@ init_parameters (int number_of_files)

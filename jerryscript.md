@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/jerryscript-project/jerryscript/commit/69f8e78c2f8d562bd6d8002b5488f1662ac30d24
-<p><strong>At jerry-core/parser/js/js-scanner.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/69f8e78c2f8d562bd6d8002b5488f1662ac30d24<br>Description: TestLeakAutoVar<br>More Information of CVE: [CVE-2020-13649](https://nvd.nist.gov/vuln/detail/CVE-2020-13649)<br><p><strong>At jerry-core/parser/js/js-scanner.c</strong></p>
 
 ```patch
 @@ -3159,6 +3159,11 @@ scan_completed:
@@ -87,8 +86,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/69f8e78c2f8d562
 
 ```
 # #2
-Link : https://github.com/jerryscript-project/jerryscript/commit/3ad76f932c8d2e3b9ba2d95e64848698ec7d7290
-<p><strong>At jerry-core/vm/vm.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/3ad76f932c8d2e3b9ba2d95e64848698ec7d7290<br>Description: Use After Free<br>More Information of CVE: [CVE-2021-41682](https://nvd.nist.gov/vuln/detail/CVE-2021-41682)<br><p><strong>At jerry-core/vm/vm.c</strong></p>
 
 ```patch
 @@ -4144,7 +4144,6 @@ vm_loop (vm_frame_ctx_t *frame_ctx_p) /**< frame context */
@@ -100,8 +98,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/3ad76f932c8d2e3
 
 ```
 # #3
-Link : https://github.com/jerryscript-project/jerryscript/commit/f3cd586094d5a1e8a5e4cb43d637d46975e6dc75
-<p><strong>At jerry-core/ecma/operations/ecma-regexp-object.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/f3cd586094d5a1e8a5e4cb43d637d46975e6dc75<br>Description: Missing Release of Memory after Effective Lifetime<br>More Information of CVE: [CVE-2021-41959](https://nvd.nist.gov/vuln/detail/CVE-2021-41959)<br><p><strong>At jerry-core/ecma/operations/ecma-regexp-object.c</strong></p>
 
 ```patch
 @@ -3494,7 +3494,7 @@ ecma_regexp_match_helper (ecma_value_t this_arg, /**< this argument */
@@ -115,8 +112,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/f3cd586094d5a1e
 
 ```
 # #4
-Link : https://github.com/jerryscript-project/jerryscript/commit/4912e3b739f4d00e51a46d883b020d2208be28a2
-<p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/4912e3b739f4d00e51a46d883b020d2208be28a2<br>Description: Classic Buffer Overflow<br>More Information of CVE: [CVE-2021-41751](https://nvd.nist.gov/vuln/detail/CVE-2021-41751)<br><p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
 
 ```patch
 @@ -872,13 +872,6 @@ ecma_builtin_array_prototype_object_slice (ecma_value_t arg1, /**< start */
@@ -134,8 +130,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/4912e3b739f4d00
 
 ```
 # #5
-Link : https://github.com/jerryscript-project/jerryscript/commit/f3a420b672927037beb4508d7bdd68fb25d2caf6
-<p><strong>At jerry-core/parser/js/js-lexer.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/f3a420b672927037beb4508d7bdd68fb25d2caf6<br>Description: Reachable Assertion<br>More Information of CVE: [CVE-2022-22901](https://nvd.nist.gov/vuln/detail/CVE-2022-22901)<br><p><strong>At jerry-core/parser/js/js-lexer.c</strong></p>
 
 ```patch
 @@ -3273,17 +3273,14 @@ lexer_expect_object_literal_id (parser_context_t *context_p, /**< context */
@@ -163,23 +158,20 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/f3a420b67292703
 
 ```
 # #6
-Link : https://github.com/jerryscript-project/jerryscript/commit/8fa7819c1f79c7c28aba7ed8ceb4d00cc007e839
-<p><strong>At jerry-core/ecma/operations/ecma-atomics-object.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/8fa7819c1f79c7c28aba7ed8ceb4d00cc007e839<br>Description: Reachable Assertion<br>More Information of CVE: [CVE-2021-44994](https://nvd.nist.gov/vuln/detail/CVE-2021-44994)<br><p><strong>At jerry-core/ecma/operations/ecma-atomics-object.c</strong></p>
 
 ```patch
-@@ -192,8 +192,6 @@ ecma_atomic_read_modify_write (ecma_value_t typedarray, /**< typedArray argument
+@@ -192,8 +192,7 @@ ecma_atomic_read_modify_write (ecma_value_t typedarray, /**< typedArray argument
    /* 9. */
    uint32_t indexed_position = ecma_number_to_uint32 (idx) * element_size + offset;
 +  ecma_free_value (idx);
-+
    JERRY_UNUSED (indexed_position);
    JERRY_UNUSED (element_type);
    JERRY_UNUSED (val);
 
 ```
 # #7
-Link : https://github.com/jerryscript-project/jerryscript/commit/070096f30f84862442ca67083d9e3d00a8b96b3f
-<p><strong>At jerry-core/vm/opcodes.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/070096f30f84862442ca67083d9e3d00a8b96b3f<br>Description: Reachable Assertion<br>More Information of CVE: [CVE-2021-44993](https://nvd.nist.gov/vuln/detail/CVE-2021-44993)<br><p><strong>At jerry-core/vm/opcodes.c</strong></p>
 
 ```patch
 @@ -1959,11 +1959,14 @@ opfunc_form_super_reference (ecma_value_t **vm_stack_top_p, /**< current vm stac
@@ -203,8 +195,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/070096f30f84862
 
 ```
 # #8
-Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe39298e27c56e45e10dc14b004df8
-<p><strong>At jerry-core/vm/opcodes.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe39298e27c56e45e10dc14b004df8<br>Description: Reachable Assertion<br>More Information of CVE: [CVE-2021-46350](https://nvd.nist.gov/vuln/detail/CVE-2021-46350)<br><p><strong>At jerry-core/vm/opcodes.c</strong></p>
 
 ```patch
 @@ -1403,58 +1403,43 @@ opfunc_private_set (ecma_value_t base, /**< this object */
@@ -277,23 +268,20 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 
 ```
 # #9
-Link : https://github.com/jerryscript-project/jerryscript/commit/58e504f1f487b83c00670772a63709e57b0cc835
-<p><strong>At jerry-core/ecma/operations/ecma-function-object.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/58e504f1f487b83c00670772a63709e57b0cc835<br>Description: Out-of-bounds Write<br>More Information of CVE: [CVE-2022-22893](https://nvd.nist.gov/vuln/detail/CVE-2022-22893)<br><p><strong>At jerry-core/ecma/operations/ecma-function-object.c</strong></p>
 
 ```patch
-@@ -1769,8 +1769,6 @@ ecma_op_function_construct (ecma_object_t *func_obj_p, /**< Function object */
+@@ -1769,8 +1769,7 @@ ecma_op_function_construct (ecma_object_t *func_obj_p, /**< Function object */
  {
    JERRY_ASSERT (func_obj_p != NULL && !ecma_is_lexical_environment (func_obj_p));
 +  ECMA_CHECK_STACK_USAGE ();
-+
    switch (ecma_get_object_type (func_obj_p))
    {
      case ECMA_OBJECT_TYPE_FUNCTION:
 
 ```
 # #10
-Link : https://github.com/jerryscript-project/jerryscript/commit/bcc711e731261a55f232f12a9554190189b5d856
-<p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/bcc711e731261a55f232f12a9554190189b5d856<br>Description: Out-of-bounds Write<br>More Information of CVE: [CVE-2021-44988](https://nvd.nist.gov/vuln/detail/CVE-2021-44988)<br><p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
 
 ```patch
 @@ -27,8 +27,6 @@
@@ -315,8 +303,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/bcc711e731261a5
 
 ```
 # #11
-Link : https://github.com/jerryscript-project/jerryscript/commit/c2b662170245a16f46ce02eae68815c325d99821
-<p><strong>At jerry-core/ecma/operations/ecma-container-object.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/c2b662170245a16f46ce02eae68815c325d99821<br>Description: Memory Corruption<br>More Information of CVE: [CVE-2020-14163](https://nvd.nist.gov/vuln/detail/CVE-2020-14163)<br><p><strong>At jerry-core/ecma/operations/ecma-container-object.c</strong></p>
 
 ```patch
 @@ -64,14 +64,11 @@ ecma_op_internal_buffer_append (ecma_collection_t *container_p, /**< internal co

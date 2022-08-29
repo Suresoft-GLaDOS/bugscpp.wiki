@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/zsh-users/zsh/commit/db46c9cd5844240fb6015666c8e2a12a0a3a6ead
-<p><strong>At Src/exec.c</strong></p>
+Link : https://github.com/zsh-users/zsh/commit/db46c9cd5844240fb6015666c8e2a12a0a3a6ead<br>Description: Fix leaving behind obsolete directories<br><p><strong>At Src/exec.c</strong></p>
 
 ```patch
 @@ -4622,7 +4622,7 @@ getoutput(char *cmd, int qt)
@@ -13,8 +12,7 @@ Link : https://github.com/zsh-users/zsh/commit/db46c9cd5844240fb6015666c8e2a12a0
 
 ```
 # #2
-Link : https://github.com/zsh-users/zsh/commit/2a7945a900c8a1b1866ad31ee5e95db5b0ddb50a
-<p><strong>At Src/Zle/zle_keymap.c</strong></p>
+Link : https://github.com/zsh-users/zsh/commit/2a7945a900c8a1b1866ad31ee5e95db5b0ddb50a<br>Description: Fix segfault by 'bindkey -d' with reordered keymapnamtab<br><p><strong>At Src/Zle/zle_keymap.c</strong></p>
 
 ```patch
 @@ -155,7 +155,7 @@ createkeymapnamtab(void)
@@ -53,8 +51,7 @@ Link : https://github.com/zsh-users/zsh/commit/2a7945a900c8a1b1866ad31ee5e95db5b
 
 ```
 # #3
-Link : https://github.com/zsh-users/zsh/commit/daa208e90763d304dc1d554a834d0066e0b9937c
-<p><strong>At Src/parse.c</strong></p>
+Link : https://github.com/zsh-users/zsh/commit/daa208e90763d304dc1d554a834d0066e0b9937c<br>Description: Fix "[ ! -o ]".<br><p><strong>At Src/parse.c</strong></p>
 
 ```patch
 @@ -2509,7 +2509,7 @@ par_cond_2(void)
@@ -69,8 +66,7 @@ Link : https://github.com/zsh-users/zsh/commit/daa208e90763d304dc1d554a834d0066e
 
 ```
 # #4
-Link : https://github.com/zsh-users/zsh/commit/9b3a2924101c4e17dbb9c0b8745dc4eb9cdca910
-<p><strong>At Src/subst.c</strong></p>
+Link : https://github.com/zsh-users/zsh/commit/9b3a2924101c4e17dbb9c0b8745dc4eb9cdca910<br>Description: Fix coredump in ${name:offset:length} with ill-formatted length<br><p><strong>At Src/subst.c</strong></p>
 
 ```patch
 @@ -3362,15 +3362,13 @@ colonsubscript:
@@ -97,8 +93,7 @@ Link : https://github.com/zsh-users/zsh/commit/9b3a2924101c4e17dbb9c0b8745dc4eb9
 
 ```
 # #5
-Link : https://github.com/zsh-users/zsh/commit/283d2f3c2761ac549a647638bb7d8fd8de3dabb4
-<p><strong>At Src/Modules/zutil.c</strong></p>
+Link : https://github.com/zsh-users/zsh/commit/283d2f3c2761ac549a647638bb7d8fd8de3dabb4<br>Description: Fix quotiing of zstyle -L for zstyle -e<br><p><strong>At Src/Modules/zutil.c</strong></p>
 
 ```patch
 @@ -200,8 +200,7 @@ printstylenode(HashNode hn, int printflags)

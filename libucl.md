@@ -1,6 +1,5 @@
 # #1
-Link : https://github.com/vstakhov/libucl/commit/6236bbe41210214f1b757b680781cebddf6b3d80
-<p><strong>At src/ucl_emitter.c</strong></p>
+Link : https://github.com/vstakhov/libucl/commit/6236bbe41210214f1b757b680781cebddf6b3d80<br>Description: Add notice for emitting multi-value keys to msgpack.<br><p><strong>At src/ucl_emitter.c</strong></p>
 
 ```patch
 @@ -509,9 +509,9 @@ ucl_emit_msgpack_elt (struct ucl_emitter_context *ctx,
@@ -38,8 +37,7 @@ Link : https://github.com/vstakhov/libucl/commit/6236bbe41210214f1b757b680781ceb
 
 ```
 # #2
-Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db992c39990
-<p><strong>At src/ucl_parser.c</strong></p>
+Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db992c39990<br>Description: Fix parsing of macro arguments with quotes.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1831,7 +1831,6 @@ ucl_parse_macro_arguments (struct ucl_parser *parser,
@@ -53,8 +51,7 @@ Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db
 
 ```
 # #3
-Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68
-<p><strong>At src/ucl_parser.c</strong></p>
+Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68<br>Description: Fix parsing macroses after objects.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1016,7 +1016,6 @@ ucl_parse_key (struct ucl_parser *parser, struct ucl_chunk *chunk, bool *next_ke
@@ -68,8 +65,7 @@ Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197f
 
 ```
 # #4
-Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a
-<p><strong>At src/ucl_parser.c</strong></p>
+Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a<br>Description: Fix parsing spaces at the beginning of document.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1662,10 +1662,6 @@ ucl_state_machine (struct ucl_parser *parser)
@@ -86,8 +82,7 @@ Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d98
 
 ```
 # #5
-Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68
-<p><strong>At src/ucl_parser.c</strong></p>
+Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68<br>Description: Fix parsing macroses after objects.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1016,7 +1016,6 @@ ucl_parse_key (struct ucl_parser *parser, struct ucl_chunk *chunk, bool *next_ke
@@ -101,8 +96,7 @@ Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197f
 
 ```
 # #6
-Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a
-<p><strong>At src/ucl_parser.c</strong></p>
+Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a<br>Description: Fix parsing spaces at the beginning of document.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
 @@ -1662,10 +1662,6 @@ ucl_state_machine (struct ucl_parser *parser)
