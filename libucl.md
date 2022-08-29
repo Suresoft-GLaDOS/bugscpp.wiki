@@ -1,4 +1,9 @@
 # #1
+### Tags
+<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://github.com/vstakhov/libucl/commit/6236bbe41210214f1b757b680781cebddf6b3d80<br>Description: Add notice for emitting multi-value keys to msgpack.<br><p><strong>At src/ucl_emitter.c</strong></p>
 
 ```patch
@@ -37,6 +42,11 @@ Link : https://github.com/vstakhov/libucl/commit/6236bbe41210214f1b757b680781ceb
 
 ```
 # #2
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db992c39990<br>Description: Fix parsing of macro arguments with quotes.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
@@ -51,6 +61,11 @@ Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db
 
 ```
 # #3
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68<br>Description: Fix parsing macroses after objects.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
@@ -65,6 +80,11 @@ Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197f
 
 ```
 # #4
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a<br>Description: Fix parsing spaces at the beginning of document.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
@@ -82,6 +102,11 @@ Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d98
 
 ```
 # #5
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68<br>Description: Fix parsing macroses after objects.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch
@@ -96,6 +121,11 @@ Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197f
 
 ```
 # #6
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a<br>Description: Fix parsing spaces at the beginning of document.<br><p><strong>At src/ucl_parser.c</strong></p>
 
 ```patch

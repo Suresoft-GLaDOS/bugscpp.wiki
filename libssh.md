@@ -1,4 +1,9 @@
 # #1
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://git.libssh.org/projects/libssh.git/commit/88d777e6782330be8d6916f672ae106a5bd32b10<br>Description: Fix format truncation in ssh_path_expand_escape()<br><p><strong>At src/pki.c</strong></p>
 
 ```patch

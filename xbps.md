@@ -1,4 +1,9 @@
 # #1
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/void-linux/xbps/commit/62962208fd40606467c616fc657c4ab1142fc997<br>Description: Fix leaving behind obsolete directories<br><p><strong>At lib/transaction_files.c</strong></p>
 
 ```patch
@@ -20,6 +25,11 @@ Link : https://github.com/void-linux/xbps/commit/62962208fd40606467c616fc657c4ab
 
 ```
 # #2
+### Tags
+<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://github.com/void-linux/xbps/commit/bd707acfee7385be846e9851e305e47cea1a32ac<br>Description: Fix a double free with invalid repodata.<br><p><strong>At lib/repo.c</strong></p>
 
 ```patch
@@ -51,6 +61,11 @@ Link : https://github.com/void-linux/xbps/commit/bd707acfee7385be846e9851e305e47
 
 ```
 # #3
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://github.com/void-linux/xbps/commit/7b933a87a89bbf111b6b88cfd858fc0068cc2149<br>Description: Fix regression in revdeps check<br><p><strong>At lib/transaction_check_revdeps.c</strong></p>
 
 ```patch
@@ -68,6 +83,11 @@ Link : https://github.com/void-linux/xbps/commit/7b933a87a89bbf111b6b88cfd858fc0
 
 ```
 # #4
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://github.com/void-linux/xbps/commit/0005b3ecc08ef3f1979b49f665bb06ef02d10080<br>Description: Fix for #234<br><p><strong>At lib/package_orphans.c</strong></p>
 
 ```patch
@@ -88,6 +108,11 @@ Link : https://github.com/void-linux/xbps/commit/0005b3ecc08ef3f1979b49f665bb06e
 
 ```
 # #5
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/void-linux/xbps/commit/8637269b38d9cd59fe946dc797a455e3c8009ea0<br>Description: Fix provides/replaces<br><p><strong>At lib/transaction_revdeps.c</strong></p>
 
 ```patch

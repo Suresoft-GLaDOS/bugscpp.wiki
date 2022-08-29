@@ -1,5 +1,11 @@
 # #1
-Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b3156527589f0<br>Description: Avoid access outside of stack allocated array<br>More Information of CVE: [CVE-2016-5321](https://nvd.nist.gov/vuln/detail/CVE-2016-5321)<br><p><strong>At tools/tiffcrop.c</strong></p>
+### Tags
+<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
+<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
+Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b3156527589f0<br>Description: Avoid access outside of stack allocated array<br>More Information of CVE: <strong>[CVE-2016-5321](https://nvd.nist.gov/vuln/detail/CVE-2016-5321)</strong><br><p><strong>At tools/tiffcrop.c</strong></p>
 
 ```patch
 @@ -989,7 +989,7 @@ static int  readSeparateTilesIntoBuffer (TIFF* in, uint8 *obuf,
@@ -14,6 +20,12 @@ Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b315652
 
 ```
 # #2
+### Tags
+<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
+<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d24381c<br>Description: Fix failure to update libtiff version in AC_INIT.<br><p><strong>At tools/gif2tiff.c</strong></p>
 
 ```patch
@@ -28,7 +40,13 @@ Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d
 
 ```
 # #3
-Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a66bc7b<br>Description: Validate values of -v and -h parameters to avoid potential divide by zero.<br>More Information of CVE: [CVE-2016-3623](https://nvd.nist.gov/vuln/detail/CVE-2016-3623)<br><p><strong>At tools/rgb2ycbcr.c</strong></p>
+### Tags
+<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
+Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a66bc7b<br>Description: Validate values of -v and -h parameters to avoid potential divide by zero.<br>More Information of CVE: <strong>[CVE-2016-3623](https://nvd.nist.gov/vuln/detail/CVE-2016-3623)</strong><br><p><strong>At tools/rgb2ycbcr.c</strong></p>
 
 ```patch
 @@ -116,8 +116,6 @@ main(int argc, char* argv[])
@@ -43,6 +61,12 @@ Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a
 
 ```
 # #4
+### Tags
+<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b348ff122<br>Description: Avoid integer division by zero in
 JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
@@ -64,7 +88,13 @@ JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```
 # #5
-Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a9183f58e7<br>Description: Heap-buffer-overflow in cpStrips<br>More Information of CVE: [CVE-2016-9273](https://nvd.nist.gov/vuln/detail/CVE-2016-9273)<br><p><strong>At libtiff/tif_strip.c</strong></p>
+### Tags
+<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
+Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a9183f58e7<br>Description: Heap-buffer-overflow in cpStrips<br>More Information of CVE: <strong>[CVE-2016-9273](https://nvd.nist.gov/vuln/detail/CVE-2016-9273)</strong><br><p><strong>At libtiff/tif_strip.c</strong></p>
 
 ```patch
 @@ -63,15 +63,6 @@ TIFFNumberOfStrips(TIFF* tif)

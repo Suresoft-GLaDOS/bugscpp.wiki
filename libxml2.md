@@ -1,5 +1,11 @@
 # #1
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/db07dd613e461df93dde7902c6505629bf0734e9<br>Description: Heap-based buffer overread in xmlParserPrintFileContextInternal<br>More Information of CVE: [CVE-2016-1838](https://nvd.nist.gov/vuln/detail/CVE-2016-1838)<br><p><strong>At parser.c</strong></p>
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/db07dd613e461df93dde7902c6505629bf0734e9<br>Description: Heap-based buffer overread in xmlParserPrintFileContextInternal<br>More Information of CVE: <strong>[CVE-2016-1838](https://nvd.nist.gov/vuln/detail/CVE-2016-1838)</strong><br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -9825,7 +9825,6 @@ static void
@@ -25,7 +31,13 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/db07dd613e461df93dde7902c65
 
 ```
 # #2
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a820dbeac29d330bae4be05d9ecd939ad6b4aa33<br>Description: Heap-based buffer overread in xmlDictAddString<br>More Information of CVE: [CVE-2016-1839](https://nvd.nist.gov/vuln/detail/CVE-2016-1839)<br><p><strong>At HTMLparser.c</strong></p>
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a820dbeac29d330bae4be05d9ecd939ad6b4aa33<br>Description: Heap-based buffer overread in xmlDictAddString<br>More Information of CVE: <strong>[CVE-2016-1839](https://nvd.nist.gov/vuln/detail/CVE-2016-1839)</strong><br><p><strong>At HTMLparser.c</strong></p>
 
 ```patch
 @@ -2471,10 +2471,6 @@ htmlParseName(htmlParserCtxtPtr ctxt) {
@@ -52,7 +64,13 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a820dbeac29d330bae4be05d9ec
 
 ```
 # #3
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/00906759053986b8079985644172085f74331f83<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>More Information of CVE: [CVE-2016-4447](https://nvd.nist.gov/vuln/detail/CVE-2016-4447)<br><p><strong>At parser.c</strong></p>
+### Tags
+<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/00906759053986b8079985644172085f74331f83<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>More Information of CVE: <strong>[CVE-2016-4447](https://nvd.nist.gov/vuln/detail/CVE-2016-4447)</strong><br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -6708,7 +6708,6 @@ xmlParseElementDecl(xmlParserCtxtPtr ctxt) {
@@ -66,7 +84,13 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/00906759053986b807998564417
 
 ```
 # #4
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/4629ee02ac649c27f9c0cf98ba017c6b5526070f<br>Description: Improper Restriction of XML External Entity Reference<br>More Information of CVE: [CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)<br><p><strong>At parser.c</strong></p>
+### Tags
+<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/4629ee02ac649c27f9c0cf98ba017c6b5526070f<br>Description: Improper Restriction of XML External Entity Reference<br>More Information of CVE: <strong>[CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)</strong><br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -6933,9 +6933,7 @@ xmlParseReference(xmlParserCtxtPtr ctxt) {
@@ -82,7 +106,13 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/4629ee02ac649c27f9c0cf98ba0
 
 ```
 # #5
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/e26630548e7d138d2c560844c43820b6767251e3<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>More Information of CVE: [CVE-2017-16931](https://nvd.nist.gov/vuln/detail/CVE-2017-16931)<br><p><strong>At parser.c</strong></p>
+### Tags
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/e26630548e7d138d2c560844c43820b6767251e3<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>More Information of CVE: <strong>[CVE-2017-16931](https://nvd.nist.gov/vuln/detail/CVE-2017-16931)</strong><br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -3353,7 +3353,11 @@ xmlParseNameComplex(xmlParserCtxtPtr ctxt) {
@@ -127,7 +157,14 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/e26630548e7d138d2c560844c43
 
 ```
 # #6
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/899a5d9f0ed13b8e32449a08a361e0de127dd961<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>More Information of CVE: [CVE-2017-16932](https://nvd.nist.gov/vuln/detail/CVE-2017-16932)<br><p><strong>At parser.c</strong></p>
+### Tags
+<strong>[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)</strong>
+<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/899a5d9f0ed13b8e32449a08a361e0de127dd961<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>More Information of CVE: <strong>[CVE-2017-16932](https://nvd.nist.gov/vuln/detail/CVE-2017-16932)</strong><br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -2252,7 +2252,6 @@ xmlPushInput(xmlParserCtxtPtr ctxt, xmlParserInputPtr input) {
@@ -141,7 +178,13 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/899a5d9f0ed13b8e32449a08a36
 
 ```
 # #7
-Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a7a94612aa3b16779e2c74e1fa353b5d9786c602<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>More Information of CVE: [CVE-2016-1762](https://nvd.nist.gov/vuln/detail/CVE-2016-1762)<br><p><strong>At parser.c</strong></p>
+### Tags
+<strong>[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+<strong>[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)</strong>
+---
+Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a7a94612aa3b16779e2c74e1fa353b5d9786c602<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>More Information of CVE: <strong>[CVE-2016-1762](https://nvd.nist.gov/vuln/detail/CVE-2016-1762)</strong><br><p><strong>At parser.c</strong></p>
 
 ```patch
 @@ -8468,7 +8468,6 @@ xmlParseInternalSubset(xmlParserCtxtPtr ctxt) {

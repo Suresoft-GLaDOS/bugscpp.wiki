@@ -1,4 +1,11 @@
 # #1
+### Tags
+<strong>[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)</strong>
+<strong>[`Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Address-sanitizer)</strong>
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vadz/libtiff/commit/5ed9fea523316c2f5cec4d393e4d5d671c2dbc33<br>Description: Fix 2 heap-based buffer overflows (in PSDataBW and PSDataColorConfig).<br><p><strong>At tools/tiff2ps.c</strong></p>
 
 ```patch
@@ -16,6 +23,11 @@ Link : https://github.com/vadz/libtiff/commit/5ed9fea523316c2f5cec4d393e4d5d671c
 
 ```
 # #2
+### Tags
+<strong>[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)</strong>
+<strong>[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)</strong>
+<strong>[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)</strong>
+---
 Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b0969235c<br>Description: Avoid potential heap-based overflow in t2p_readwrite_pdf_image_tile().<br><p><strong>At tools/tiff2pdf.c</strong></p>
 
 ```patch
@@ -31,6 +43,11 @@ Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b09
 
 ```
 # #3
+### Tags
+<strong>[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c27e5490<br>Description: Validate BitsPerSample in JPEGSetupEncode() to avoid undefined behaviour caused by invalid shift exponent.<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```patch
@@ -50,6 +67,12 @@ Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c2
 
 ```
 # #4
+### Tags
+<strong>[`Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Division-by-zero)</strong>
+<strong>[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)</strong>
+<strong>[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)</strong>
+<strong>[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)</strong>
+---
 Link : https://github.com/vadz/libtiff/commit/43bc256d8ae44b92d2734a3c5bc73957a4d7c1ec<br>Description: Divide-by-zero in OJPEGDecodeRaw (tif_ojpeg.c)<br><p><strong>At libtiff/tif_ojpeg.c</strong></p>
 
 ```patch
