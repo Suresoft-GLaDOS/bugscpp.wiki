@@ -133,18 +133,14 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/f3cd586094d5a1e
 Link : https://github.com/jerryscript-project/jerryscript/commit/4912e3b739f4d00e51a46d883b020d2208be28a2<br>Description: Classic Buffer Overflow<br>CVE Info: <strong>[CVE-2021-41751](https://nvd.nist.gov/vuln/detail/CVE-2021-41751)</strong><br><p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
 
 ```patch
-@@ -872,13 +872,6 @@ ecma_builtin_array_prototype_object_slice (ecma_value_t arg1, /**< start */
-         return ecma_make_object_value (new_array_p);
-       }
-+      /* Source array's length could be changed during the start/end normalization.
-+       * If the "end" value is greater than the current length, clamp the value to avoid buffer-overflow. */
+@@ -874,10 +874,6 @@ ecma_builtin_array_prototype_object_slice (ecma_value_t arg1, /**< start */
+       /* Source array's length could be changed during the start/end normalization.
+        * If the "end" value is greater than the current length, clamp the value to avoid buffer-overflow. */
 +      if (ext_from_obj_p->u.array.length < end)
 +      {
 +        end = ext_from_obj_p->u.array.length;
 +      }
-+
        ecma_extended_object_t *ext_to_obj_p = (ecma_extended_object_t *) new_array_p;
- #if JERRY_ESNEXT
 
 ```
 <strong>Tags</strong><br>
@@ -157,13 +153,12 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/4912e3b739f4d00
 Link : https://github.com/jerryscript-project/jerryscript/commit/f3a420b672927037beb4508d7bdd68fb25d2caf6<br>Description: Reachable Assertion<br>CVE Info: <strong>[CVE-2022-22901](https://nvd.nist.gov/vuln/detail/CVE-2022-22901)</strong><br><p><strong>At jerry-core/parser/js/js-lexer.c</strong></p>
 
 ```patch
-@@ -3273,17 +3273,14 @@ lexer_expect_object_literal_id (parser_context_t *context_p, /**< context */
+@@ -3273,17 +3273,15 @@ lexer_expect_object_literal_id (parser_context_t *context_p, /**< context */
  #endif /* JERRY_ESNEXT */
        case LIT_CHAR_LEFT_BRACE:
        {
 +        const uint32_t static_block_flags =
 +          (LEXER_OBJ_IDENT_CLASS_NO_STATIC | LEXER_OBJ_IDENT_CLASS_PRIVATE | LEXER_OBJ_IDENT_CLASS_IDENTIFIER);
-+
 +        if ((ident_opts & static_block_flags) == LEXER_OBJ_IDENT_CLASS_IDENTIFIER)
 -        if (ident_opts & (LEXER_OBJ_IDENT_CLASS_NO_STATIC | LEXER_OBJ_IDENT_CLASS_PRIVATE))
          {
@@ -216,14 +211,12 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/070096f30f84862
                               uint8_t opcode) /**< current cbc opcode */
  {
 +  ecma_environment_record_t *environment_record_p = ecma_op_get_environment_record (frame_ctx_p->lex_env_p);
-+
 +  if (environment_record_p && !ecma_op_this_binding_is_initialized (environment_record_p))
 -  if (CBC_FUNCTION_GET_TYPE (frame_ctx_p->shared_p->bytecode_header_p->status_flags) == CBC_FUNCTION_CONSTRUCTOR)
    {
 +    return ecma_raise_reference_error (ECMA_ERR_CALL_SUPER_CONSTRUCTOR_DERIVED_CLASS_BEFORE_THIS);
 -    ecma_environment_record_t *environment_record_p = ecma_op_get_environment_record (frame_ctx_p->lex_env_p);
--
--  if (!ecma_op_this_binding_is_initialized (environment_record_p))
+-      if (!ecma_op_this_binding_is_initialized (environment_record_p))
 -    {
 -      return ecma_raise_reference_error (ECMA_ERR_CALL_SUPER_CONSTRUCTOR_DERIVED_CLASS_BEFORE_THIS);
 -    }
@@ -241,17 +234,15 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/070096f30f84862
 Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe39298e27c56e45e10dc14b004df8<br>Description: Reachable Assertion<br>CVE Info: <strong>[CVE-2021-46350](https://nvd.nist.gov/vuln/detail/CVE-2021-46350)</strong><br><p><strong>At jerry-core/vm/opcodes.c</strong></p>
 
 ```patch
-@@ -1403,58 +1403,43 @@ opfunc_private_set (ecma_value_t base, /**< this object */
+@@ -1403,58 +1403,40 @@ opfunc_private_set (ecma_value_t base, /**< this object */
                      ecma_value_t property, /**< property name */
                      ecma_value_t value) /**< ecma value */
  {
 +  ecma_value_t base_obj = ecma_op_to_object (base);
-+
 +  if (ECMA_IS_VALUE_ERROR (base_obj))
 +  {
 +    return base_obj;
 +  }
-+
 +  ecma_object_t *obj_p = ecma_get_object_from_value (base_obj);
 -  ecma_object_t *obj_p = ecma_get_object_from_value (base);
    ecma_string_t *prop_name_p = ecma_get_string_from_value (property);
@@ -264,7 +255,6 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 -    return ecma_raise_type_error(ECMA_ERR_CANNOT_WRITE_PRIVATE_MEMBER_TO_AN_OBJECT_WHOSE_CLASS_DID_NOT_DECLARE_IT);
    }
 +  else if (*prop_p & ECMA_PROPERTY_FLAG_DATA)
--
 -  if (*prop_p & ECMA_PROPERTY_FLAG_DATA)
    {
      JERRY_ASSERT (ecma_prop_name_is_symbol (private_key_p));
@@ -282,7 +272,6 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 +  else
 +  {
 +    ecma_getter_setter_pointers_t *get_set_pair_p = ecma_get_named_accessor_property (ECMA_PROPERTY_VALUE_PTR (prop_p));
--    
 +    if (get_set_pair_p->setter_cp == JMEM_CP_NULL)
 +    {
 +      result = ecma_raise_type_error (ECMA_ERR_PRIVATE_FIELD_WAS_DEFINED_WITHOUT_A_SETTER);
@@ -299,13 +288,10 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 -     return ecma_raise_type_error(ECMA_ERR_PRIVATE_FIELD_WAS_DEFINED_WITHOUT_A_SETTER);
 +      result = ecma_op_function_call (setter_p, base, &value, 1);
 +    }
--    
    }
 +  ecma_deref_object (obj_p);
 -  ecma_object_t* setter_p = ECMA_GET_NON_NULL_POINTER(ecma_object_t,get_set_pair_p->setter_cp);
 +  return result;
--
--  return ecma_op_function_call(setter_p,base,&value,1);
  } /* opfunc_private_set */
  /**
 
@@ -339,20 +325,11 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/58e504f1f487b83
 Link : https://github.com/jerryscript-project/jerryscript/commit/bcc711e731261a55f232f12a9554190189b5d856<br>Description: Out-of-bounds Write<br>CVE Info: <strong>[CVE-2021-44988](https://nvd.nist.gov/vuln/detail/CVE-2021-44988)</strong><br><p><strong>At jerry-core/ecma/builtin-objects/ecma-builtin-array-prototype.c</strong></p>
 
 ```patch
-@@ -27,8 +27,6 @@
- #include "ecma-helpers.h"
- #include "ecma-objects.h"
- #include "ecma-string-object.h"
-+
-+#include "jcontext.h"
- #include "jrt.h"
- #include "lit-char-helpers.h"
-@@ -2660,8 +2658,6 @@ ecma_builtin_array_flatten_into_array (ecma_value_t target, /**< target will con
+@@ -2660,7 +2660,6 @@ ecma_builtin_array_flatten_into_array (ecma_value_t target, /**< target will con
                                         ecma_value_t mapped_value, /**< mapped value  */
                                         ecma_value_t thisArg) /**< this arg */
  {
 +  ECMA_CHECK_STACK_USAGE ();
-+
    /* 7. */
    ecma_length_t target_index = start;
 
@@ -367,11 +344,11 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/bcc711e731261a5
 Link : https://github.com/jerryscript-project/jerryscript/commit/c2b662170245a16f46ce02eae68815c325d99821<br>Description: Memory Corruption<br>CVE Info: <strong>[CVE-2020-14163](https://nvd.nist.gov/vuln/detail/CVE-2020-14163)</strong><br><p><strong>At jerry-core/ecma/operations/ecma-container-object.c</strong></p>
 
 ```patch
-@@ -64,14 +64,11 @@ ecma_op_internal_buffer_append (ecma_collection_t *container_p, /**< internal co
+@@ -63,15 +63,11 @@ ecma_op_internal_buffer_append (ecma_collection_t *container_p, /**< internal co
+                                 lit_magic_string_id_t lit_id) /**< class id */
  {
    JERRY_ASSERT (container_p != NULL);
 -  ecma_collection_push_back (container_p, ecma_copy_value_if_not_object (key_arg));
--
    if (lit_id == LIT_MAGIC_STRING_WEAKMAP_UL || lit_id == LIT_MAGIC_STRING_MAP_UL)
    {
 +    ecma_value_t values[] = { ecma_copy_value_if_not_object (key_arg), ecma_copy_value_if_not_object (value_arg) };
