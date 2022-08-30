@@ -11,10 +11,10 @@ Link : https://github.com/COVESA/dlt-daemon/commit/ff4f44c159df6f44b48bd38c9d2f1
          if (str1[0] == 0)
 
 ```
-### Tags
-[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
-[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-format-string)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>

@@ -24,8 +24,8 @@ Link : https://git.libssh.org/projects/libssh.git/commit/88d777e6782330be8d6916f
                                               auth_data);
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>

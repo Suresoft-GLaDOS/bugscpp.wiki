@@ -24,11 +24,11 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/db07dd613e461df93dde7902c65
  	    goto done;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a820dbeac29d330bae4be05d9ecd939ad6b4aa33<br>Description: Heap-based buffer overread in xmlDictAddString<br>CVE Info: <strong>[CVE-2016-1839](https://nvd.nist.gov/vuln/detail/CVE-2016-1839)</strong><br><p><strong>At HTMLparser.c</strong></p>
@@ -57,11 +57,11 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a820dbeac29d330bae4be05d9ec
  }
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #3
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/00906759053986b8079985644172085f74331f83<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>CVE Info: <strong>[CVE-2016-4447](https://nvd.nist.gov/vuln/detail/CVE-2016-4447)</strong><br><p><strong>At parser.c</strong></p>
@@ -77,11 +77,11 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/00906759053986b807998564417
          name = xmlParseName(ctxt);
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #4
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/4629ee02ac649c27f9c0cf98ba017c6b5526070f<br>Description: Improper Restriction of XML External Entity Reference<br>CVE Info: <strong>[CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)</strong><br><p><strong>At parser.c</strong></p>
@@ -99,11 +99,11 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/4629ee02ac649c27f9c0cf98ba0
  	/*
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #5
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/e26630548e7d138d2c560844c43820b6767251e3<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>CVE Info: <strong>[CVE-2017-16931](https://nvd.nist.gov/vuln/detail/CVE-2017-16931)</strong><br><p><strong>At parser.c</strong></p>
@@ -150,11 +150,11 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/e26630548e7d138d2c560844c43
  	    GROW;
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #6
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/899a5d9f0ed13b8e32449a08a361e0de127dd961<br>Description: Loop with Unreachable Exit Condition ('Infinite Loop')<br>CVE Info: <strong>[CVE-2017-16932](https://nvd.nist.gov/vuln/detail/CVE-2017-16932)</strong><br><p><strong>At parser.c</strong></p>
@@ -170,12 +170,12 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/899a5d9f0ed13b8e32449a08a36
  	return(-1);
 
 ```
-### Tags
-[`Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Infinite-loop-error)
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Infinite-loop-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Infinite-loop-error)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #7
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a7a94612aa3b16779e2c74e1fa353b5d9786c602<br>Description: Improper Restriction of Operations within the Bounds of a Memory Buffer<br>CVE Info: <strong>[CVE-2016-1762](https://nvd.nist.gov/vuln/detail/CVE-2016-1762)</strong><br><p><strong>At parser.c</strong></p>
@@ -191,9 +191,9 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a7a94612aa3b16779e2c74e1fa3
  }
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>

@@ -42,11 +42,11 @@ Link : https://github.com/openssl/openssl/commit/0324ffc5d5d393111288eca2c9d67f2
          }
 
 ```
-### Tags
-[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #2
 Link : https://github.com/openssl/openssl/commit/082c041b4233b17b80129d4ac6b33a28014442b0<br>Description: Avoid using rounding errors in range check<br><p><strong>At crypto/bio/b_print.c</strong></p>
@@ -64,11 +64,11 @@ Link : https://github.com/openssl/openssl/commit/082c041b4233b17b80129d4ac6b33a2
      }
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #3
 Link : https://github.com/openssl/openssl/commit/0ec738433e522c96c7edfe4c9ffdc76d4dfef00a<br>Description: Multiple fixes for getting pub key from legacy DH PKEY<br><p><strong>At crypto/evp/ctrl_params_translate.c</strong></p>
@@ -84,10 +84,10 @@ Link : https://github.com/openssl/openssl/commit/0ec738433e522c96c7edfe4c9ffdc76
          case OSSL_PARAM_OCTET_STRING:
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #4
 Link : https://github.com/openssl/openssl/commit/105c83150f15af3f78ea0758859062842bdbe30e<br>Description: Procduce correct sign for result of BN_mod()<br><p><strong>At crypto/bn/bn_div.c</strong></p>
@@ -121,10 +121,10 @@ Link : https://github.com/openssl/openssl/commit/105c83150f15af3f78ea07588590628
      if (rm != NULL)
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #5
 Link : https://github.com/openssl/openssl/commit/199df4a93f74617612abd9419ad6cf00d9c34bc3<br>Description: Check_sig_alg_match()<br><p><strong>At crypto/x509/v3_purp.c</strong></p>
@@ -158,10 +158,10 @@ Link : https://github.com/openssl/openssl/commit/199df4a93f74617612abd9419ad6cf0
  #define V1_ROOT (EXFLAG_V1|EXFLAG_SS)
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #6
 Link : https://github.com/openssl/openssl/commit/1c49be8673713d2ceb03a63be03531d9b28a46bd<br>Description: Fix DH/DHX named groups to not overwrite the private key length.<br><p><strong>At crypto/dh/dh_group_params.c</strong></p>
@@ -184,10 +184,10 @@ Link : https://github.com/openssl/openssl/commit/1c49be8673713d2ceb03a63be03531d
  }
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Removed`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Removed)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Removed`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Removed)
 <br>
 # #7
 Link : https://github.com/openssl/openssl/commit/254957f768a61c91c14d89566224173d0831c2ce<br>Description: Allow small RSA exponents in the default provider<br><p><strong>At crypto/rsa/rsa_sp800_56b_check.c</strong></p>
@@ -227,10 +227,10 @@ Link : https://github.com/openssl/openssl/commit/254957f768a61c91c14d89566224173
  /*
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #8
 Link : https://github.com/openssl/openssl/commit/34ed73339602c361d09fe4233d65cef996356239<br>Description: Fix CTRL API for the digest size.<br><p><strong>At crypto/evp/ctrl_params_translate.c</strong></p>
@@ -247,10 +247,10 @@ Link : https://github.com/openssl/openssl/commit/34ed73339602c361d09fe4233d65cef
       * TLS1-PRF
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #9
 Link : https://github.com/openssl/openssl/commit/38145fba0a5f6163743f007dd6c9ba1a1e07e4f4<br>Description: Fix DSA/DH so that legacy keys can still be generated by the default provider<br><p><strong>At crypto/ffc/ffc_params_validate.c</strong></p>
@@ -269,10 +269,10 @@ Link : https://github.com/openssl/openssl/commit/38145fba0a5f6163743f007dd6c9ba1
      params->gindex = save_gindex;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #10
 Link : https://github.com/openssl/openssl/commit/3a37ddde911fe735c73121a8a561451cc719fc91<br>Description: Fix DSA EVP_PKEY_param_check() when defaults are used for param generation.<br><p><strong>At crypto/ffc/ffc_params_validate.c</strong></p>
@@ -338,11 +338,11 @@ Link : https://github.com/openssl/openssl/commit/3a37ddde911fe735c73121a8a561451
      gencb = BN_GENCB_new();
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #11
 Link : https://github.com/openssl/openssl/commit/3bed88a3970605a2ff817065f93b08e965d89e5f<br>Description: Restore rejection of expired trusted (root) certificate<br><p><strong>At crypto/x509/x509_cmp.c</strong></p>
@@ -412,11 +412,11 @@ Link : https://github.com/openssl/openssl/commit/3bed88a3970605a2ff817065f93b08e
  /* Alternative lookup method: look from a STACK stored in other_ctx */
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #12
 Link : https://github.com/openssl/openssl/commit/4516bf7422223a47f98931c1315985bd9dc303af<br>Description: Instantiate the DRBGs upon first use.<br><p><strong>At crypto/rand/rand_lib.c</strong></p>
@@ -435,10 +435,10 @@ Link : https://github.com/openssl/openssl/commit/4516bf7422223a47f98931c1315985b
  }
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #13
 Link : https://github.com/openssl/openssl/commit/45c236ad1f1c881281017941a0e7126735a190e8<br>Description: Add RSA SHA512 truncated digest support<br><p><strong>At crypto/rsa/rsa_pmeth.c</strong></p>
@@ -497,10 +497,10 @@ Link : https://github.com/openssl/openssl/commit/45c236ad1f1c881281017941a0e7126
          { NID_md2,       OSSL_DIGEST_NAME_MD2       },
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #14
 Link : https://github.com/openssl/openssl/commit/4bb73d5409c056a878f526280f86cc3c01f8cd68<br>Description: Add a NULL check to EVP_PKEY_assign<br><p><strong>At crypto/evp/p_lib.c</strong></p>
@@ -546,10 +546,10 @@ Link : https://github.com/openssl/openssl/commit/4bb73d5409c056a878f526280f86cc3
      test_open_streams();
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #15
 Link : https://github.com/openssl/openssl/commit/4dd009180a06ad973620c5beec28f2a6839c16ca<br>Description: Fix a regression in find_issuer()<br><p><strong>At crypto/x509/x509_vfy.c</strong></p>
@@ -572,11 +572,11 @@ Link : https://github.com/openssl/openssl/commit/4dd009180a06ad973620c5beec28f2a
      return rv;
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #16
 Link : https://github.com/openssl/openssl/commit/4e4ae84056133c863860e27ceedae8bd3fb0a402<br>Description: Fix NULL access in ssl_build_cert_chain() when ctx is NULL.<br><p><strong>At ssl/ssl_cert.c</strong></p>
@@ -592,10 +592,10 @@ Link : https://github.com/openssl/openssl/commit/4e4ae84056133c863860e27ceedae8b
          goto err;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #17
 Link : https://github.com/openssl/openssl/commit/5a9dbfc58ab280ec426ed013f5aed5a5660b938a<br>Description: Clear flags better when clearing errors.<br><p><strong>At crypto/err/err_local.h</strong></p>
@@ -620,11 +620,11 @@ Link : https://github.com/openssl/openssl/commit/5a9dbfc58ab280ec426ed013f5aed5a
      es->err_data_flags[i] = flags;
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #18
 Link : https://github.com/openssl/openssl/commit/604b86d8d360e36fc2fc0d1611d05bf38699d297<br>Description: Enhanced integer parsing in OSSL_PARAM_allocate_from_text<br><p><strong>At crypto/params_from_text.c</strong></p>
@@ -689,11 +689,11 @@ Link : https://github.com/openssl/openssl/commit/604b86d8d360e36fc2fc0d1611d05bf
  }
 
 ```
-### Tags
-[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #19
 Link : https://github.com/openssl/openssl/commit/6e417f951c64f4643cdc62c370badf46d5fe485e<br>Description: Fix coverity issue: CID 1466485<br><p><strong>At crypto/store/store_lib.c</strong></p>
@@ -711,10 +711,10 @@ Link : https://github.com/openssl/openssl/commit/6e417f951c64f4643cdc62c370badf4
          OSSL_PARAM_BLD *bld;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #20
 Link : https://github.com/openssl/openssl/commit/78539b250b05d0721da775bf4eddc096bde5ecaa<br>Description: Duplicate the pctx to allow multiple calls<br><p><strong>At crypto/evp/m_sigver.c</strong></p>
@@ -786,10 +786,10 @@ Link : https://github.com/openssl/openssl/commit/78539b250b05d0721da775bf4eddc09
      if (pctx == NULL || pctx->pmeth == NULL) {
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #21
 Link : https://github.com/openssl/openssl/commit/85407b77543a2d4330dbb40f6b8520ea0894a716<br>Description: Fix double free in EVP_PKEY_CTX_dup()<br><p><strong>At crypto/evp/pmeth_lib.c</strong></p>
@@ -829,10 +829,10 @@ Link : https://github.com/openssl/openssl/commit/85407b77543a2d4330dbb40f6b8520e
              return rctx;
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #22
 Link : https://github.com/openssl/openssl/commit/9afc6c54314f94c0dcb4168d01554497bfaeae4f<br>Description: Fix the check for suitable groups and TLSv1.3<br><p><strong>At ssl/statem/extensions_clnt.c</strong></p>
@@ -860,10 +860,10 @@ Link : https://github.com/openssl/openssl/commit/9afc6c54314f94c0dcb4168d0155449
  }
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #23
 Link : https://github.com/openssl/openssl/commit/c6b09ea0fe23a572a781681b3c1f436e8b0932fe<br>Description: Fix change in behaviour of EVP_PKEY_CTRL_RSA_KEYGEN_BITS<br><p><strong>At crypto/rsa/rsa_local.h</strong></p>
@@ -920,11 +920,11 @@ Link : https://github.com/openssl/openssl/commit/c6b09ea0fe23a572a781681b3c1f436
          return 0;
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #24
 Link : https://github.com/openssl/openssl/commit/d29d7a7ff22e8e3be1c8bbdb8edd3ab9c72ed021<br>Description: Fix i2d_PKCS8PrivateKey_nid_bio() regression.<br><p><strong>At crypto/pem/pem_pk8.c</strong></p>
@@ -941,10 +941,10 @@ Link : https://github.com/openssl/openssl/commit/d29d7a7ff22e8e3be1c8bbdb8edd3ab
              ret = 0;
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #25
 Link : https://github.com/openssl/openssl/commit/da5f770ae31e0df17b1b8a143d13fee805d8deb3<br>Description: Fix PKCS12_create() so that a fetch error is not added to the error stack.<br><p><strong>At crypto/pkcs12/p12_sbag.c</strong></p>
@@ -962,10 +962,10 @@ Link : https://github.com/openssl/openssl/commit/da5f770ae31e0df17b1b8a143d13fee
          pbe_nid = -1;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #26
 Link : https://github.com/openssl/openssl/commit/dfccfde06562ac87fe5e5f9401ba86cad050d9a2<br>Description: Inherit hostflags verify params even without hosts<br><p><strong>At crypto/x509/x509_vpm.c</strong></p>
@@ -979,10 +979,10 @@ Link : https://github.com/openssl/openssl/commit/dfccfde06562ac87fe5e5f9401ba86c
          sk_OPENSSL_STRING_pop_free(dest->hosts, str_free);
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #27
 Link : https://github.com/openssl/openssl/commit/e0f69c3598b61c47fbfe9d4e7d44ed671c334ef5<br>Description: Fix state name abbreviation<br><p><strong>At ssl/ssl_stat.c</strong></p>
@@ -1019,10 +1019,10 @@ Link : https://github.com/openssl/openssl/commit/e0f69c3598b61c47fbfe9d4e7d44ed6
  }
 
 ```
-### Tags
-[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-format-string)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #28
 Link : https://github.com/openssl/openssl/commit/ee46dfbf2c117a9532f887b478c9c65d8f30d50c<br>Description: Fix copying of libctx and propq using new ASN1_OP_DUP_POST cb operation<br><p><strong>At crypto/asn1/a_dup.c</strong></p>
@@ -1110,8 +1110,8 @@ Link : https://github.com/openssl/openssl/commit/ee46dfbf2c117a9532f887b478c9c65
  # define IMPLEMENT_ASN1_TYPE(stname) IMPLEMENT_ASN1_TYPE_ex(stname, stname, 0)
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>

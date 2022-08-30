@@ -10,11 +10,11 @@ Link : https://github.com/jbeder/yaml-cpp/commit/4edff1fa5dbfca16fc72d89870841be
    if (m_scanner.empty()) {
 
 ```
-### Tags
-[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
 Link : https://github.com/jbeder/yaml-cpp/commit/72fe73a1043bef4a4f9e7032132f2aa50865d97e<br>Description: Generate right long keys<br><p><strong>At src/emitter.cpp</strong></p>
@@ -31,10 +31,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/72fe73a1043bef4a4f9e7032132f2aa
    }
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #3
 Link : https://github.com/jbeder/yaml-cpp/commit/5a9ab177bad9665ac5eb8f5b12435052123b5b6f<br>Description: Tag_null<br><p><strong>At src/singledocparser.cpp</strong></p>
@@ -60,10 +60,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/5a9ab177bad9665ac5eb8f5b1243505
      case Token::PLAIN_SCALAR:
 
 ```
-### Tags
-[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-format-string)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #4
 Link : https://github.com/jbeder/yaml-cpp/commit/33315286abb27c04a5fc5322b828153f6aaf70eb<br>Description: Add the support to parsing a null value as std::string.<br><p><strong>At include/yaml-cpp/node/impl.h</strong></p>
@@ -87,10 +87,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/33315286abb27c04a5fc5322b828153
      return node.Scalar();
 
 ```
-### Tags
-[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-format-string)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #5
 Link : https://github.com/jbeder/yaml-cpp/commit/51ce663085f8d9d6d2bda0c2f1fad94874df5c3c<br>Description: Handle a key with length over 1024 as a long key.<br><p><strong>At src/emitter.cpp</strong></p>
@@ -105,10 +105,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/51ce663085f8d9d6d2bda0c2f1fad94
    PrepareNode(EmitterNodeType::Scalar);
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #6
 Link : https://github.com/jbeder/yaml-cpp/commit/c3df6d87d42ed0f4b047405a558b9850ff7b888e<br>Description: Properly allow a trailing tab character on a block scalar<br><p><strong>At src/scanscalar.cpp</strong></p>
@@ -124,10 +124,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/c3df6d87d42ed0f4b047405a558b985
          pos = lastEscapedChar;
 
 ```
-### Tags
-[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-format-string)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #7
 Link : https://github.com/jbeder/yaml-cpp/commit/1c9abc8fa4702c06d53b866dd2e7ca3b9c865f7e<br>Description: Handle the empty content of flow sep/map correctly during emitting.<br><p><strong>At src/emitter.cpp</strong></p>
@@ -148,11 +148,11 @@ Link : https://github.com/jbeder/yaml-cpp/commit/1c9abc8fa4702c06d53b866dd2e7ca3
    }
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-format-string)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Invalid-format-string`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-format-string)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #8
 Link : https://github.com/jbeder/yaml-cpp/commit/9ee3928754693565fa561e2b6fda4058948d1d56<br>Description: Prevent trailing spaces when emitting literal strings.<br><p><strong>At src/emitterutils.cpp</strong></p>
@@ -176,10 +176,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/9ee3928754693565fa561e2b6fda405
    }
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #9
 Link : https://github.com/jbeder/yaml-cpp/commit/a6db7e32ac506d536596d31bdb2b365de1cf35a2<br>Description: Fix single cr not recognized.<br><p><strong>At src/exp.h</strong></p>
@@ -196,10 +196,10 @@ Link : https://github.com/jbeder/yaml-cpp/commit/a6db7e32ac506d536596d31bdb2b365
  inline const RegEx& BlankOrBreak() {
 
 ```
-### Tags
-[`Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Etc)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #10
 Link : https://github.com/jbeder/yaml-cpp/commit/c9460110e072df84b7dee3eb651f2ec5df75fb18<br>Description: Fix reading empty token stack with a node with properties but no scalar.<br><p><strong>At src/singledocparser.cpp</strong></p>
@@ -216,8 +216,8 @@ Link : https://github.com/jbeder/yaml-cpp/commit/c9460110e072df84b7dee3eb651f2ec
    const Token& token = m_scanner.peek();
 
 ```
-### Tags
-[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>

@@ -12,11 +12,11 @@ Link : https://github.com/ntop/nDPI/commit/23594f036536468072198a57c59b6e9d63caf
  #ifdef DEBUG_TLS
 
 ```
-### Tags
-[`Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Memory-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
 Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0ab3<br>Description: avoid producing alerts for known protocol on unknown port when using TLS<br><p><strong>At src/lib/ndpi_main.c</strong></p>
@@ -31,10 +31,10 @@ Link : https://github.com/ntop/nDPI/commit/b6eef17e54999586b6aef8f545c87de4d3ec0
        u_int8_t found = 0, i;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #3
 Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bbbb5<br>Description: RSH vs Syslog may still happen for midstream traffic<br><p><strong>At src/lib/protocols/syslog.c</strong></p>
@@ -52,10 +52,10 @@ Link : https://github.com/ntop/nDPI/commit/0b3f8ed849cdf9971224c49a3958f0904a2bb
              }
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #4
 Link : https://github.com/ntop/nDPI/commit/704920414ac12467d048bddf44e7ecf76936e90c<br>Description: Improved Xiaomi HTTP detection.<br><p><strong>At src/lib/protocols/http.c</strong></p>
@@ -73,8 +73,8 @@ Link : https://github.com/ntop/nDPI/commit/704920414ac12467d048bddf44e7ecf76936e
  }
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>

@@ -13,11 +13,11 @@ Link : https://github.com/mity/md4c/commit/e6e2ea4c5a5b972779d9222c4f66b5a693444
          goto done;
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
 Link : https://github.com/mity/md4c/commit/4ef024fbb7e739a5861619726b45c7f6d157b25e<br>Description: Out-of-bounds Read<br>CVE Info: <strong>[CVE-2018-11546](https://nvd.nist.gov/vuln/detail/CVE-2018-11546)</strong><br><p><strong>At md4c/md4c.c</strong></p>
@@ -34,11 +34,11 @@ Link : https://github.com/mity/md4c/commit/4ef024fbb7e739a5861619726b45c7f6d157b
                  }
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #3
 Link : https://github.com/mity/md4c/commit/bf022cb6569457598fb37b266a4129d1aa01211b<br>Description: Out-of-bounds Write<br>CVE Info: <strong>[CVE-2018-11536](https://nvd.nist.gov/vuln/detail/CVE-2018-11536)</strong><br><p><strong>At md4c/md4c.c</strong></p>
@@ -54,11 +54,11 @@ Link : https://github.com/mity/md4c/commit/bf022cb6569457598fb37b266a4129d1aa012
      MD_ASSERT(mark->end - mark->beg > n);
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
-[`CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/CVE)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #4
 Link : https://github.com/mity/md4c/commit/da5821ae0ddb0e0cb853455dd018a7592a35151b<br>Description: Fix the loop end condition (md_link_label_cmp)<br><p><strong>At src/md4c.c</strong></p>
@@ -94,11 +94,11 @@ Link : https://github.com/mity/md4c/commit/da5821ae0ddb0e0cb853455dd018a7592a351
          cmp = b_fi.codepoints[b_fi_off] - a_fi.codepoints[a_fi_off];
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Multi-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #5
 Link : https://github.com/mity/md4c/commit/002f76c9750cc13315d4b23e3228cb09e548320a<br>Description: Skip [...] used as a reference link/image label (md_resolve_links)<br><p><strong>At src/md4c.c</strong></p>
@@ -113,10 +113,10 @@ Link : https://github.com/mity/md4c/commit/002f76c9750cc13315d4b23e3228cb09e5483
              if(closer->end < ctx->size  &&  CH(closer->end) == _T('(')) {
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #6
 Link : https://github.com/mity/md4c/commit/c595c2ed0076616856634332c35a7a3c851b287c<br>Description: Fix off by 1 error (md_process_verbatim_block_contents)<br><p><strong>At src/md4c.c</strong></p>
@@ -132,10 +132,10 @@ Link : https://github.com/mity/md4c/commit/c595c2ed0076616856634332c35a7a3c851b2
          }
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #7
 Link : https://github.com/mity/md4c/commit/5d7c35973e5d06b46ca21b5b6e292c56dba7ca23<br>Description: Detect correctly opener chain when resolving the range (md_analyze_emph)<br><p><strong>At md4c/md4c.c</strong></p>
@@ -151,10 +151,10 @@ Link : https://github.com/mity/md4c/commit/5d7c35973e5d06b46ca21b5b6e292c56dba7c
                  opener_index = md_split_emph_mark(ctx, opener_index, closer_size);
 
 ```
-### Tags
-[`Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Logical-error)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #8
 Link : https://github.com/mity/md4c/commit/0354e1ab5a453e9913dcd5f87c2cfe9a2510dfda<br>Description: Ordered list mark requires at least one digit (md_is_container_mark)<br><p><strong>At md4c/md4c.c</strong></p>
@@ -171,10 +171,10 @@ Link : https://github.com/mity/md4c/commit/0354e1ab5a453e9913dcd5f87c2cfe9a2510d
      {
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #9
 Link : https://github.com/mity/md4c/commit/ce8b5d9440f3c4087fab63fe80b5f5a316bdbb0c<br>Description: Blockquote with blank line can interrupt a paragraph (md_analyze_line)<br><p><strong>At md4c/md4c.c</strong></p>
@@ -191,10 +191,10 @@ Link : https://github.com/mity/md4c/commit/ce8b5d9440f3c4087fab63fe80b5f5a316bdb
              } else if(pivot_line->type == MD_LINE_TEXT  &&  n_parents == ctx->n_containers  &&
 
 ```
-### Tags
-[`Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Invalid-condition)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Modified)
+<strong>Tags</strong><br>
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #10
 Link : https://github.com/mity/md4c/commit/952791318f60437ac4724b43021113e049b171f7<br>Description: Reset ctx->current_block properly when undoing complete block from ctx->block_bytesp[]<br><p><strong>At md4c/md4c.c</strong></p>
@@ -210,8 +210,8 @@ Link : https://github.com/mity/md4c/commit/952791318f60437ac4724b43021113e049b17
              memmove(lines, lines + n, (n_lines - n) * sizeof(MD_LINE));
 
 ```
-### Tags
-[`Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Omission)
-[`Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Single-line)
-[`Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/Added)
+<strong>Tags</strong><br>
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
