@@ -101,7 +101,7 @@
 [cpp_peglib#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#6)<br>
 [libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libtiff_sanitizer#1)<br>
 # #single-line
-<strong>Total Defects with `#single-line`: 67</strong><br>
+<strong>Total Defects with `#single-line`: 66</strong><br>
 [coreutils#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#1)<br>
 [coreutils#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#2)<br>
 [cpp_peglib#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#1)<br>
@@ -127,7 +127,6 @@
 [jerryscript#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#3)<br>
 [jerryscript#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#6)<br>
 [jerryscript#9](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#9)<br>
-[jerryscript#10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#10)<br>
 [libchewing#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#5)<br>
 [libchewing#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#6)<br>
 [libchewing#7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#7)<br>
@@ -500,7 +499,7 @@
 [ndpi#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/ndpi#1)<br>
 [yaml_cpp#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/yaml_cpp#1)<br>
 # #multi-line
-<strong>Total Defects with `#multi-line`: 142</strong><br>
+<strong>Total Defects with `#multi-line`: 143</strong><br>
 [cpp_peglib#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#2)<br>
 [cpp_peglib#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#5)<br>
 [cpp_peglib#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#6)<br>
@@ -548,6 +547,7 @@
 [jerryscript#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#5)<br>
 [jerryscript#7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#7)<br>
 [jerryscript#8](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#8)<br>
+[jerryscript#10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#10)<br>
 [jerryscript#11](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#11)<br>
 [libchewing#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#1)<br>
 [libchewing#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#2)<br>
