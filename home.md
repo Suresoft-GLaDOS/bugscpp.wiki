@@ -44,7 +44,6 @@
 |cppcheck|29|1|0|2|1|[cppcheck-29](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cppcheck#29)|
 |cppcheck|30|1|1|1|1|[cppcheck-30](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cppcheck#30)|
 |dlt_daemon|1|1|1|1|1|[dlt_daemon-1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/dlt_daemon#1)|
-|example|1|1|1|1|1|[example-1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/example#1)|
 |exiv2|1|1|2|1|1|[exiv2-1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/exiv2#1)|
 |exiv2|2|1|4|6|1|[exiv2-2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/exiv2#2)|
 |exiv2|3|1|2|4|1|[exiv2-3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/exiv2#3)|
