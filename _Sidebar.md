@@ -21,6 +21,6 @@
     <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#division-by-zero">Division_by_Zero</a></li>
     <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#etc">Extra</a></li>
   </ul>
-<h3><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#cve">CVE</a></h3>
+<h3><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE">CVE</a></h3>
 <h3><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#address-sanitizer">Address_Sanitizer</a></h3>
 
