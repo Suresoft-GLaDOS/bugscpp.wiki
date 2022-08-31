@@ -14,8 +14,13 @@
   <ul>
     <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#invalid-condition">Invalid_Condition</a></li>
     <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#memory-error">Memory_Error</a></li>
-    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#memory-error">Memory_Error</a></li>
-    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#memory-error">Memory_Error</a></li>
+    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#logical-error">Logical_Error</a></li>
+    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#omission">Omission</a></li>
+    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#invalid-format-string">Invalid_Format_String</a></li>
+    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#infinite-loop-error">Infinite_Loop</a></li>
+    <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#division-by-zero">Division_by_Zero</a></li>
     <li><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#etc">Extra</a></li>
   </ul>
+<h3><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#cve">CVE</a></h3>
+<h3><a href="https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#address-sanitizer">Address_Sanitizer</a></h3>
 
