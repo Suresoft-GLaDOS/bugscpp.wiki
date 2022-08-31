@@ -193,7 +193,7 @@ Link : https://github.com/openssl/openssl/commit/1c49be8673713d2ceb03a63be03531d
 Link : https://github.com/openssl/openssl/commit/254957f768a61c91c14d89566224173d0831c2ce<br>Description: Allow small RSA exponents in the default provider<br><p><strong>At crypto/rsa/rsa_sp800_56b_check.c</strong></p>
 
 ```patch
-@@ -222,17 +222,28 @@ int ossl_rsa_check_private_exponent(const RSA *rsa, int nbits, BN_CTX *ctx)
+@@ -222,17 +222,25 @@ int ossl_rsa_check_private_exponent(const RSA *rsa, int nbits, BN_CTX *ctx)
   * Check exponent is odd.
   * For FIPS also check the bit length is in the range [17..256]
   */
@@ -202,12 +202,10 @@ Link : https://github.com/openssl/openssl/commit/254957f768a61c91c14d89566224173
 -{
 -    BIGNUM *num = BN_dup(bn);
 -    int ret = (num != NULL && BN_sub_word(num, 3) && BN_is_zero(num));
--
 -    BN_free(num);
 -    return ret;
 -}
 -#endif /* FIPS_MODULE */
--
  int ossl_rsa_check_public_exponent(const BIGNUM *e)
  {
 +#ifdef FIPS_MODULE
@@ -216,7 +214,6 @@ Link : https://github.com/openssl/openssl/commit/254957f768a61c91c14d89566224173
 -    if (bn_is_three(e))
 -        return 1;
 -#endif /* FIPS_MODULE */
--
      bitlen = BN_num_bits(e);
      return (BN_is_odd(e) && bitlen > 16 && bitlen < 257);
 +#else
@@ -326,13 +323,12 @@ Link : https://github.com/openssl/openssl/commit/3a37ddde911fe735c73121a8a561451
  #endif
          gctx->gindex = -1;
          gctx->pcounter = -1;
-@@ -527,10 +527,6 @@ static void *dsa_gen(void *genctx, OSSL_CALLBACK *osslcb, void *cbarg)
+@@ -527,10 +527,7 @@ static void *dsa_gen(void *genctx, OSSL_CALLBACK *osslcb, void *cbarg)
      if (dsa == NULL)
          return NULL;
 +    if (gctx->gen_type == DSA_PARAMGEN_TYPE_FIPS_DEFAULT)
 +        gctx->gen_type = (gctx->pbits >= 2048 ? DSA_PARAMGEN_TYPE_FIPS_186_4 :
 +                                                DSA_PARAMGEN_TYPE_FIPS_186_2);
-+
      gctx->cb = osslcb;
      gctx->cbarg = cbarg;
      gencb = BN_GENCB_new();
@@ -361,19 +357,17 @@ Link : https://github.com/openssl/openssl/commit/3bed88a3970605a2ff817065f93b08e
 <p><strong>At crypto/x509/x509_vfy.c</strong></p>
 
 ```patch
-@@ -303,16 +303,6 @@ int X509_verify_cert(X509_STORE_CTX *ctx)
+@@ -303,16 +303,8 @@ int X509_verify_cert(X509_STORE_CTX *ctx)
      return ret;
  }
 +static int sk_X509_contains(STACK_OF(X509) *sk, X509 *cert)
 +{
 +    int i, n = sk_X509_num(sk);
-+
 +    for (i = 0; i < n; i++)
 +        if (X509_cmp(sk_X509_value(sk, i), cert) == 0)
 +            return 1;
 +    return 0;
 +}
-+
  /*
   * Find in given STACK_OF(X509) sk a non-expired issuer cert (if any) of given cert x.
   * The issuer must not be the same as x and must not yet be in ctx->chain, where the
@@ -388,7 +382,7 @@ Link : https://github.com/openssl/openssl/commit/3bed88a3970605a2ff817065f93b08e
              rv = issuer;
              if (x509_check_cert_time(ctx, rv, -1))
                  break;
-@@ -341,9 +329,21 @@ static X509 *find_issuer(X509_STORE_CTX *ctx, STACK_OF(X509) *sk, X509 *x)
+@@ -341,9 +329,20 @@ static X509 *find_issuer(X509_STORE_CTX *ctx, STACK_OF(X509) *sk, X509 *x)
  }
  /* Check that the given certificate 'x' is issued by the certificate 'issuer' */
 +static int check_issued(ossl_unused X509_STORE_CTX *ctx, X509 *x, X509 *issuer)
@@ -400,7 +394,6 @@ Link : https://github.com/openssl/openssl/commit/3bed88a3970605a2ff817065f93b08e
 -    if ((x->ex_flags & EXFLAG_SI) == 0 || sk_X509_num(ctx->chain) != 1) {
 -        int i;
 -        X509 *ch;
--
 -        for (i = 0; i < sk_X509_num(ctx->chain); i++) {
 -            ch = sk_X509_value(ctx->chain, i);
 -            if (ch == issuer || X509_cmp(ch, issuer) == 0)
@@ -515,40 +508,9 @@ Link : https://github.com/openssl/openssl/commit/4bb73d5409c056a878f526280f86cc3
          if (group != NULL && EC_GROUP_get_curve_name(group) == NID_sm2)
 
 ```
-<p><strong>At test/testutil/main.c</strong></p>
-
-```patch
-@@ -7,13 +7,29 @@
-  * https://www.openssl.org/source/license.html
-  */
--#include <signal.h>
- #include "../testutil.h"
- #include "output.h"
- #include "tu_local.h"
--static struct sigaction dpp_gcov_sigaction;
--static struct sigaction dpp_orig_sigaction;
--void dpp_sighandler(int signum) {
--#ifdef DPP_ENABLE_GCOV
--  __gcov_flush();
--#endif
--  sigaction(SIGSEGV, &dpp_orig_sigaction, NULL);
--  raise(SIGSEGV);
--}
- int main(int argc, char *argv[])
- {
--   {
--      dpp_gcov_sigaction.sa_handler = dpp_sighandler;
--      sigemptyset(&dpp_gcov_sigaction.sa_mask);
--      dpp_gcov_sigaction.sa_flags = 0;
--      sigaction(SIGSEGV, &dpp_gcov_sigaction, &dpp_orig_sigaction);
--   }
-     int ret = EXIT_FAILURE;
-     test_open_streams();
-
-```
 <strong>Tags</strong><br>
 [`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
 [`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #15
@@ -748,13 +710,12 @@ Link : https://github.com/openssl/openssl/commit/78539b250b05d0721da775bf4eddc09
 -                                                     sigret, siglen, SIZE_MAX);
   legacy:
      if (pctx == NULL || pctx->pmeth == NULL) {
-@@ -440,7 +429,8 @@ int EVP_DigestSignFinal(EVP_MD_CTX *ctx, unsigned char *sigret,
+@@ -440,7 +429,7 @@ int EVP_DigestSignFinal(EVP_MD_CTX *ctx, unsigned char *sigret,
          if (ctx->flags & EVP_MD_CTX_FLAG_FINALISE)
              r = pctx->pmeth->signctx(pctx, sigret, siglen, ctx);
          else {
 +            dctx = EVP_PKEY_CTX_dup(pctx);
 -            EVP_PKEY_CTX *dctx = EVP_PKEY_CTX_dup(pctx);
--
              if (dctx == NULL)
                  return 0;
              r = dctx->pmeth->signctx(dctx, sigret, siglen, ctx);
@@ -847,7 +808,7 @@ Link : https://github.com/openssl/openssl/commit/9afc6c54314f94c0dcb4168d0155449
              SSLfatal_data(s, SSL_AD_INTERNAL_ERROR, SSL_R_NO_SUITABLE_GROUPS,
                            "No groups enabled for max supported SSL/TLS version");
          else
-@@ -242,12 +242,6 @@ EXT_RETURN tls_construct_ctos_supported_groups(SSL *s, WPACKET *pkt,
+@@ -242,12 +242,7 @@ EXT_RETURN tls_construct_ctos_supported_groups(SSL *s, WPACKET *pkt,
          return EXT_RETURN_FAIL;
      }
 +    if (tls13added == 0 && max_version == TLS1_3_VERSION) {
@@ -855,7 +816,6 @@ Link : https://github.com/openssl/openssl/commit/9afc6c54314f94c0dcb4168d0155449
 +                      "No groups enabled for max supported SSL/TLS version");
 +        return EXT_RETURN_FAIL;
 +    }
-+
      return EXT_RETURN_SENT;
  }
 
@@ -880,11 +840,10 @@ Link : https://github.com/openssl/openssl/commit/c6b09ea0fe23a572a781681b3c1f436
 <p><strong>At include/crypto/rsa.h</strong></p>
 
 ```patch
-@@ -16,8 +16,6 @@
+@@ -16,8 +16,7 @@
  # include <openssl/x509.h>
  # include "crypto/types.h"
 +#define RSA_MIN_MODULUS_BITS    512
-+
  typedef struct rsa_pss_params_30_st {
      int hash_algorithm_nid;
      struct {
@@ -1034,7 +993,7 @@ Link : https://github.com/openssl/openssl/commit/ee46dfbf2c117a9532f887b478c9c65
 +#include <openssl/asn1t.h>
 -#include <openssl/asn1.h>
  #ifndef NO_OLD_ASN1
-@@ -48,26 +48,14 @@ void *ASN1_dup(i2d_of_void *i2d, d2i_of_void *d2i, const void *x)
+@@ -48,26 +48,17 @@ void *ASN1_dup(i2d_of_void *i2d, d2i_of_void *d2i, const void *x)
  void *ASN1_item_dup(const ASN1_ITEM *it, const void *x)
  {
 +    ASN1_aux_cb *asn1_cb = NULL;
@@ -1048,28 +1007,22 @@ Link : https://github.com/openssl/openssl/commit/ee46dfbf2c117a9532f887b478c9c65
 +    if (it->itype == ASN1_ITYPE_SEQUENCE || it->itype == ASN1_ITYPE_CHOICE
 +        || it->itype == ASN1_ITYPE_NDEF_SEQUENCE) {
 +        const ASN1_AUX *aux = it->funcs;
-+
 +        asn1_cb = aux != NULL ? aux->asn1_cb : NULL;
 +    }
-+
 +    if (asn1_cb != NULL
 +        && !asn1_cb(ASN1_OP_DUP_PRE, (ASN1_VALUE **)&x, it, NULL))
 +        goto auxerr;
-+
      i = ASN1_item_i2d(x, &b, it);
      if (b == NULL) {
          ERR_raise(ERR_LIB_ASN1, ERR_R_MALLOC_FAILURE);
-@@ -76,14 +64,5 @@ void *ASN1_item_dup(const ASN1_ITEM *it, const void *x)
+@@ -76,14 +64,8 @@ void *ASN1_item_dup(const ASN1_ITEM *it, const void *x)
      p = b;
      ret = ASN1_item_d2i(NULL, &p, i, it);
      OPENSSL_free(b);
-+
 +    if (asn1_cb != NULL
 +        && !asn1_cb(ASN1_OP_DUP_POST, &ret, it, (void *)x))
 +        goto auxerr;
-+
      return ret;
-+
 + auxerr:
 +    ERR_raise_data(ERR_LIB_ASN1, ASN1_R_AUX_ERROR, "Type=%s", it->sname);
 +    return NULL;
@@ -1079,18 +1032,16 @@ Link : https://github.com/openssl/openssl/commit/ee46dfbf2c117a9532f887b478c9c65
 <p><strong>At crypto/x509/x_x509.c</strong></p>
 
 ```patch
-@@ -97,17 +97,6 @@ static int x509_cb(int operation, ASN1_VALUE **pval, const ASN1_ITEM *it,
+@@ -97,17 +97,8 @@ static int x509_cb(int operation, ASN1_VALUE **pval, const ASN1_ITEM *it,
          ASN1_OCTET_STRING_free(ret->distinguishing_id);
          break;
 +    case ASN1_OP_DUP_POST:
 +        {
 +            X509 *old = exarg;
-+
 +            ret->libctx = old->libctx;
 +            ret->propq = old->propq;
 +        }
 +        break;
-+
 +    default:
 +        break;
      }

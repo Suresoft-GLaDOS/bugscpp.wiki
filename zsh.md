@@ -28,10 +28,9 @@ Link : https://github.com/zsh-users/zsh/commit/2a7945a900c8a1b1866ad31ee5e95db5b
      keymapnamtab->filltable   = NULL;
      keymapnamtab->cmpnodes    = strcmp;
      keymapnamtab->addnode     = addhashnode;
-@@ -178,26 +178,6 @@ makekeymapnamnode(Keymap keymap)
-     return kmn;
+@@ -179,25 +179,6 @@ makekeymapnamnode(Keymap keymap)
  }
-+/**/
+ /**/
 +static void
 +emptykeymapnamtab(HashTable ht)
 +{

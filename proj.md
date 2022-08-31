@@ -73,11 +73,10 @@ Link : https://github.com/OSGeo/PROJ/commit/004e26293e258a9144e6e1d33049eb1753b8
 +    props.set("IMPLICIT_CS", true);
      return GeographicCRS::create(props, datum, cs);
  }
-@@ -7390,8 +7389,6 @@ CRSNNPtr PROJStringParser::Private::buildProjectedCRS(
+@@ -7390,8 +7389,7 @@ CRSNNPtr PROJStringParser::Private::buildProjectedCRS(
          props.set("EXTENSION_PROJ4", projString_);
      }
 +    props.set("IMPLICIT_CS", true);
-+
      CRSNNPtr crs = ProjectedCRS::create(props, geogCRS, NN_NO_CHECK(conv), cs);
      if (!hasParamValue(step, "geoidgrids") &&
 
@@ -284,13 +283,12 @@ Link : https://github.com/OSGeo/PROJ/commit/20b1fac56fc23950790b2f46761b8308d455
 Link : https://github.com/OSGeo/PROJ/commit/44fc7dda9fc411f7c2f052c2271d563bc52f2518<br>Description: Detect invalid semi-major axis value<br><p><strong>At src/ell_set.cpp</strong></p>
 
 ```patch
-@@ -399,10 +399,6 @@ static int ellps_spherification (PJ *P) {
+@@ -399,10 +399,7 @@ static int ellps_spherification (PJ *P) {
          break;
      }
 +    if (P->a <= 0.) {
 +        return proj_errno_set(P, PJD_ERR_MAJOR_AXIS_NOT_GIVEN);
 +    }
-+
      /* Clean up the ellipsoidal parameters to reflect the sphere */
      P->es = P->e = P->f = 0;
      P->rf = HUGE_VAL;
@@ -334,7 +332,7 @@ Link : https://github.com/OSGeo/PROJ/commit/56bacd3dc9ecb650bbe509758f785e5c319a
 Link : https://github.com/OSGeo/PROJ/commit/93d8fccd51a704c4accd535743a963ad0ca5a274<br>Description: Accept leading white space<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
-@@ -6132,12 +6132,6 @@ static BaseObjectNNPtr createFromUserInput(const std::string &text,
+@@ -6132,12 +6132,7 @@ static BaseObjectNNPtr createFromUserInput(const std::string &text,
                                             const DatabaseContextPtr &dbContext,
                                             bool usePROJ4InitRules,
                                             PJ_CONTEXT *ctx) {
@@ -343,7 +341,6 @@ Link : https://github.com/OSGeo/PROJ/commit/93d8fccd51a704c4accd535743a963ad0ca5
 +        return createFromUserInput(text.substr(idxFirstCharNotSpace), dbContext,
 +                                   usePROJ4InitRules, ctx);
 +    }
-+
      if (!text.empty() && text[0] == '{') {
          json j;
          try {
@@ -537,13 +534,12 @@ Link : https://github.com/OSGeo/PROJ/commit/adeca911c16bc783963ee98d075a75b70d46
 Link : https://github.com/OSGeo/PROJ/commit/b30ed5cba50688cea9ac2af90855177f84efea5a<br>Description: Avoid floating point division by zero.<br><p><strong>At src/projections/labrd.cpp</strong></p>
 
 ```patch
-@@ -108,10 +108,6 @@ PJ *PROJECTION(labrd) {
+@@ -108,10 +108,7 @@ PJ *PROJECTION(labrd) {
          return pj_default_destructor (P, ENOMEM);
      P->opaque = Q;
 +    if (P->phi0 == 0.) {
 +        return pj_default_destructor(P, PJD_ERR_LAT_0_IS_ZERO);
 +    }
-+
      Az = pj_param(P->ctx, P->params, "razi").f;
      sinp = sin(P->phi0);
      t = 1. - P->es * sinp * sinp;
@@ -608,7 +604,7 @@ Link : https://github.com/OSGeo/PROJ/commit/dedd2916926f1e7b0e9e774918faf6d1a7bc
 Link : https://github.com/OSGeo/PROJ/commit/f4827e0a3b5c5b07ccf82fc6cd3334079e75e02c<br>Description: Make sure that importing a Projected 3D CRS from WKT<br><p><strong>At src/iso19111/io.cpp</strong></p>
 
 ```patch
-@@ -3839,12 +3839,6 @@ WKTParser::Private::buildProjectedCRS(const WKTNodeNNPtr &node) {
+@@ -3839,12 +3839,7 @@ WKTParser::Private::buildProjectedCRS(const WKTNodeNNPtr &node) {
          ThrowNotExpectedCSType("Cartesian");
      }
 +    if (cartesianCS->axisList().size() == 3 &&
@@ -616,7 +612,6 @@ Link : https://github.com/OSGeo/PROJ/commit/f4827e0a3b5c5b07ccf82fc6cd3334079e75
 +        baseGeodCRS = NN_NO_CHECK(util::nn_dynamic_pointer_cast<GeodeticCRS>(
 +            baseGeodCRS->promoteTo3D(std::string(), dbContext_)));
 +    }
-+
      addExtensionProj4ToProp(nodeP, props);
      return ProjectedCRS::create(props, baseGeodCRS, conversion,
 

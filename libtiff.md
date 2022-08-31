@@ -18,6 +18,7 @@ Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b315652
 [`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
 [`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
 [`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
 Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d24381c<br>Description: Fix failure to update libtiff version in AC_INIT.<br><p><strong>At tools/gif2tiff.c</strong></p>
@@ -59,13 +60,13 @@ Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a
 [`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
 [`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
 [`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #4
-Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b348ff122<br>Description: Avoid integer division by zero in
-JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
+Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b348ff122<br>Description: Avoid integer division by zero in JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 
 ```patch
-@@ -1626,13 +1626,6 @@ JPEGSetupEncode(TIFF* tif)
+@@ -1626,13 +1626,7 @@ JPEGSetupEncode(TIFF* tif)
  	case PHOTOMETRIC_YCBCR:
  		sp->h_sampling = td->td_ycbcrsubsampling[0];
  		sp->v_sampling = td->td_ycbcrsubsampling[1];
@@ -75,7 +76,6 @@ JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 +                            "Invalig horizontal/vertical sampling value");
 +                    return (0);
 +                }
-+
  		/*
  		 * A ReferenceBlackWhite field *must* be present since the
  		 * default value is inappropriate for YCbCr.  Fill in the
@@ -91,21 +91,14 @@ JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
 Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a9183f58e7<br>Description: Heap-buffer-overflow in cpStrips<br>CVE Info: <strong>[CVE-2016-9273](https://nvd.nist.gov/vuln/detail/CVE-2016-9273)</strong><br><p><strong>At libtiff/tif_strip.c</strong></p>
 
 ```patch
-@@ -63,15 +63,6 @@ TIFFNumberOfStrips(TIFF* tif)
- 	TIFFDirectory *td = &tif->tif_dir;
- 	uint32 nstrips;
-+    /* If the value was already computed and store in td_nstrips, then return it,
-+       since ChopUpSingleUncompressedStrip might have altered and resized the
-+       since the td_stripbytecount and td_stripoffset arrays to the new value
-+       after the initial affectation of td_nstrips = TIFFNumberOfStrips() in
-+       tif_dirread.c ~line 3612.
-+       See http://bugzilla.maptools.org/show_bug.cgi?id=2587 */
+@@ -69,8 +69,6 @@ TIFFNumberOfStrips(TIFF* tif)
+        after the initial affectation of td_nstrips = TIFFNumberOfStrips() in
+        tif_dirread.c ~line 3612.
+        See http://bugzilla.maptools.org/show_bug.cgi?id=2587 */
 +    if( td->td_nstrips )
 +        return td->td_nstrips;
-+
  	nstrips = (td->td_rowsperstrip == (uint32) -1 ? 1 :
  	     TIFFhowmany_32(td->td_imagelength, td->td_rowsperstrip));
- 	if (td->td_planarconfig == PLANARCONFIG_SEPARATE)
 
 ```
 <strong>Tags</strong><br>
@@ -113,4 +106,5 @@ Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a918
 [`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
 [`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
 [`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>

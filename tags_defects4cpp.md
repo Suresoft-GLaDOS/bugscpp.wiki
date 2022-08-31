@@ -101,7 +101,7 @@
 [cpp_peglib#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#6)<br>
 [libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libtiff_sanitizer#1)<br>
 # #single-line
-<strong>Total Defects with `#single-line`: 66</strong><br>
+<strong>Total Defects with `#single-line`: 68</strong><br>
 [coreutils#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#1)<br>
 [coreutils#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#2)<br>
 [cpp_peglib#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#1)<br>
@@ -127,6 +127,7 @@
 [jerryscript#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#3)<br>
 [jerryscript#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#6)<br>
 [jerryscript#9](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#9)<br>
+[jerryscript#10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#10)<br>
 [libchewing#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#5)<br>
 [libchewing#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#6)<br>
 [libchewing#7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#7)<br>
@@ -150,6 +151,7 @@
 [ndpi#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/ndpi#1)<br>
 [ndpi#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/ndpi#2)<br>
 [openssl#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#3)<br>
+[openssl#14](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#14)<br>
 [openssl#16](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#16)<br>
 [openssl#20](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#20)<br>
 [openssl#21](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#21)<br>
@@ -459,7 +461,7 @@
 [yaml_cpp#10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/yaml_cpp#10)<br>
 [yara#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/yara#3)<br>
 # #cve
-<strong>Total Defects with `#cve`: 38</strong><br>
+<strong>Total Defects with `#cve`: 41</strong><br>
 [cpp_peglib#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#1)<br>
 [dlt_daemon#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/dlt_daemon#1)<br>
 [exiv2#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/exiv2#1)<br>
@@ -486,6 +488,9 @@
 [jerryscript#9](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#9)<br>
 [jerryscript#10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#10)<br>
 [jerryscript#11](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#11)<br>
+[libtiff#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libtiff#1)<br>
+[libtiff#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libtiff#3)<br>
+[libtiff#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libtiff#5)<br>
 [libxml2#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#1)<br>
 [libxml2#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#2)<br>
 [libxml2#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#3)<br>
@@ -499,7 +504,7 @@
 [ndpi#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/ndpi#1)<br>
 [yaml_cpp#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/yaml_cpp#1)<br>
 # #multi-line
-<strong>Total Defects with `#multi-line`: 143</strong><br>
+<strong>Total Defects with `#multi-line`: 141</strong><br>
 [cpp_peglib#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#2)<br>
 [cpp_peglib#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#5)<br>
 [cpp_peglib#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#6)<br>
@@ -547,7 +552,6 @@
 [jerryscript#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#5)<br>
 [jerryscript#7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#7)<br>
 [jerryscript#8](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#8)<br>
-[jerryscript#10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#10)<br>
 [jerryscript#11](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#11)<br>
 [libchewing#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#1)<br>
 [libchewing#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libchewing#2)<br>
@@ -584,7 +588,6 @@
 [openssl#11](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#11)<br>
 [openssl#12](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#12)<br>
 [openssl#13](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#13)<br>
-[openssl#14](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#14)<br>
 [openssl#15](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#15)<br>
 [openssl#17](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#17)<br>
 [openssl#18](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#18)<br>

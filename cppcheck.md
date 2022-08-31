@@ -91,10 +91,10 @@ Link : https://github.com/danmar/cppcheck/commit/02287d9d34fac41315124c9e02ba083
 <p><strong>At lib/valueflow.cpp</strong></p>
 
 ```patch
-@@ -790,38 +790,6 @@ static void setTokenValue(Token* tok, const ValueFlow::Value &value, const Setti
+@@ -790,38 +790,10 @@ static void setTokenValue(Token* tok, const ValueFlow::Value &value, const Setti
          }
      }
-+    // increment
+     // increment
 +    else if (parent->str() == "++") {
 +        for (const ValueFlow::Value &val : tok->values()) {
 +            if (!val.isIntValue() && !val.isFloatValue())
@@ -109,8 +109,7 @@ Link : https://github.com/danmar/cppcheck/commit/02287d9d34fac41315124c9e02ba083
 +            setTokenValue(parent, v, settings);
 +        }
 +    }
-+
-+    // decrement
+     // decrement
 +    else if (parent->str() == "--") {
 +        for (const ValueFlow::Value &val : tok->values()) {
 +            if (!val.isIntValue() && !val.isFloatValue())
@@ -125,7 +124,6 @@ Link : https://github.com/danmar/cppcheck/commit/02287d9d34fac41315124c9e02ba083
 +            setTokenValue(parent, v, settings);
 +        }
 +    }
-+
      // Array element
      else if (parent->str() == "[" && parent->isBinaryOp()) {
          for (const ValueFlow::Value &value1 : parent->astOperand1()->values()) {
@@ -182,12 +180,11 @@ Link : https://github.com/danmar/cppcheck/commit/02ae71917a8b8f7890ef5e950243b98
 Link : https://github.com/danmar/cppcheck/commit/02eaf6fa93530af3e2f9dd94a36820a9781767d1<br>Description: False positive: uninitStructMember related to reference to member<br><p><strong>At lib/checkuninitvar.cpp</strong></p>
 
 ```patch
-@@ -753,10 +753,7 @@ bool CheckUninitVar::checkScopeForVariable(const Token *tok, const Variable& var
+@@ -753,10 +753,8 @@ bool CheckUninitVar::checkScopeForVariable(const Token *tok, const Variable& var
                      return true;
                  }
 +                if (Token::Match(tok->previous(), "[(,] %name% [,)]"))
 +                    return true;
-+
 +                if (Token::Match(tok->previous(), "= %var% . %var% ;") && membervar == tok->strAt(2))
 -                else if (Token::Match(tok->previous(), "[(,] %name% [,)]"))
                      return true;
@@ -203,13 +200,12 @@ Link : https://github.com/danmar/cppcheck/commit/02eaf6fa93530af3e2f9dd94a36820a
 Link : https://github.com/danmar/cppcheck/commit/033640310b5dc53f290dc4563a9b96b9eb881f6b<br>Description: Unknown macro is not reported and then Cppcheck is silent about issues<br><p><strong>At lib/tokenize.cpp</strong></p>
 
 ```patch
-@@ -5037,10 +5037,6 @@ void Tokenizer::removeMacrosInGlobalScope()
+@@ -5037,10 +5037,7 @@ void Tokenizer::removeMacrosInGlobalScope()
              if (tok2 && tok2->str() == "(")
                  tok2 = tok2->link()->next();
 +            // Several unknown macros...
 +            while (Token::Match(tok2, "%type% (") && tok2->isUpperCaseName())
 +                tok2 = tok2->linkAt(1)->next();
-+
              if (Token::Match(tok, "%name% (") && Token::Match(tok2, "%name% *|&|::|<| %name%") && !Token::Match(tok2, "namespace|class|struct|union"))
                  unknownMacroError(tok);
 
@@ -303,18 +299,17 @@ Link : https://github.com/danmar/cppcheck/commit/047c3ed6baef4b7cfdc91f9dc1fe245
 Link : https://github.com/danmar/cppcheck/commit/04c85baf030bdac59d51177faace7f7c71d5d72d<br>Description: false negative: (error) Invalid v.at() argument nr 1<br><p><strong>At lib/checkstl.cpp</strong></p>
 
 ```patch
-@@ -59,11 +59,6 @@ static const struct CWE CWE825(825U);   // Expired Pointer Dereference
+@@ -59,11 +59,7 @@ static const struct CWE CWE825(825U);   // Expired Pointer Dereference
  static const struct CWE CWE833(833U);   // Deadlock
  static const struct CWE CWE834(834U);   // Excessive Iteration
 +static bool isElementAccessYield(const Library::Container::Yield& yield)
 +{
 +    return yield == Library::Container::Yield::ITEM || yield == Library::Container::Yield::AT_INDEX;
 +}
-+
  void CheckStl::outOfBounds()
  {
      for (const Scope *function : mTokenizer->getSymbolDatabase()->functionScopes) {
-@@ -81,27 +76,9 @@ void CheckStl::outOfBounds()
+@@ -81,27 +76,10 @@ void CheckStl::outOfBounds()
                      continue;
                  if (!value.errorSeverity() && !mSettings->isEnabled(Settings::WARNING))
                      continue;
@@ -338,7 +333,6 @@ Link : https://github.com/danmar/cppcheck/commit/04c85baf030bdac59d51177faace7f7
 +                            continue;
 +                        }
 +                    }
-+
 -                if (value.intvalue == 0 && Token::Match(parent, ". %name% (") && container->getYield(parent->strAt(1)) == Library::Container::Yield::ITEM) {
 -                    outOfBoundsError(parent->tokAt(2), tok->expressionString(), &value, parent->strAt(1), nullptr);
 -                    continue;
@@ -476,13 +470,12 @@ Link : https://github.com/danmar/cppcheck/commit/06752d75a5b2de3c9f83b4e50c749fe
 Link : https://github.com/danmar/cppcheck/commit/06ea1a2b538e0ad67f711fec1b9493ca673d0cac<br>Description: False positive: variable is assigned a value that is never used (static)<br><p><strong>At lib/checkunusedvar.cpp</strong></p>
 
 ```patch
-@@ -1180,11 +1180,7 @@ void CheckUnusedVar::checkFunctionVariableUsage()
+@@ -1180,11 +1180,8 @@ void CheckUnusedVar::checkFunctionVariableUsage()
              if (iteratorToken && iteratorToken->variable() && iteratorToken->variable()->typeEndToken()->str().find("iterator") != std::string::npos)
                  continue;
 +            const Token *op1tok = tok->astOperand1();
 +            while (Token::Match(op1tok, ".|[|*"))
 +                op1tok = op1tok->astOperand1();
-+
 +            const Variable *op1Var = op1tok ? op1tok->variable() : nullptr;
 -            const Variable *op1Var = tok->astOperand1() ? tok->astOperand1()->variable() : nullptr;
              if (op1Var && op1Var->isReference() && op1Var->nameToken() != tok->astOperand1())
@@ -604,13 +597,13 @@ Link : https://github.com/danmar/cppcheck/commit/0832830a959b9463b70834bd52eccd7
 Link : https://github.com/danmar/cppcheck/commit/090eba7e7fff6ef1e01362337a588a0071ea4490<br>Description: ValueFlow: valueFlowForward, loop<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
 
 ```patch
-@@ -65,19 +65,12 @@ struct ForwardTraversal {
+@@ -65,19 +65,13 @@ struct ForwardTraversal {
              return Progress::Continue;
          if (recursion > 10000)
              return Progress::Skip;
 +        T* firstOp = tok->astOperand1();
 +        T* secondOp = tok->astOperand2();
-+        // Evaluate RHS of assignment before LHS
+         // Evaluate RHS of assignment before LHS
 +        if (tok->isAssignmentOp())
 +            std::swap(firstOp, secondOp);
 +        if (firstOp && traverseRecursive(firstOp, f, traverseUnknown, recursion+1) == Progress::Break)
@@ -648,11 +641,11 @@ Link : https://github.com/danmar/cppcheck/commit/090eba7e7fff6ef1e01362337a588a0
                      if (!condTok)
                          return Progress::Break;
                      if (!condTok->hasKnownIntValue()) {
-@@ -311,16 +308,6 @@ struct ForwardTraversal {
+@@ -311,16 +308,7 @@ struct ForwardTraversal {
                      } else if (condTok->values().front().intvalue == inElse) {
                          return Progress::Break;
                      }
-+                    // Handle for loop
+                     // Handle for loop
 +                    Token* stepTok = getStepTokFromEnd(tok);
 +                    bool checkThen, checkElse;
 +                    std::tie(checkThen, checkElse) = evalCond(condTok);
@@ -665,7 +658,7 @@ Link : https://github.com/danmar/cppcheck/commit/090eba7e7fff6ef1e01362337a588a0
                      analyzer->assume(condTok, !inElse, tok);
                      if (Token::simpleMatch(tok, "} else {"))
                          tok = tok->linkAt(2);
-@@ -541,15 +528,6 @@ struct ForwardTraversal {
+@@ -541,15 +528,7 @@ struct ForwardTraversal {
          return tok->astOperand2()->astOperand2()->astOperand2();
      }
 +    static Token* getStepTokFromEnd(Token* tok) {
@@ -676,7 +669,6 @@ Link : https://github.com/danmar/cppcheck/commit/090eba7e7fff6ef1e01362337a588a0
 +            return nullptr;
 +        return getStepTok(end->link());
 +    }
-+
  };
  void valueFlowGenericForward(Token* start, const Token* end, const ValuePtr<ForwardAnalyzer>& fa, const Settings* settings)
 
@@ -764,12 +756,11 @@ Link : https://github.com/danmar/cppcheck/commit/0a84ad874c7ba5dbd4acc1c7e84a788
 Link : https://github.com/danmar/cppcheck/commit/0adf09c5077402f3d158fb877a704aa243995641<br>Description: ClangImport: fixed output for anonymous enum<br><p><strong>At lib/clangimport.cpp</strong></p>
 
 ```patch
-@@ -497,9 +497,6 @@ const ::Type * clangimport::AstNode::addTypeTokens(TokenList *tokenList, const s
+@@ -497,9 +497,7 @@ const ::Type * clangimport::AstNode::addTypeTokens(TokenList *tokenList, const s
          return addTypeTokens(tokenList, str.substr(0, str.find("\':\'") + 1), scope);
      }
 +    if (str.compare(0, 16, "'enum (anonymous") == 0)
 +        return nullptr;
-+
      std::string type;
      if (str.find(" (") != std::string::npos) {
          if (str.find("<") != std::string::npos)
@@ -784,13 +775,12 @@ Link : https://github.com/danmar/cppcheck/commit/0adf09c5077402f3d158fb877a704aa
 Link : https://github.com/danmar/cppcheck/commit/0aebc32ae0b1f548b96daa9e5ebb298172a22622<br>Description: Uninitialized variables: fixed false positive for 'cin >> x[0]'<br><p><strong>At lib/checkuninitvar.cpp</strong></p>
 
 ```patch
-@@ -1163,9 +1163,6 @@ const Token* CheckUninitVar::isVariableUsage(const Token *vartok, bool pointer,
+@@ -1163,9 +1163,7 @@ const Token* CheckUninitVar::isVariableUsage(const Token *vartok, bool pointer,
              return nullptr;
          }
      }
 +    if (astIsRhs(derefValue) && isLikelyStreamRead(mTokenizer->isCPP(), derefValue->astParent()))
 +        return nullptr;
-+
      if (mTokenizer->isCPP() && Token::simpleMatch(valueExpr->astParent(), "&") && !valueExpr->astParent()->astParent() && astIsRhs(valueExpr) && Token::Match(valueExpr->astSibling(), "%type%"))
          return nullptr;
 

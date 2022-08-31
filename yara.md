@@ -97,53 +97,21 @@ Link : https://github.com/VirusTotal/yara/commit/6f3e22d2249fbf4a0a3d842a32564c5
 Link : https://github.com/VirusTotal/yara/commit/bb42569d900985cf37efd1aa275dcea14491edc6<br>Description: Assertion failed with invalid syntax<br><p><strong>At libyara/parser.c</strong></p>
 
 ```patch
-@@ -853,6 +853,10 @@ int yr_parser_reduce_rule_declaration_phase_1(
+@@ -852,6 +852,8 @@ int yr_parser_reduce_rule_declaration_phase_1(
+ {
    YR_FIXUP *fixup;
    YR_COMPILER* compiler = yyget_extra(yyscanner);
--  // We are starting to parse a rule, set current_rule_idx accordingly.
 -  compiler->current_rule_idx = compiler->next_rule_idx;
 -  compiler->next_rule_idx++;
--
    YR_NAMESPACE* ns = (YR_NAMESPACE*) yr_arena_get_ptr(
        compiler->arena,
-       YR_NAMESPACES_TABLE,
-@@ -903,10 +907,6 @@ int yr_parser_reduce_rule_declaration_phase_1(
+@@ -904,8 +906,6 @@ int yr_parser_reduce_rule_declaration_phase_1(
    YR_ARENA_REF jmp_offset_ref;
-+  // We are starting to parse a new rule, set current_rule_idx accordingly.
+   // We are starting to parse a new rule, set current_rule_idx accordingly.
 +  compiler->current_rule_idx = compiler->next_rule_idx;
 +  compiler->next_rule_idx++;
-+
    // The OP_INIT_RULE instruction behaves like a jump. When the rule is disabled
    // it skips over the rule's code and go straight to the next rule's code. The
-   // jmp_offset_ref variable points to the jump's offset. The offset is set to 0
-
-```
-<p><strong>At tests/test-rules.c</strong></p>
-
-```patch
-@@ -2801,8 +2801,24 @@ void test_performance_warnings()
- }
--static struct sigaction dpp_gcov_sigaction;
--static struct sigaction dpp_orig_sigaction;
--void dpp_sighandler(int signum) {
--#ifdef DPP_ENABLE_GCOV
--  __gcov_flush();
--#endif
--  sigaction(SIGABRT, &dpp_orig_sigaction, NULL);
--  raise(SIGABRT);
--}
--
- int main(int argc, char** argv)
- {
--  {
--    dpp_gcov_sigaction.sa_handler = dpp_sighandler;
--    sigemptyset(&dpp_gcov_sigaction.sa_mask);
--    dpp_gcov_sigaction.sa_flags = 0;
--    sigaction(SIGABRT, &dpp_gcov_sigaction, &dpp_orig_sigaction);
--  }
-   char *top_srcdir = getenv("TOP_SRCDIR");
-   if (top_srcdir)
-     chdir(top_srcdir);
 
 ```
 <strong>Tags</strong><br>

@@ -40,12 +40,11 @@ Link : https://github.com/jbeder/yaml-cpp/commit/72fe73a1043bef4a4f9e7032132f2aa
 Link : https://github.com/jbeder/yaml-cpp/commit/5a9ab177bad9665ac5eb8f5b12435052123b5b6f<br>Description: Tag_null<br><p><strong>At src/singledocparser.cpp</strong></p>
 
 ```patch
-@@ -90,17 +90,14 @@ void SingleDocParser::HandleNode(EventHandler& eventHandler) {
+@@ -91,16 +91,14 @@ void SingleDocParser::HandleNode(EventHandler& eventHandler) {
    const Token& token = m_scanner.peek();
-+  // add non-specific tags
+   // add non-specific tags
 +  if (tag.empty())
 +    tag = (token.type == Token::NON_PLAIN_SCALAR ? "!" : "?");
-+  
 +  if (token.type == Token::PLAIN_SCALAR 
 +      && tag.compare("?") == 0 && IsNullString(token.value)) {
 -  if (token.type == Token::PLAIN_SCALAR && IsNullString(token.value)) {
@@ -53,8 +52,7 @@ Link : https://github.com/jbeder/yaml-cpp/commit/5a9ab177bad9665ac5eb8f5b1243505
      m_scanner.pop();
      return;
    }
--  if (tag.empty())
--    tag = (token.type == Token::NON_PLAIN_SCALAR ? "!" : "?");
+-  if (tag.empty())  tag = (token.type == Token::NON_PLAIN_SCALAR ? "!" : "?");
    // now split based on what kind of node we should be
    switch (token.type) {
      case Token::PLAIN_SCALAR:
@@ -205,10 +203,9 @@ Link : https://github.com/jbeder/yaml-cpp/commit/a6db7e32ac506d536596d31bdb2b365
 Link : https://github.com/jbeder/yaml-cpp/commit/c9460110e072df84b7dee3eb651f2ec5df75fb18<br>Description: Fix reading empty token stack with a node with properties but no scalar.<br><p><strong>At src/singledocparser.cpp</strong></p>
 
 ```patch
-@@ -79,11 +79,6 @@ void SingleDocParser::HandleNode(EventHandler& eventHandler) {
-   if (!anchor_name.empty())
+@@ -80,10 +80,6 @@ void SingleDocParser::HandleNode(EventHandler& eventHandler) {
      eventHandler.OnAnchor(mark, anchor_name);
-+  // after parsing properties, an empty node is again a possibility
+   // after parsing properties, an empty node is again a possibility
 +  if (m_scanner.empty()) {
 +    eventHandler.OnNull(mark, anchor);
 +    return;

@@ -2,7 +2,7 @@
 Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652d32fe6bddea6e<br>Description: Copy->Value - don't zero pad hex values<br><p><strong>At epan/ftypes/ftype-integer.c</strong></p>
 
 ```patch
-@@ -420,32 +420,13 @@ char_repr_len(fvalue_t *fv _U_, ftrepr_t rtype _U_, int field_display _U_)
+@@ -420,32 +420,18 @@ char_repr_len(fvalue_t *fv _U_, ftrepr_t rtype _U_, int field_display _U_)
  static void
  uinteger_to_repr(fvalue_t *fv, ftrepr_t rtype _U_, int field_display, char *buf, unsigned int size)
  {
@@ -13,25 +13,20 @@ Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652
  		*buf++ = '0';
  		*buf++ = 'x';
 +		switch (fv->ftype->ftype) {
-+
 +		case FT_UINT8:
 +			buf = guint8_to_hex(buf, fv->value.uinteger);
 +			break;
-+
 +		case FT_UINT16:
 +			buf = word_to_hex(buf, fv->value.uinteger);
 +			break;
-+
 +		case FT_UINT24:
 +			buf = guint8_to_hex(buf, (fv->value.uinteger & 0x00ff0000) >> 16);
 +			buf = word_to_hex(buf, (fv->value.uinteger & 0x0000ffff));
 +			break;
-+
 +		default:
 +			buf = dword_to_hex(buf, fv->value.uinteger);
 +			break;
 +		}
-+
 -		buf = dword_to_hex(buf, fv->value.uinteger);
  		*buf++ = '\0';
  	}
@@ -48,7 +43,7 @@ Link : https://gitlab.com/wireshark/wireshark/commit/63b484c91a7368d1ba1fce4e652
 Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba451735497b46361873282<br>Description: Fix crash on TvbRange:__tostring for a zero-length TVB<br><p><strong>At epan/wslua/wslua_tvb.c</strong></p>
 
 ```patch
-@@ -1399,13 +1399,10 @@ WSLUA_METAMETHOD TvbRange__tostring(lua_State* L) {
+@@ -1399,13 +1399,9 @@ WSLUA_METAMETHOD TvbRange__tostring(lua_State* L) {
          return 0;
      }
 +    if (tvbr->len == 0) {
@@ -59,7 +54,6 @@ Link : https://gitlab.com/wireshark/wireshark/commit/4a8da5fbde2b731aeba45173549
 +        wmem_free(NULL, str);
 +    }
 -    str = tvb_bytes_to_str(NULL,tvbr->tvb->ws_tvb,tvbr->offset,tvbr->len);
--
 -    lua_pushstring(L,str);
 -    wmem_free(NULL, str);
      WSLUA_RETURN(1); /* A Lua hex string of the first 24 binary bytes in the `TvbRange`. */
@@ -100,24 +94,21 @@ Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae51
 +        else if (sa->wpa.key_ver == 0 || sa->wpa.key_ver == 3 ||
 +                 sa->wpa.key_ver == DOT11DECRYPT_WPA_KEY_VER_AES_CCMP)
 -        else if (sa->wpa.key_ver == DOT11DECRYPT_WPA_KEY_VER_AES_CCMP ||
--                 sa->wpa.key_ver == 0)
+-                sa->wpa.key_ver == 0)
          {
              switch (sa->wpa.cipher) {
                  case 1:
-@@ -1587,11 +1587,8 @@ Dot11DecryptRsna4WHandshake(
-                 }
+@@ -1588,9 +1588,7 @@ Dot11DecryptRsna4WHandshake(
                  memcpy(eapol, eapol_raw, tot_len);
-+                /* From IEEE 802.11-2016 12.7.2 EAPOL-Key frames */
+                 /* From IEEE 802.11-2016 12.7.2 EAPOL-Key frames */
 +                if (eapol_parsed->key_version == 0 || eapol_parsed->key_version == 3 ||
 +                    eapol_parsed->key_version == DOT11DECRYPT_WPA_KEY_VER_AES_CCMP)
 +                {
-+                    /* PTK derivation is based on Authentication Key Management Type */
 -                if (eapol_parsed->key_version == 0) {
--                   /* PTK derivation is based on Authentication Key Management Type */
+                     /* PTK derivation is based on Authentication Key Management Type */
                      akm = eapol_parsed->akm;
                      cipher = eapol_parsed->cipher;
-                     group_cipher = eapol_parsed->group_cipher;
-@@ -1600,9 +1597,11 @@ Dot11DecryptRsna4WHandshake(
+@@ -1600,9 +1598,10 @@ Dot11DecryptRsna4WHandshake(
                      akm = 2;
                      cipher = 2;
                      group_cipher = 2;
@@ -125,10 +116,9 @@ Link : https://gitlab.com/wireshark/wireshark/commit/3e9ce48d24242c891968f65ae51
 +                    DEBUG_PRINT_LINE("EAPOL key_version not supported", DEBUG_LEVEL_3);
 +                    return DOT11DECRYPT_RET_NO_VALID_HANDSHAKE;
 -                } else if (eapol_parsed->key_version  == DOT11DECRYPT_WPA_KEY_VER_AES_CCMP) {
--                     /* CCMP-128 */
--                    akm = eapol_parsed->akm;
--                    cipher = eapol_parsed->cipher;
--                    group_cipher = eapol_parsed->group_cipher;
+-                        akm = eapol_parsed->akm;
+-                        cipher = eapol_parsed->cipher;
+-                        group_cipher = eapol_parsed->group_cipher;
                  }
                  /* derive the PTK from the BSSID, STA MAC, PMK, SNonce, ANonce */
 
@@ -163,12 +153,11 @@ Link : https://gitlab.com/wireshark/wireshark/commit/00fd41b61985286b728c6631d83
 Link : https://gitlab.com/wireshark/wireshark/commit/c03011b906dfaad7ff25d7b6f284ee07f9aeffc1<br>Description: Handle unpadded data<br><p><strong>At epan/wslua/wslua_byte_array.c</strong></p>
 
 ```patch
-@@ -259,20 +259,13 @@ WSLUA_METHOD ByteArray_base64_decode(lua_State* L) {
+@@ -259,20 +259,14 @@ WSLUA_METHOD ByteArray_base64_decode(lua_State* L) {
      ByteArray ba = checkByteArray(L,1);
      ByteArray ba2;
      gchar *data;
 +    gsize len = ba->len;
-+
 +    if ((len % 4) != 0) {
 +        len += 4 - (len % 4);
 +    }
