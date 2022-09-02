@@ -282,7 +282,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 -    ecma_value_assign_value (&ECMA_PROPERTY_VALUE_PTR (prop_p)->value, value);
 -    return ecma_copy_value (value);
 -  }
--  
+-
 -  ecma_getter_setter_pointers_t *get_set_pair_p = ecma_get_named_accessor_property(ECMA_PROPERTY_VALUE_PTR(prop_p));
 -   if(get_set_pair_p->setter_cp == JMEM_CP_NULL){
 -     return ecma_raise_type_error(ECMA_ERR_PRIVATE_FIELD_WAS_DEFINED_WITHOUT_A_SETTER);
@@ -292,6 +292,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 +  ecma_deref_object (obj_p);
 -  ecma_object_t* setter_p = ECMA_GET_NON_NULL_POINTER(ecma_object_t,get_set_pair_p->setter_cp);
 +  return result;
+-  return ecma_op_function_call(setter_p,base,&value,1);
  } /* opfunc_private_set */
  /**
 
