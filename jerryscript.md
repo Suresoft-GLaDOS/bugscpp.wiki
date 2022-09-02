@@ -92,23 +92,15 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/69f8e78c2f8d562
 [`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
-Link : https://github.com/jerryscript-project/jerryscript/commit/3ad76f932c8d2e3b9ba2d95e64848698ec7d7290<br>Description: Use After Free<br>CVE Info: <strong>[CVE-2021-41682](https://nvd.nist.gov/vuln/detail/CVE-2021-41682)</strong><br><p><strong>At HTMLparser.c</strong></p>
+Link : https://github.com/jerryscript-project/jerryscript/commit/3ad76f932c8d2e3b9ba2d95e64848698ec7d7290<br>Description: Use After Free<br>CVE Info: <strong>[CVE-2021-41682](https://nvd.nist.gov/vuln/detail/CVE-2021-41682)</strong><br><p><strong>At jerry-core/vm/vm.c</strong></p>
 
 ```patch
-@@ -2472,8 +2472,6 @@ htmlParseName(htmlParserCtxtPtr ctxt) {
- 	       (*in == ':') || (*in == '.'))
- 	    in++;
-+	if (in == ctxt->input->end)
-+	    return(NULL);
- 	if ((*in > 0) && (*in < 0x80)) {
- 	    count = in - ctxt->input->cur;
-@@ -2519,8 +2517,6 @@ htmlParseNameComplex(xmlParserCtxtPtr ctxt) {
- 	c = CUR_CHAR(l);
-     }
-+    if (ctxt->input->base > ctxt->input->cur - len)
-+	return(NULL);
-     return(xmlDictLookup(ctxt->dict, ctxt->input->cur - len, len));
- }
+@@ -4144,7 +4144,6 @@ vm_loop (vm_frame_ctx_t *frame_ctx_p) /**< frame context */
+             if (ECMA_IS_VALUE_ERROR (result))
+             {
++              stack_top_p[-3] = index;
+               goto error;
+             }
 
 ```
 <strong>Tags</strong><br>

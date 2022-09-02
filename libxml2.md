@@ -34,25 +34,18 @@ Link : https://gitlab.gnome.org/GNOME/libxml2/commit/db07dd613e461df93dde7902c65
 Link : https://gitlab.gnome.org/GNOME/libxml2/commit/a820dbeac29d330bae4be05d9ecd939ad6b4aa33<br>Description: Heap-based buffer overread in xmlDictAddString<br>CVE Info: <strong>[CVE-2016-1839](https://nvd.nist.gov/vuln/detail/CVE-2016-1839)</strong><br><p><strong>At HTMLparser.c</strong></p>
 
 ```patch
-@@ -2471,10 +2471,6 @@ htmlParseName(htmlParserCtxtPtr ctxt) {
- 	       (*in == '_') || (*in == '-') ||
+@@ -2472,8 +2472,6 @@ htmlParseName(htmlParserCtxtPtr ctxt) {
  	       (*in == ':') || (*in == '.'))
  	    in++;
-+
 +	if (in == ctxt->input->end)
 +	    return(NULL);
-+
  	if ((*in > 0) && (*in < 0x80)) {
  	    count = in - ctxt->input->cur;
- 	    ret = xmlDictLookup(ctxt->dict, ctxt->input->cur, count);
-@@ -2518,10 +2514,6 @@ htmlParseNameComplex(xmlParserCtxtPtr ctxt) {
- 	NEXTL(l);
+@@ -2519,8 +2517,6 @@ htmlParseNameComplex(xmlParserCtxtPtr ctxt) {
  	c = CUR_CHAR(l);
      }
-+
 +    if (ctxt->input->base > ctxt->input->cur - len)
 +	return(NULL);
-+
      return(xmlDictLookup(ctxt->dict, ctxt->input->cur - len, len));
  }
 

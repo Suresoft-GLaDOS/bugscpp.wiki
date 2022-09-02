@@ -65,7 +65,7 @@
 |exiv2|19|1|0|1|1|[exiv2-19](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/exiv2#19)|
 |exiv2|20|1|1|1|1|[exiv2-20](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/exiv2#20)|
 |jerryscript|1|1|24|30|3|[jerryscript-1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#1)|
-|jerryscript|2|1|0|4|2|[jerryscript-2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#2)|
+|jerryscript|2|1|0|1|1|[jerryscript-2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#2)|
 |jerryscript|3|1|1|1|1|[jerryscript-3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#3)|
 |jerryscript|4|1|0|4|1|[jerryscript-4](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#4)|
 |jerryscript|5|1|5|7|1|[jerryscript-5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#5)|
@@ -100,7 +100,7 @@
 |libucl|5|1|0|1|1|[libucl-5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libucl#5)|
 |libucl|6|1|0|4|1|[libucl-6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libucl#6)|
 |libxml2|1|1|2|6|2|[libxml2-1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#1)|
-|libxml2|2|1|0|8|2|[libxml2-2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#2)|
+|libxml2|2|1|0|4|2|[libxml2-2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#2)|
 |libxml2|3|1|0|1|1|[libxml2-3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#3)|
 |libxml2|4|1|1|3|1|[libxml2-4](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#4)|
 |libxml2|5|1|15|3|3|[libxml2-5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libxml2#5)|
