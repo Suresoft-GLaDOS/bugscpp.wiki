@@ -71,7 +71,7 @@
 |jerryscript|5|1|5|7|1|[jerryscript-5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#5)|
 |jerryscript|6|1|0|1|1|[jerryscript-6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#6)|
 |jerryscript|7|1|6|3|1|[jerryscript-7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#7)|
-|jerryscript|8|1|13|30|1|[jerryscript-8](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#8)|
+|jerryscript|8|1|12|29|1|[jerryscript-8](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#8)|
 |jerryscript|9|1|0|1|1|[jerryscript-9](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#9)|
 |jerryscript|10|1|0|1|1|[jerryscript-10](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#10)|
 |jerryscript|11|1|2|6|1|[jerryscript-11](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/jerryscript#11)|

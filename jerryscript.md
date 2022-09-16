@@ -234,17 +234,17 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/070096f30f84862
 Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe39298e27c56e45e10dc14b004df8<br>Description: Reachable Assertion<br>CVE Info: <strong>[CVE-2021-46350](https://nvd.nist.gov/vuln/detail/CVE-2021-46350)</strong><br><p><strong>At jerry-core/vm/opcodes.c</strong></p>
 
 ```patch
-@@ -1403,58 +1403,40 @@ opfunc_private_set (ecma_value_t base, /**< this object */
+@@ -1403,58 +1403,41 @@ opfunc_private_set (ecma_value_t base, /**< this object */
                      ecma_value_t property, /**< property name */
                      ecma_value_t value) /**< ecma value */
  {
 +  ecma_value_t base_obj = ecma_op_to_object (base);
+-  ecma_object_t *obj_p = ecma_get_object_from_value (base);
 +  if (ECMA_IS_VALUE_ERROR (base_obj))
 +  {
 +    return base_obj;
 +  }
 +  ecma_object_t *obj_p = ecma_get_object_from_value (base_obj);
--  ecma_object_t *obj_p = ecma_get_object_from_value (base);
    ecma_string_t *prop_name_p = ecma_get_string_from_value (property);
    ecma_string_t *private_key_p = NULL;
    ecma_property_t *prop_p = opfunc_find_private_element (obj_p, prop_name_p, &private_key_p, true);
@@ -252,7 +252,7 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
    if (prop_p == NULL)
    {
 +    result = ecma_raise_type_error (ECMA_ERR_CANNOT_WRITE_PRIVATE_MEMBER_TO_AN_OBJECT_WHOSE_CLASS_DID_NOT_DECLARE_IT);
--    return ecma_raise_type_error(ECMA_ERR_CANNOT_WRITE_PRIVATE_MEMBER_TO_AN_OBJECT_WHOSE_CLASS_DID_NOT_DECLARE_IT);
+-    return ecma_raise_type_error (ECMA_ERR_CANNOT_WRITE_PRIVATE_MEMBER_TO_AN_OBJECT_WHOSE_CLASS_DID_NOT_DECLARE_IT);
    }
 +  else if (*prop_p & ECMA_PROPERTY_FLAG_DATA)
 -  if (*prop_p & ECMA_PROPERTY_FLAG_DATA)
@@ -266,12 +266,15 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 +    {
 +      ecma_value_assign_value (&ECMA_PROPERTY_VALUE_PTR (prop_p)->value, value);
 +      result = ecma_copy_value (value);
--      return ecma_raise_type_error(ECMA_ERR_PRIVATE_METHOD_IS_NOT_WRITABLE);
+-      return ecma_raise_type_error (ECMA_ERR_PRIVATE_METHOD_IS_NOT_WRITABLE);
      }
-+  }
+-    ecma_value_assign_value (&ECMA_PROPERTY_VALUE_PTR (prop_p)->value, value);
+-    return ecma_copy_value (value);
+   }
 +  else
 +  {
 +    ecma_getter_setter_pointers_t *get_set_pair_p = ecma_get_named_accessor_property (ECMA_PROPERTY_VALUE_PTR (prop_p));
+-  ecma_getter_setter_pointers_t *get_set_pair_p = ecma_get_named_accessor_property (ECMA_PROPERTY_VALUE_PTR (prop_p));
 +    if (get_set_pair_p->setter_cp == JMEM_CP_NULL)
 +    {
 +      result = ecma_raise_type_error (ECMA_ERR_PRIVATE_FIELD_WAS_DEFINED_WITHOUT_A_SETTER);
@@ -279,20 +282,16 @@ Link : https://github.com/jerryscript-project/jerryscript/commit/85c798705afe392
 +    else
 +    {
 +      ecma_object_t *setter_p = ECMA_GET_NON_NULL_POINTER (ecma_object_t, get_set_pair_p->setter_cp);
--    ecma_value_assign_value (&ECMA_PROPERTY_VALUE_PTR (prop_p)->value, value);
--    return ecma_copy_value (value);
--  }
--
--  ecma_getter_setter_pointers_t *get_set_pair_p = ecma_get_named_accessor_property(ECMA_PROPERTY_VALUE_PTR(prop_p));
--   if(get_set_pair_p->setter_cp == JMEM_CP_NULL){
--     return ecma_raise_type_error(ECMA_ERR_PRIVATE_FIELD_WAS_DEFINED_WITHOUT_A_SETTER);
 +      result = ecma_op_function_call (setter_p, base, &value, 1);
 +    }
+-  if (get_set_pair_p->setter_cp == JMEM_CP_NULL)
+-  {
+-    return ecma_raise_type_error (ECMA_ERR_PRIVATE_FIELD_WAS_DEFINED_WITHOUT_A_SETTER);
    }
 +  ecma_deref_object (obj_p);
--  ecma_object_t* setter_p = ECMA_GET_NON_NULL_POINTER(ecma_object_t,get_set_pair_p->setter_cp);
+-  ecma_object_t *setter_p = ECMA_GET_NON_NULL_POINTER (ecma_object_t, get_set_pair_p->setter_cp);
 +  return result;
--  return ecma_op_function_call(setter_p,base,&value,1);
+-  return ecma_op_function_call (setter_p, base, &value, 1);
  } /* opfunc_private_set */
  /**
 
