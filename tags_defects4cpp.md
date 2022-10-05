@@ -101,7 +101,7 @@
 [cpp_peglib#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#6)<br>
 [libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/libtiff_sanitizer#1)<br>
 # #single-line
-<strong>Total Defects with `#single-line`: 68</strong><br>
+<strong>Total Defects with `#single-line`: 66</strong><br>
 [coreutils#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#1)<br>
 [coreutils#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/coreutils#2)<br>
 [cpp_peglib#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#1)<br>
@@ -153,8 +153,6 @@
 [openssl#3](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#3)<br>
 [openssl#14](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#14)<br>
 [openssl#16](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#16)<br>
-[openssl#20](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#20)<br>
-[openssl#21](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#21)<br>
 [openssl#24](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#24)<br>
 [openssl#26](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#26)<br>
 [proj#7](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/proj#7)<br>
@@ -504,7 +502,7 @@
 [ndpi#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/ndpi#1)<br>
 [yaml_cpp#1](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/yaml_cpp#1)<br>
 # #multi-line
-<strong>Total Defects with `#multi-line`: 141</strong><br>
+<strong>Total Defects with `#multi-line`: 143</strong><br>
 [cpp_peglib#2](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#2)<br>
 [cpp_peglib#5](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#5)<br>
 [cpp_peglib#6](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/cpp_peglib#6)<br>
@@ -592,6 +590,8 @@
 [openssl#17](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#17)<br>
 [openssl#18](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#18)<br>
 [openssl#19](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#19)<br>
+[openssl#20](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#20)<br>
+[openssl#21](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#21)<br>
 [openssl#22](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#22)<br>
 [openssl#23](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#23)<br>
 [openssl#25](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/openssl#25)<br>
