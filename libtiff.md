@@ -14,11 +14,11 @@ Link : https://github.com/vadz/libtiff/commit/d9783e4a1476b6787a51c5ae9e9b315652
 
 ```
 <strong>Tags</strong><br>
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
-[`#CVE`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#CVE)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #2
 Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d24381c<br>Description: Fix failure to update libtiff version in AC_INIT.<br><p><strong>At tools/gif2tiff.c</strong></p>
@@ -35,10 +35,10 @@ Link : https://github.com/vadz/libtiff/commit/8a37c8e244de3457283b54986d09a8db4d
 
 ```
 <strong>Tags</strong><br>
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #3
 Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a66bc7b<br>Description: Validate values of -v and -h parameters to avoid potential divide by zero.<br>CVE Info: <strong>[CVE-2016-3623](https://nvd.nist.gov/vuln/detail/CVE-2016-3623)</strong><br><p><strong>At tools/rgb2ycbcr.c</strong></p>
@@ -56,11 +56,11 @@ Link : https://github.com/vadz/libtiff/commit/bd024f07019f5d9fea236675607a69f74a
 
 ```
 <strong>Tags</strong><br>
-[`#Division-by-zero`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Division-by-zero)
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
-[`#CVE`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#CVE)
+[`#Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Division-by-zero)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>
 # #4
 Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b348ff122<br>Description: Avoid integer division by zero in JPEGSetupEncode()<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
@@ -82,10 +82,10 @@ Link : https://github.com/vadz/libtiff/commit/47f2fb61a3a64667bce1a8398a8fcb1b34
 
 ```
 <strong>Tags</strong><br>
-[`#Division-by-zero`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Division-by-zero)
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Division-by-zero)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #5
 Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a9183f58e7<br>Description: Heap-buffer-overflow in cpStrips<br>CVE Info: <strong>[CVE-2016-9273](https://nvd.nist.gov/vuln/detail/CVE-2016-9273)</strong><br><p><strong>At libtiff/tif_strip.c</strong></p>
@@ -102,9 +102,9 @@ Link : https://github.com/vadz/libtiff/commit/d651abc097d91fac57f33b5f9447d0a918
 
 ```
 <strong>Tags</strong><br>
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
-[`#CVE`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#CVE)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#CVE`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#CVE)
 <br>

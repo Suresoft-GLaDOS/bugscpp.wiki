@@ -33,9 +33,9 @@ Link : https://github.com/danmar/cppcheck/commit/007b5d3e8d6d83237d425fdddd0c400
 
 ```
 <strong>Tags</strong><br>
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #2
 Link : https://github.com/danmar/cppcheck/commit/00fae7fb428b0b055135d6b972a1b52dd2c08d03<br>Description: Inconsistent violation report between using global enum and namespaced enum.<br><p><strong>At lib/checkother.cpp</strong></p>
@@ -53,9 +53,9 @@ Link : https://github.com/danmar/cppcheck/commit/00fae7fb428b0b055135d6b972a1b52
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #3
 Link : https://github.com/danmar/cppcheck/commit/02287d9d34fac41315124c9e02ba083da13766ef<br>Description: ValueFlowForward : decrement<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
@@ -130,9 +130,9 @@ Link : https://github.com/danmar/cppcheck/commit/02287d9d34fac41315124c9e02ba083
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #4
 Link : https://github.com/danmar/cppcheck/commit/02682ab17dd5ef57e45a2727f52045c46112b83c<br>Description: Missing return<br><p><strong>At lib/checkfunctions.cpp</strong></p>
@@ -150,9 +150,9 @@ Link : https://github.com/danmar/cppcheck/commit/02682ab17dd5ef57e45a2727f52045c
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #5
 Link : https://github.com/danmar/cppcheck/commit/02ae71917a8b8f7890ef5e950243b987a8a43892<br>Description: False positive: Reference to temporary returned when using operator()<br><p><strong>At lib/astutils.cpp</strong></p>
@@ -172,9 +172,9 @@ Link : https://github.com/danmar/cppcheck/commit/02ae71917a8b8f7890ef5e950243b98
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #6
 Link : https://github.com/danmar/cppcheck/commit/02eaf6fa93530af3e2f9dd94a36820a9781767d1<br>Description: False positive: uninitStructMember related to reference to member<br><p><strong>At lib/checkuninitvar.cpp</strong></p>
@@ -192,9 +192,9 @@ Link : https://github.com/danmar/cppcheck/commit/02eaf6fa93530af3e2f9dd94a36820a
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #7
 Link : https://github.com/danmar/cppcheck/commit/033640310b5dc53f290dc4563a9b96b9eb881f6b<br>Description: Unknown macro is not reported and then Cppcheck is silent about issues<br><p><strong>At lib/tokenize.cpp</strong></p>
@@ -211,9 +211,9 @@ Link : https://github.com/danmar/cppcheck/commit/033640310b5dc53f290dc4563a9b96b
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #8
 Link : https://github.com/danmar/cppcheck/commit/03b41ac9878cc15f483f6aa3f696bab3875be17b<br>Description: False positive: Parameter can be declared const when written to via stream extraction operator<br><p><strong>At lib/astutils.cpp</strong></p>
@@ -231,9 +231,9 @@ Link : https://github.com/danmar/cppcheck/commit/03b41ac9878cc15f483f6aa3f696bab
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #9
 Link : https://github.com/danmar/cppcheck/commit/03cefd5d7035aaaa019aca3b64254b9a1fd4e00c<br>Description: False positive: returnReference when using a pointer to container<br><p><strong>At lib/valueflow.cpp</strong></p>
@@ -251,9 +251,9 @@ Link : https://github.com/danmar/cppcheck/commit/03cefd5d7035aaaa019aca3b64254b9
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #10
 Link : https://github.com/danmar/cppcheck/commit/045f21ee48c278ffc645c3ed56acbbe2746548b1<br>Description: False positive: uninitMemberVar with std::map<br><p><strong>At lib/symboldatabase.cpp</strong></p>
@@ -271,9 +271,9 @@ Link : https://github.com/danmar/cppcheck/commit/045f21ee48c278ffc645c3ed56acbbe
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #11
 Link : https://github.com/danmar/cppcheck/commit/047c3ed6baef4b7cfdc91f9dc1fe245b9d8384c7<br>Description: False positive: knownConditionTrueFalse value flow doesn't account for virtual functions<br><p><strong>At lib/valueflow.cpp</strong></p>
@@ -291,9 +291,9 @@ Link : https://github.com/danmar/cppcheck/commit/047c3ed6baef4b7cfdc91f9dc1fe245
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #12
 Link : https://github.com/danmar/cppcheck/commit/04c85baf030bdac59d51177faace7f7c71d5d72d<br>Description: false negative: (error) Invalid v.at() argument nr 1<br><p><strong>At lib/checkstl.cpp</strong></p>
@@ -342,9 +342,9 @@ Link : https://github.com/danmar/cppcheck/commit/04c85baf030bdac59d51177faace7f7
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #13
 Link : https://github.com/danmar/cppcheck/commit/0619b873d0837c639da54ef1057734d08e490980<br>Description: False positive: nullPointerRedundantCheck with ternary and null condition first<br><p><strong>At lib/reverseanalyzer.cpp</strong></p>
@@ -391,9 +391,9 @@ Link : https://github.com/danmar/cppcheck/commit/0619b873d0837c639da54ef1057734d
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #14
 Link : https://github.com/danmar/cppcheck/commit/06752d75a5b2de3c9f83b4e50c749fef8edae250<br>Description: False positive: knownConditionTrueFalse with integer constant<br><p><strong>At lib/checkother.cpp</strong></p>
@@ -462,9 +462,9 @@ Link : https://github.com/danmar/cppcheck/commit/06752d75a5b2de3c9f83b4e50c749fe
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #15
 Link : https://github.com/danmar/cppcheck/commit/06ea1a2b538e0ad67f711fec1b9493ca673d0cac<br>Description: False positive: variable is assigned a value that is never used (static)<br><p><strong>At lib/checkunusedvar.cpp</strong></p>
@@ -484,9 +484,9 @@ Link : https://github.com/danmar/cppcheck/commit/06ea1a2b538e0ad67f711fec1b9493c
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #16
 Link : https://github.com/danmar/cppcheck/commit/06ed088bd075271ad9a39889a62b5e89a6b7acc4<br>Description: Wrong lifetime caused by std::function<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
@@ -527,9 +527,9 @@ Link : https://github.com/danmar/cppcheck/commit/06ed088bd075271ad9a39889a62b5e8
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #17
 Link : https://github.com/danmar/cppcheck/commit/0832830a959b9463b70834bd52eccd710e787a1b<br>Description: ValueFlow: Comparison is always false, but ValueFlow says it is always true<br><p><strong>At lib/valueflow.cpp</strong></p>
@@ -589,9 +589,9 @@ Link : https://github.com/danmar/cppcheck/commit/0832830a959b9463b70834bd52eccd7
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #18
 Link : https://github.com/danmar/cppcheck/commit/090eba7e7fff6ef1e01362337a588a0071ea4490<br>Description: ValueFlow: valueFlowForward, loop<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
@@ -674,9 +674,9 @@ Link : https://github.com/danmar/cppcheck/commit/090eba7e7fff6ef1e01362337a588a0
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #19
 Link : https://github.com/danmar/cppcheck/commit/0a718694afae837010f68a2bdbb8f158e1ea81aa<br>Description: False positive: danglingTemporaryLifetime when returning a vector of vectors<br><p><strong>At lib/checkautovariables.cpp</strong></p>
@@ -704,9 +704,9 @@ Link : https://github.com/danmar/cppcheck/commit/0a718694afae837010f68a2bdbb8f15
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #20
 Link : https://github.com/danmar/cppcheck/commit/0a84ad874c7ba5dbd4acc1c7e84a78807a45a6a9<br>Description: Fix case ranges with single quotes and escape sequences<br><p><strong>At lib/tokenize.cpp</strong></p>
@@ -748,9 +748,9 @@ Link : https://github.com/danmar/cppcheck/commit/0a84ad874c7ba5dbd4acc1c7e84a788
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #21
 Link : https://github.com/danmar/cppcheck/commit/0adf09c5077402f3d158fb877a704aa243995641<br>Description: ClangImport: fixed output for anonymous enum<br><p><strong>At lib/clangimport.cpp</strong></p>
@@ -767,9 +767,9 @@ Link : https://github.com/danmar/cppcheck/commit/0adf09c5077402f3d158fb877a704aa
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #22
 Link : https://github.com/danmar/cppcheck/commit/0aebc32ae0b1f548b96daa9e5ebb298172a22622<br>Description: Uninitialized variables: fixed false positive for 'cin >> x[0]'<br><p><strong>At lib/checkuninitvar.cpp</strong></p>
@@ -786,9 +786,9 @@ Link : https://github.com/danmar/cppcheck/commit/0aebc32ae0b1f548b96daa9e5ebb298
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #23
 Link : https://github.com/danmar/cppcheck/commit/0b7649ca9bb51a2f8b587afc2e085bf1d82d1013<br>Description: Tell cppcheck that strcpy returns its first argument<br><p><strong>At lib/checkleakautovar.cpp</strong></p>
@@ -839,9 +839,9 @@ Link : https://github.com/danmar/cppcheck/commit/0b7649ca9bb51a2f8b587afc2e085bf
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #24
 Link : https://github.com/danmar/cppcheck/commit/0c659a149953b9a67901a5b30259b7ef534bbaad<br>Description: Fix incorrect logic for condition<br><p><strong>At lib/forwardanalyzer.cpp</strong></p>
@@ -859,9 +859,9 @@ Link : https://github.com/danmar/cppcheck/commit/0c659a149953b9a67901a5b30259b7e
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #25
 Link : https://github.com/danmar/cppcheck/commit/0cc1f69862fd4cb0e8e1a6d8ac1d6427b0310af5<br>Description: False position: returnDanglingLifetime for class method taking const char* and returning std::string<br><p><strong>At lib/valueflow.cpp</strong></p>
@@ -879,9 +879,9 @@ Link : https://github.com/danmar/cppcheck/commit/0cc1f69862fd4cb0e8e1a6d8ac1d642
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #26
 Link : https://github.com/danmar/cppcheck/commit/0d31486264911f7a7fbd959add91afab95da7333<br>Description: Wrong AST for destructor call<br><p><strong>At lib/tokenlist.cpp</strong></p>
@@ -910,9 +910,9 @@ Link : https://github.com/danmar/cppcheck/commit/0d31486264911f7a7fbd959add91afa
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #27
 Link : https://github.com/danmar/cppcheck/commit/0df4876059d2c1d39c6cac3574298ad7db95fddb<br>Description: False positive: knownConditionTrueFalse<br><p><strong>At lib/valueflow.cpp</strong></p>
@@ -948,9 +948,9 @@ Link : https://github.com/danmar/cppcheck/commit/0df4876059d2c1d39c6cac3574298ad
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #28
 Link : https://github.com/danmar/cppcheck/commit/0ecac8e23b70f97cbe6308089bc14fff5a1d97c7<br>Description: ValueFlow: Wrong lifetime, pointer member is not allocated on stack<br><p><strong>At lib/checkautovariables.cpp</strong></p>
@@ -968,9 +968,9 @@ Link : https://github.com/danmar/cppcheck/commit/0ecac8e23b70f97cbe6308089bc14ff
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #29
 Link : https://github.com/danmar/cppcheck/commit/0fed6f00915561fdea445c4de1a02ba380e54f37<br>Description: Clang testsuite crash<br><p><strong>At lib/tokenize.cpp</strong></p>
@@ -987,9 +987,9 @@ Link : https://github.com/danmar/cppcheck/commit/0fed6f00915561fdea445c4de1a02ba
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #30
 Link : https://github.com/danmar/cppcheck/commit/120c57225256ea7a62d80c85afed512d28a22609<br>Description: Chained stream operation gives uninitvar error<br><p><strong>At lib/astutils.cpp</strong></p>
@@ -1005,7 +1005,7 @@ Link : https://github.com/danmar/cppcheck/commit/120c57225256ea7a62d80c85afed512
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>

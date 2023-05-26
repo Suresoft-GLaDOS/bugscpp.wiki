@@ -16,11 +16,11 @@ Link : https://github.com/vadz/libtiff/commit/5ed9fea523316c2f5cec4d393e4d5d671c
 
 ```
 <strong>Tags</strong><br>
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
-[`#Address-sanitizer`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Address-sanitizer)
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
+[`#Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Address-sanitizer)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #2
 Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b0969235c<br>Description: Avoid potential heap-based overflow in t2p_readwrite_pdf_image_tile().<br><p><strong>At tools/tiff2pdf.c</strong></p>
@@ -38,9 +38,9 @@ Link : https://github.com/vadz/libtiff/commit/c7153361a4041260719b340f73f2f76b09
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #3
 Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c27e5490<br>Description: Validate BitsPerSample in JPEGSetupEncode() to avoid undefined behaviour caused by invalid shift exponent.<br><p><strong>At libtiff/tif_jpeg.c</strong></p>
@@ -62,9 +62,9 @@ Link : https://github.com/vadz/libtiff/commit/0a76a8c765c7b8327c59646284fa78c3c2
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #4
 Link : https://github.com/vadz/libtiff/commit/43bc256d8ae44b92d2734a3c5bc73957a4d7c1ec<br>Description: Divide-by-zero in OJPEGDecodeRaw (tif_ojpeg.c)<br><p><strong>At libtiff/tif_ojpeg.c</strong></p>
@@ -102,8 +102,8 @@ Link : https://github.com/vadz/libtiff/commit/43bc256d8ae44b92d2734a3c5bc73957a4
 
 ```
 <strong>Tags</strong><br>
-[`#Division-by-zero`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Division-by-zero)
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Division-by-zero`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Division-by-zero)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>

@@ -37,9 +37,9 @@ Link : https://github.com/vstakhov/libucl/commit/6236bbe41210214f1b757b680781ceb
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
 <br>
 # #2
 Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db992c39990<br>Description: Fix parsing of macro arguments with quotes.<br><p><strong>At src/ucl_parser.c</strong></p>
@@ -56,9 +56,9 @@ Link : https://github.com/vstakhov/libucl/commit/2e2fd34ea696c969148c23fadd088db
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #3
 Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68<br>Description: Fix parsing macroses after objects.<br><p><strong>At src/ucl_parser.c</strong></p>
@@ -75,9 +75,9 @@ Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197f
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #4
 Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a<br>Description: Fix parsing spaces at the beginning of document.<br><p><strong>At src/ucl_parser.c</strong></p>
@@ -97,9 +97,9 @@ Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d98
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #5
 Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197fa6d554a68<br>Description: Fix parsing macroses after objects.<br><p><strong>At src/ucl_parser.c</strong></p>
@@ -116,9 +116,9 @@ Link : https://github.com/vstakhov/libucl/commit/114a8e4272f3c87c3171d09c927197f
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
 # #6
 Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d989f37fdf5a<br>Description: Fix parsing spaces at the beginning of document.<br><p><strong>At src/ucl_parser.c</strong></p>
@@ -138,7 +138,7 @@ Link : https://github.com/vstakhov/libucl/commit/fa583ef84e074ee752a2676f1ea1d98
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
 <br>
