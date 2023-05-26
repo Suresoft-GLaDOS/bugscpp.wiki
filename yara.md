@@ -14,9 +14,9 @@ Link : https://github.com/VirusTotal/yara/commit/cb787cc0c7edd91d245175af439a919
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #2
 Link : https://github.com/VirusTotal/yara/commit/5fcbd4a02c139559ff724ab184ac4d337a0f2380<br>Description: Whitespace bug in combination with 'wide' & 'nocase' keyword<br><p><strong>At libyara/scan.c</strong></p>
@@ -35,9 +35,9 @@ Link : https://github.com/VirusTotal/yara/commit/5fcbd4a02c139559ff724ab184ac4d3
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #3
 Link : https://github.com/VirusTotal/yara/commit/46a54d2e404622be79db922f8e80176e356ab13d<br>Description: Hex pattern issue<br><p><strong>At libyara/atoms.c</strong></p>
@@ -52,9 +52,9 @@ Link : https://github.com/VirusTotal/yara/commit/46a54d2e404622be79db922f8e80176
 
 ```
 <strong>Tags</strong><br>
-[`#Omission`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Omission)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#Omission`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Omission)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
 <br>
 # #4
 Link : https://github.com/VirusTotal/yara/commit/6f3e22d2249fbf4a0a3d842a32564c5ab1325b79<br>Description: Bug in regexp character classes when used with nocase modifier.<br><p><strong>At libyara/include/yara/globals.h</strong></p>
@@ -89,9 +89,9 @@ Link : https://github.com/VirusTotal/yara/commit/6f3e22d2249fbf4a0a3d842a32564c5
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #5
 Link : https://github.com/VirusTotal/yara/commit/bb42569d900985cf37efd1aa275dcea14491edc6<br>Description: Assertion failed with invalid syntax<br><p><strong>At libyara/parser.c</strong></p>
@@ -115,7 +115,7 @@ Link : https://github.com/VirusTotal/yara/commit/bb42569d900985cf37efd1aa275dcea
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>

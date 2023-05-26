@@ -13,11 +13,11 @@ Link : https://github.com/coreutils/coreutils/commit/4954f79ad2e38e4198af301bf52
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
-[`#Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Address-sanitizer)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
+[`#Address-sanitizer`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Address-sanitizer)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #2
 Link : https://github.com/coreutils/coreutils/commit/d91aeef0527bf8ec0f83c3c3b69f3979c0b4c4a0<br>Description: Read from invalid memory with tabs in separator<br><p><strong>At src/pr.c</strong></p>
@@ -34,9 +34,9 @@ Link : https://github.com/coreutils/coreutils/commit/d91aeef0527bf8ec0f83c3c3b69
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Memory-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Memory-error)
-[`#Address-sanitizer`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Address-sanitizer)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
+[`#Memory-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Memory-error)
+[`#Address-sanitizer`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Address-sanitizer)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>

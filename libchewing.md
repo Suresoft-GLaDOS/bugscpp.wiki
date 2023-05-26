@@ -14,9 +14,9 @@ Link : https://github.com/chewing/libchewing/commit/05bb0becd749510493273884a826
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #2
 Link : https://github.com/chewing/libchewing/commit/6bd0906e262160a594388794606f563bb1e94e8f<br>Description: Clean Bopomofo properly when switching Chi-Eng Mode<br><p><strong>At src/chewingio.c</strong></p>
@@ -34,9 +34,9 @@ Link : https://github.com/chewing/libchewing/commit/6bd0906e262160a594388794606f
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #3
 Link : https://github.com/chewing/libchewing/commit/7bd9a439cbca5f176c178a460814a804de3fd55e<br>Description: Fix AutoLearnPhrase cannot fill correct wordSeq<br><p><strong>At src/chewingutil.c</strong></p>
@@ -65,9 +65,9 @@ Link : https://github.com/chewing/libchewing/commit/7bd9a439cbca5f176c178a460814
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #4
 Link : https://github.com/chewing/libchewing/commit/9dfe795a997caa38f85ab41a7f6c2ce68f9e5a8d<br>Description: Let up key close candidate list of symbols<br><p><strong>At src/chewingio.c</strong></p>
@@ -87,9 +87,9 @@ Link : https://github.com/chewing/libchewing/commit/9dfe795a997caa38f85ab41a7f6c
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Multi-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Multi-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
+[`#Multi-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Multi-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #5
 Link : https://github.com/chewing/libchewing/commit/13bc5e379857238483662c9480e41b6056a183b3<br>Description: Toggle shape mode with shift-space<br><p><strong>At src/chewingio.c</strong></p>
@@ -104,9 +104,9 @@ Link : https://github.com/chewing/libchewing/commit/13bc5e379857238483662c9480e4
 
 ```
 <strong>Tags</strong><br>
-[`#Etc`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Etc)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Added`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Added)
+[`#Etc`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Etc)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Added`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Added)
 <br>
 # #6
 Link : https://github.com/chewing/libchewing/commit/634b4f5b03a803be176a336377638b31ebcf876e<br>Description: Fix numlock key cannot output number<br><p><strong>At src/chewingutil.c</strong></p>
@@ -122,9 +122,9 @@ Link : https://github.com/chewing/libchewing/commit/634b4f5b03a803be176a33637763
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #7
 Link : https://github.com/chewing/libchewing/commit/e02be85210c22650c298ceddb8b3d629846d4a88<br>Description: Fix jk_selection<br><p><strong>At src/chewingutil.c</strong></p>
@@ -141,9 +141,9 @@ Link : https://github.com/chewing/libchewing/commit/e02be85210c22650c298ceddb8b3
 
 ```
 <strong>Tags</strong><br>
-[`#Logical-error`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Logical-error)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Logical-error`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Logical-error)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
 # #8
 Link : https://github.com/chewing/libchewing/commit/eb65402015d71808c474a3c76d6f5f2aa4f7a379<br>Description: Fix cannot handle numlock 9 correctly<br><p><strong>At src/chewingio.c</strong></p>
@@ -161,7 +161,7 @@ Link : https://github.com/chewing/libchewing/commit/eb65402015d71808c474a3c76d6f
 
 ```
 <strong>Tags</strong><br>
-[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Invalid-condition)
-[`#Single-line`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Single-line)
-[`#Modified`](https://github.com/Suresoft-GLaDOS/defects4cpp/wiki/tags_defects4cpp#Modified)
+[`#Invalid-condition`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Invalid-condition)
+[`#Single-line`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Single-line)
+[`#Modified`](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/tags_bugscpp#Modified)
 <br>
