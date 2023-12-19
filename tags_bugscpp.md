@@ -1,107 +1,6 @@
-# #invalid-condition
-<strong>Total Defects with `#invalid-condition`: 59</strong><br>
-[coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
-[coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
-[cpp_peglib#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#4)<br>
-[cppcheck#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#4)<br>
-[cppcheck#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#8)<br>
-[cppcheck#9](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#9)<br>
-[cppcheck#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#10)<br>
-[cppcheck#11](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#11)<br>
-[cppcheck#13](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#13)<br>
-[cppcheck#14](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#14)<br>
-[cppcheck#15](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#15)<br>
-[cppcheck#19](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#19)<br>
-[cppcheck#20](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#20)<br>
-[cppcheck#24](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#24)<br>
-[cppcheck#25](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#25)<br>
-[cppcheck#26](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#26)<br>
-[cppcheck#27](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#27)<br>
-[cppcheck#30](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#30)<br>
-[exiv2#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#1)<br>
-[exiv2#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#3)<br>
-[exiv2#11](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#11)<br>
-[exiv2#13](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#13)<br>
-[exiv2#14](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#14)<br>
-[exiv2#15](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#15)<br>
-[jerryscript#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#5)<br>
-[jerryscript#7](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#7)<br>
-[libchewing#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libchewing#4)<br>
-[libchewing#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libchewing#8)<br>
-[libtiff#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#1)<br>
-[libtiff#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#2)<br>
-[libtiff_sanitizer#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff_sanitizer#2)<br>
-[libxml2#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libxml2#4)<br>
-[md4c#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#4)<br>
-[md4c#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#6)<br>
-[md4c#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#8)<br>
-[md4c#9](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#9)<br>
-[ndpi#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/ndpi#3)<br>
-[openssl#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#2)<br>
-[openssl#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#10)<br>
-[openssl#11](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#11)<br>
-[openssl#14](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#14)<br>
-[openssl#15](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#15)<br>
-[openssl#18](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#18)<br>
-[openssl#22](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#22)<br>
-[openssl#23](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#23)<br>
-[openssl#24](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#24)<br>
-[proj#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/proj#8)<br>
-[proj#21](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/proj#21)<br>
-[proj#28](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/proj#28)<br>
-[wget2#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wget2#1)<br>
-[wget2#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wget2#2)<br>
-[wget2#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wget2#3)<br>
-[wireshark#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wireshark#1)<br>
-[wireshark#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wireshark#4)<br>
-[yaml_cpp#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#5)<br>
-[yaml_cpp#7](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#7)<br>
-[yara#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yara#1)<br>
-[yara#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yara#2)<br>
-[zsh#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#3)<br>
-# #memory-error
-<strong>Total Defects with `#memory-error`: 31</strong><br>
-[coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
-[coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
-[cpp_peglib#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)<br>
-[cpp_peglib#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#2)<br>
-[cpp_peglib#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#3)<br>
-[cpp_peglib#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#6)<br>
-[cppcheck#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#1)<br>
-[dlt_daemon#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/dlt_daemon#1)<br>
-[exiv2#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#2)<br>
-[exiv2#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#3)<br>
-[exiv2#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#4)<br>
-[exiv2#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#5)<br>
-[exiv2#12](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#12)<br>
-[jerryscript#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#1)<br>
-[jerryscript#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#2)<br>
-[jerryscript#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#5)<br>
-[jerryscript#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#6)<br>
-[jerryscript#9](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#9)<br>
-[jerryscript#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#10)<br>
-[libtiff#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#1)<br>
-[libtiff#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#2)<br>
-[libtiff#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#5)<br>
-[libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff_sanitizer#1)<br>
-[ndpi#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/ndpi#1)<br>
-[openssl#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#1)<br>
-[openssl#18](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#18)<br>
-[wireshark#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wireshark#6)<br>
-[xbps#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/xbps#2)<br>
-[yaml_cpp#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#1)<br>
-[yaml_cpp#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#10)<br>
-[zsh#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#2)<br>
-# #address-sanitizer
-<strong>Total Defects with `#address-sanitizer`: 6</strong><br>
-[coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
-[coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
-[cpp_peglib#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)<br>
-[cpp_peglib#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#2)<br>
-[cpp_peglib#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#6)<br>
-[libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff_sanitizer#1)<br>
 # #single-line
-<strong>Total Defects with `#single-line`: 66</strong><br>
+<strong>Total Defects with `#single-line`: 67</strong><br>
+[berry#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#1)<br>
 [coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
 [coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
 [cpp_peglib#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)<br>
@@ -169,7 +68,8 @@
 [zsh#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#1)<br>
 [zsh#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#3)<br>
 # #modified
-<strong>Total Defects with `#modified`: 133</strong><br>
+<strong>Total Defects with `#modified`: 134</strong><br>
+[berry#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#1)<br>
 [coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
 [coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
 [cpp_peglib#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#2)<br>
@@ -303,6 +203,108 @@
 [zsh#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#3)<br>
 [zsh#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#4)<br>
 [zsh#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#5)<br>
+# #invalid-condition
+<strong>Total Defects with `#invalid-condition`: 59</strong><br>
+[coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
+[coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
+[cpp_peglib#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#4)<br>
+[cppcheck#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#4)<br>
+[cppcheck#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#8)<br>
+[cppcheck#9](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#9)<br>
+[cppcheck#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#10)<br>
+[cppcheck#11](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#11)<br>
+[cppcheck#13](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#13)<br>
+[cppcheck#14](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#14)<br>
+[cppcheck#15](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#15)<br>
+[cppcheck#19](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#19)<br>
+[cppcheck#20](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#20)<br>
+[cppcheck#24](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#24)<br>
+[cppcheck#25](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#25)<br>
+[cppcheck#26](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#26)<br>
+[cppcheck#27](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#27)<br>
+[cppcheck#30](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#30)<br>
+[exiv2#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#1)<br>
+[exiv2#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#3)<br>
+[exiv2#11](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#11)<br>
+[exiv2#13](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#13)<br>
+[exiv2#14](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#14)<br>
+[exiv2#15](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#15)<br>
+[jerryscript#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#5)<br>
+[jerryscript#7](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#7)<br>
+[libchewing#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libchewing#4)<br>
+[libchewing#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libchewing#8)<br>
+[libtiff#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#1)<br>
+[libtiff#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#2)<br>
+[libtiff_sanitizer#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff_sanitizer#2)<br>
+[libxml2#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libxml2#4)<br>
+[md4c#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#4)<br>
+[md4c#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#6)<br>
+[md4c#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#8)<br>
+[md4c#9](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/md4c#9)<br>
+[ndpi#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/ndpi#3)<br>
+[openssl#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#2)<br>
+[openssl#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#10)<br>
+[openssl#11](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#11)<br>
+[openssl#14](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#14)<br>
+[openssl#15](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#15)<br>
+[openssl#18](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#18)<br>
+[openssl#22](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#22)<br>
+[openssl#23](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#23)<br>
+[openssl#24](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#24)<br>
+[proj#8](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/proj#8)<br>
+[proj#21](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/proj#21)<br>
+[proj#28](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/proj#28)<br>
+[wget2#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wget2#1)<br>
+[wget2#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wget2#2)<br>
+[wget2#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wget2#3)<br>
+[wireshark#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wireshark#1)<br>
+[wireshark#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wireshark#4)<br>
+[yaml_cpp#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#5)<br>
+[yaml_cpp#7](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#7)<br>
+[yara#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yara#1)<br>
+[yara#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yara#2)<br>
+[zsh#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#3)<br>
+# #memory-error
+<strong>Total Defects with `#memory-error`: 31</strong><br>
+[coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
+[coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
+[cpp_peglib#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)<br>
+[cpp_peglib#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#2)<br>
+[cpp_peglib#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#3)<br>
+[cpp_peglib#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#6)<br>
+[cppcheck#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cppcheck#1)<br>
+[dlt_daemon#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/dlt_daemon#1)<br>
+[exiv2#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#2)<br>
+[exiv2#3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#3)<br>
+[exiv2#4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#4)<br>
+[exiv2#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#5)<br>
+[exiv2#12](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/exiv2#12)<br>
+[jerryscript#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#1)<br>
+[jerryscript#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#2)<br>
+[jerryscript#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#5)<br>
+[jerryscript#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#6)<br>
+[jerryscript#9](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#9)<br>
+[jerryscript#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/jerryscript#10)<br>
+[libtiff#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#1)<br>
+[libtiff#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#2)<br>
+[libtiff#5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff#5)<br>
+[libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff_sanitizer#1)<br>
+[ndpi#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/ndpi#1)<br>
+[openssl#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#1)<br>
+[openssl#18](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/openssl#18)<br>
+[wireshark#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/wireshark#6)<br>
+[xbps#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/xbps#2)<br>
+[yaml_cpp#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#1)<br>
+[yaml_cpp#10](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/yaml_cpp#10)<br>
+[zsh#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/zsh#2)<br>
+# #address-sanitizer
+<strong>Total Defects with `#address-sanitizer`: 6</strong><br>
+[coreutils#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)<br>
+[coreutils#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)<br>
+[cpp_peglib#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)<br>
+[cpp_peglib#2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#2)<br>
+[cpp_peglib#6](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#6)<br>
+[libtiff_sanitizer#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/libtiff_sanitizer#1)<br>
 # #omission
 <strong>Total Defects with `#omission`: 76</strong><br>
 [cpp_peglib#1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)<br>
