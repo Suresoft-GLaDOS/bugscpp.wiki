@@ -2,6 +2,10 @@
 |Project|BugID|Files|LinesAdd|LinesDel|Methods|Information|
 |--|--|--|--|--|--|--|
 |berry|1|1|1|1|1|[berry-1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#1)|
+|berry|2|1|0|1|1|[berry-2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#2)|
+|berry|3|1|1|2|1|[berry-3](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#3)|
+|berry|4|1|1|5|1|[berry-4](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#4)|
+|berry|5|1|1|1|1|[berry-5](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/berry#5)|
 |coreutils|1|1|1|1|1|[coreutils-1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#1)|
 |coreutils|2|1|1|1|1|[coreutils-2](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/coreutils#2)|
 |cpp_peglib|1|1|0|1|1|[cpp_peglib-1](https://github.com/Suresoft-GLaDOS/bugscpp/wiki/cpp_peglib#1)|
